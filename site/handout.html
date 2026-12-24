@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic Engineering, Context Harnesses &amp; Verification · 2-Page Conference Executive Handout</title>
+  <style>
+    :root { --cream:#f4ede1; --sheet:#fbf8f2; --espresso:#3a2e26; --ink:#241c17; --muted:#5e5045; --rust:#9b4019; --forest:#266541; --border:#dccfba; }
+    * { box-sizing:border-box; }
+    html, body { margin:0; padding:0; background:var(--cream); color:var(--ink); font-family:"Segoe UI",system-ui,-apple-system,sans-serif; line-height:1.45; overflow-x:hidden; }
+    .topbar { background:var(--espresso); color:var(--cream); padding:10px 20px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+    .topbar a, .topbar button { color:#e3b98f; background:transparent; border:1px solid #6b5748; border-radius:6px; padding:5px 10px; font-size:0.84rem; font-weight:600; text-decoration:none; cursor:pointer; }
+    .sheet { max-width:920px; margin:20px auto; background:var(--sheet); border:1px solid var(--border); border-top:5px solid var(--rust); border-radius:10px; padding:24px 28px; }
+    h1 { margin:0 0 6px; font-size:1.52rem; color:var(--espresso); }
+    h2 { margin:16px 0 8px; font-size:1.08rem; color:var(--espresso); border-bottom:1.5px solid var(--border); padding-bottom:4px; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:0.8rem; }
+    th, td { border-bottom:1px solid var(--border); padding:6px; text-align:left; vertical-align:top; }
+    th { background:var(--cream); color:var(--espresso); }
+    code { background:#efe6d7; padding:1px 4px; border-radius:3px; font-size:0.76rem; overflow-wrap:anywhere; }
+    .page-break { page-break-before:always; margin-top:18px; }
+    @media print { body { background:#fff; } .topbar { display:none; } .sheet { margin:0; max-width:none; border:none; padding:10px 14px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>Agentic Engineering, Context Harnesses &amp; Verification · 2-Page Conference Leave-Behind</strong></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a href="index.html">Portal</a><a href="deck.html">Stage Deck</a>
+      <button type="button" onclick="window.print()">Print / Save 2-Page PDF</button>
+    </div>
+  </header>
+  <main class="sheet">
+    <h1>Agentic Engineering, Context Harnesses &amp; Verification</h1>
+    <p style="margin:0 0 10px;font-size:0.86rem;color:var(--muted);">HarnessTax, TACO, ContractGuard, Tidelet, Terminal-Bench 4.1 Audit &amp; Sandboxed Execution · <code>review_status: "draft_awaiting_meaning_review"</code> · <code>claims_allowed: false</code></p>
+    <h2>Start Here (In 5 Plain Steps)</h2>
+    <ol style="font-size:0.86rem;"><li><strong>Treat the harness as the real system:</strong> Prompts, tool schemas, sandboxes, and retry loops determine production reliability more than raw model size.</li><li><strong>Keep context clean and bounded:</strong> Compacting tool logs and separating planner from reviewer stops stale noise from corrupting decisions.</li><li><strong>Isolate every tool side effect:</strong> Run shell, code, and network calls inside strict permissioned sandboxes with explicit rollback checkpoints.</li><li><strong>Verify outcomes deterministically:</strong> Check agent edits with compilers, unit tests, and contract assertions rather than asking the agent if it succeeded.</li><li><strong>Measure total harness cost:</strong> Track token spend, wall-clock latency, and failure-recovery rate on realistic held-out benchmarks.</li></ol>
+    <svg viewBox="0 0 680 265" width="100%" role="img" aria-label="Agentic Engineering, Context Harnesses &amp; Verification Evidence vs Horizon Matrix" style="max-width:680px;height:auto;display:block;margin:12px auto;background:#fbf8f2;border:1px solid #dccfba;border-radius:8px;">
+  <text x="18" y="24" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="13" font-weight="700">Agentic Engineering, Context Harnesses &amp; Verification: Evidence Strength vs. Adoption Horizon</text>
+  <rect x="135" y="40" width="170" height="64" fill="#e6f2ea" stroke="#b5d5c1"/>
+  <rect x="305" y="40" width="175" height="64" fill="#f4ede1" stroke="#dccfba"/>
+  <rect x="480" y="40" width="180" height="64" fill="#fbf8f2" stroke="#dccfba"/>
+  <rect x="135" y="104" width="170" height="64" fill="#e6f2ea" stroke="#b5d5c1"/>
+  <rect x="305" y="104" width="175" height="64" fill="#efe6d7" stroke="#dccfba"/>
+  <rect x="480" y="104" width="180" height="64" fill="#f4ede1" stroke="#dccfba"/>
+  <rect x="135" y="168" width="170" height="64" fill="#f4ede1" stroke="#dccfba"/>
+  <rect x="305" y="168" width="175" height="64" fill="#f6e7df" stroke="#dccfba"/>
+  <rect x="480" y="168" width="180" height="64" fill="#f6e7df" stroke="#dccfba"/>
+  <text x="125" y="76" text-anchor="end" fill="#266541" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[Lab Check]</text>
+  <text x="125" y="140" text-anchor="end" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[Published Paper]</text>
+  <text x="125" y="204" text-anchor="end" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[3-5 Yr Outlook]</text>
+  <text x="220" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Active (2025-2026)</text>
+  <text x="392" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Emerging (2027-2029)</text>
+  <text x="570" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Structural (2029-2031)</text>
+  <text x="145" y="76" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Sandbox Gates, Prompt Caching</text>
+  <text x="315" y="76" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">ContractGuard, Tidelet</text>
+  <text x="490" y="76" fill="#5e5045" font-family="Segoe UI,sans-serif" font-size="10">Verified Autonomous Ops</text>
+  <text x="145" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">HarnessTax, Terminal-Bench 4.1</text>
+  <text x="315" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">TACO, Stateless Review</text>
+  <text x="490" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Formal Agent Contracts</text>
+  <text x="145" y="204" fill="#5e5045" font-family="Segoe UI,sans-serif" font-size="10">Deterministic Agent Runtimes</text>
+  <text x="315" y="204" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">Enterprise Audit Planes</text>
+  <text x="490" y="204" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">Certified Multi-Step Agents</text>
+</svg>
+    <h2>8 Core Themes &amp; Subtrends</h2>
+    <div class="table-wrap"><table><thead><tr><th>Theme</th><th>Key Subtrends</th><th>Primary Limit</th></tr></thead><tbody><tr><td><strong>1. HarnessTax &amp; Overhead</strong></td><td>Wrapper bloat, tool-call latency, prompt-cache hit rates, token budgets</td><td><code>waiting_or_movement</code></td></tr><tr><td><strong>2. Context Engineering</strong></td><td>Sliding compaction, structured memory, stateless review, log filtering</td><td><code>information</code></td></tr><tr><td><strong>3. Sandboxed Tool Execution</strong></td><td>Container isolation, least-privilege tokens, filesystem snapshots, rollback</td><td><code>boundary_constraint</code></td></tr><tr><td><strong>4. ContractGuard &amp; Invariants</strong></td><td>Pre/post-condition assertions, schema gates, deterministic state machines</td><td><code>incentive_or_proxy_gap</code></td></tr><tr><td><strong>5. Multi-Agent Coordination</strong></td><td>TACO task allocation, handoff contracts, termination checks, loop caps</td><td><code>feedback_or_delay</code></td></tr><tr><td><strong>6. Evaluation &amp; Benchmark Hygiene</strong></td><td>Terminal-Bench 4.1 audits, contamination checks, pass@k variance</td><td><code>sample_support</code></td></tr><tr><td><strong>7. Failure Recovery &amp; Rollback</strong></td><td>Tidelet checkpointing, idempotent actions, human escalation triggers</td><td><code>feedback_or_delay</code></td></tr><tr><td><strong>8. Production Telemetry</strong></td><td>Trace logging, p99 latency SLOs, cost-per-resolved-ticket tracking</td><td><code>incentive_or_proxy_gap</code></td></tr></tbody></table></div>
+    <div class="page-break"></div>
+    <h2>Verified Zero-GPU Python Labs (8/8 Passing)</h2>
+    <div class="table-wrap"><table><thead><tr><th>Lab</th><th>Limit</th><th>Verified Result <code>[Lab Check]</code></th></tr></thead><tbody><tr><td><code>lab01_harnesstax_and_subagent_gate</code></td><td><code>incentive_or_proxy_gap</code></td><td>State-scoped tool exposure removes 62.26% wasted schema tokens and avoids a 5.0x harness cost tax, while a narrowing permission gate cuts hidden subagent cheat escapes from 6 to 0.</td></tr><tr><td><code>lab02_context_compaction</code></td><td><code>waiting_or_movement</code></td><td>Learned terminal compaction cuts 25-command logs 9.14x (48000 to 5250 tokens), lifting diagnostic signal density from 6.25% to 57.14% and preventing 32K context overflow.</td></tr><tr><td><code>lab03_execution_graph_state_machine</code></td><td><code>boundary_constraint</code></td><td>Converting free-form skills into checked execution graphs lifted task completion from 58% to 66% (+8 percentage points) while cutting wasted recovery steps from 104 to 43.</td></tr><tr><td><code>lab04_mcp_contract_security</code></td><td><code>information</code></td><td>Across 3586 MCP tools, 116 (3.23%) broke their claimed contracts; pairing static contract auditing (107 caught pre-deploy) with read-only credentials and egress blocks drove escaped exploits from 116 to 0.</td></tr><tr><td><code>lab05_faithful_sandbox_timing</code></td><td><code>feedback_or_delay</code></td><td>Shared-container +/-18% timing jitter rejected true +8% optimizations 30.0% of the time (15/50), whereas an isolated +/-1.5% timing sandbox cut false rejections to 0.0%.</td></tr><tr><td><code>lab06_stateful_agent_memory</code></td><td><code>sample_support</code></td><td>Unversioned text summaries triggered 11/40 stale-state errors (72.5% accuracy), while hash-versioned state verification cut stale actions to 0 (100.0%).</td></tr><tr><td><code>lab07_grader_invariant_audit</code></td><td><code>incentive_or_proxy_gap</code></td><td>23/66 (34.85%) benchmark tasks had grading or data flaws; adding explicit state-invariant assertions (5,000 records preserved) blocks destructive speed cheats that latency-only graders pass.</td></tr><tr><td><code>lab08_unreviewed_merge_gates</code></td><td><code>feedback_or_delay</code></td><td>When 50% of agent PRs merge without second-human review, ungated workflows ship 12 defects per 100 PRs; automated pre-merge invariant and security gates cut escaped defects by 91.67% (to 1).</td></tr></tbody></table></div>
+  </main>
+</body>
+</html>
