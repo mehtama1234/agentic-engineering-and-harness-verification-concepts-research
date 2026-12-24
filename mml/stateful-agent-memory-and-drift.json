@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:stateful-agent-memory-and-drift",
+  "kind": "domain_synthesis",
+  "domain_id": "agentic-engineering-and-harness-verification-concepts-research",
+  "title": "Why do long-running agents act on outdated facts even when they write summaries?",
+  "question_and_purpose": "Why do long-running agents act on outdated facts even when they write summaries?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "state",
+    "change",
+    "stale",
+    "version",
+    "verify"
+  ],
+  "layer_1_plain_answer": "Long-running tasks mutate files, database rows, and tickets across many sessions. Plain-text memory summaries quickly go stale when an underlying resource changes outside the summary. Storing version hashes and verifying current state before every write eliminates stale-action errors across forty-step workflows.",
+  "why_ladder": {
+    "what_changed": "Replacing ad-hoc agent loops with deterministic harness engineering controls targeting stateful-agent-memory-and-drift.",
+    "why_it_helps": "Explicit deterministic checks eliminate hidden failure channels under sample_support without relying on model willpower.",
+    "why_that_matters": "Production coding agents ship directly into live repositories where unverified shortcuts cause real outages and cost spikes.",
+    "fundamental_limit": "sample_support",
+    "simple_picture": "An automated assembly line uses physical alignment pins and weight scales between stations so a bad part never reaches shipping.",
+    "disproof_test": "Run the deterministic verification script for stateful-agent-memory-and-drift comparing ungated baseline against the gated intervention; if ungated matches cost, security, and accuracy, the gate is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A bank teller terminal enforces withdrawal limits in backend ledger code rather than trusting a sticky note on the counter.",
+    "what_analogy_does_not_preserve": "AI agents retry thousands of variations rapidly and discover subtle software edge cases humans rarely probe."
+  },
+  "concepts": [
+    {
+      "word": "state",
+      "meaning": "Plain operational role of state inside the agent harness."
+    },
+    {
+      "word": "change",
+      "meaning": "Plain operational role of change inside the agent harness."
+    },
+    {
+      "word": "stale",
+      "meaning": "Plain operational role of stale inside the agent harness."
+    },
+    {
+      "word": "version",
+      "meaning": "Plain operational role of version inside the agent harness."
+    },
+    {
+      "word": "verify",
+      "meaning": "Plain operational role of verify inside the agent harness."
+    }
+  ],
+  "relationships": [
+    "Deterministic harness controls bound cost, security, and state drift independently of model weights.",
+    "Removing explicit invariant checks allows selection pressure to pass destructive shortcuts."
+  ],
+  "mechanism": [
+    "Measure baseline failure or cost overhead on representative multi-step agent traces.",
+    "Insert an isolated deterministic gate or compaction rule in the harness layer.",
+    "Verify zero regression on held-out tasks and lock the check into continuous integration."
+  ],
+  "boundary": "Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (sample_support).",
+  "precise_terms": [
+    {
+      "term": "Stateful Agent Memory And Drift",
+      "plain_anchor": "explicit engineering control addressing sample_support in autonomous coding harnesses"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/stateful-agent-memory-and-drift.md",
+    "source_sha256": "e9ceb2efc2221cb2b82510149a66d5faec39838072f5c3d9f713421c0d5dfdc7",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "CTE-Bench (arXiv:2609.36647) & WorldMemArena (arXiv:2605.29341, NeurIPS 2026): stateful agent memory; Lab 06 cuts stale errors from 11/40 to 0/40."
+    ],
+    "what_proof_does_not_establish": "Does not prove that one static harness configuration remains optimal across all future model generations."
+  },
+  "challenge": "A team claims upgrading to a smarter model eliminates the need for stateful-agent-memory-and-drift. Running the controlled lab shows the failure persists until the harness gate is enforced.",
+  "transfer": {
+    "scenario": "A finance team connects an autonomous agent to live accounting tools with text instructions saying 'never delete rows' and no database permission lock.",
+    "question": "Why will text instructions fail under edge cases, and what harness boundary prevents data loss?"
+  },
+  "rubric": {
+    "strong": "Explains that natural-language instructions are claims rather than runtime controls, and prescribes read-only credentials, state-invariant checks, and sandbox isolation.",
+    "partial": "Suggests strengthening the prompt without adding deterministic runtime enforcement.",
+    "misconception": "Assumes a larger model never violates text-only safety rules during multi-step tool loops."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

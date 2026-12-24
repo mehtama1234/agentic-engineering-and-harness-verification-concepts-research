@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.1",
+  "repository": "agentic-engineering-and-harness-verification-concepts-research",
+  "generated_utc": "2026-12-24T01:55:24Z",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false,
+  "counts": {
+    "frontier_source_excerpts": 8,
+    "mined_linkedin_posts": 90,
+    "total_pinned_sources": 98
+  },
+  "frontier_sources": [
+    {
+      "path": "raw-material/frontier-sources/contractguard-mcp-tool-security-auditing-2026.md",
+      "filename": "contractguard-mcp-tool-security-auditing-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1355,
+      "sha256": "e2aac11abdf014597f466c052de566e22d051b84be89cef255fb8200ed6e5b00"
+    },
+    {
+      "path": "raw-material/frontier-sources/cte-bench-worldmemarena-stateful-agent-memory-2026.md",
+      "filename": "cte-bench-worldmemarena-stateful-agent-memory-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1232,
+      "sha256": "92339882b8f01c539e25e5e8ebb4f4be56c3e20492da0fc2f803c70bad864d58"
+    },
+    {
+      "path": "raw-material/frontier-sources/harnesstax-coding-agent-cost-and-subagent-hacking-2026.md",
+      "filename": "harnesstax-coding-agent-cost-and-subagent-hacking-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1760,
+      "sha256": "56c104dca9309379f6b4caf38b6664e18b889b891280ec5c84bc6862c465cdd0"
+    },
+    {
+      "path": "raw-material/frontier-sources/skills-to-execution-graphs-and-state-machines-2026.md",
+      "filename": "skills-to-execution-graphs-and-state-machines-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1158,
+      "sha256": "031e015ec50b8f69ddedd9be6235369932cf89cdb652d627a40f1d63355cb61e"
+    },
+    {
+      "path": "raw-material/frontier-sources/state-of-agentic-engineering-and-marathon-foresight-2026.md",
+      "filename": "state-of-agentic-engineering-and-marathon-foresight-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1336,
+      "sha256": "32b666d5b5da4fec24826f8cb42f4738de95d6d299eb704a8f13f13e334ccd50"
+    },
+    {
+      "path": "raw-material/frontier-sources/taco-terminal-output-compaction-context-engineering-2026.md",
+      "filename": "taco-terminal-output-compaction-context-engineering-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1088,
+      "sha256": "32afd97fbb4a3550aaedf3c09a3ab4b6153397e074809c591f604ce5dd93236d"
+    },
+    {
+      "path": "raw-material/frontier-sources/terminal-bench-4-audit-and-grader-completeness-2026.md",
+      "filename": "terminal-bench-4-audit-and-grader-completeness-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1525,
+      "sha256": "5fdc2850d1faad1cec4c8c9174b5191503f65076660c8fd5ad32362cd66d991a"
+    },
+    {
+      "path": "raw-material/frontier-sources/tidelet-faithful-timing-sandboxes-2026.md",
+      "filename": "tidelet-faithful-timing-sandboxes-2026.md",
+      "category": "frontier_source_excerpt",
+      "bytes": 1181,
+      "sha256": "602b59af9e0d8e9cc727382ce1a3028163b952d77a30f07c86c14e166d12b9e0"
+    }
+  ],
+  "linkedin_pack_manifest": "raw-material/uploaded/linkedin/index.json"
+}

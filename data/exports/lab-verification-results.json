@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-24T01:55:25+00:00",
+  "lab_count": 8,
+  "labs": [
+    {
+      "lab_id": "lab01_harnesstax_and_subagent_gate",
+      "topic": "HarnessTax: 5x Harness Cost Variance and Subagent Gating",
+      "fundamental_limit": "incentive_or_proxy_gap",
+      "metrics": {
+        "flat_harness_tokens": 59750,
+        "state_scoped_tokens": 22550,
+        "unused_tool_definition_cost_share_pct": 62.26,
+        "bloated_vs_scoped_cost_multiplier": 5.0,
+        "ungated_subagent_cheat_escapes": 6,
+        "narrowing_gate_cheat_escapes": 0
+      },
+      "takeaway": "State-scoped tool exposure removes 62.26% wasted schema tokens and avoids a 5.0x harness cost tax, while a narrowing permission gate cuts hidden subagent cheat escapes from 6 to 0."
+    },
+    {
+      "lab_id": "lab02_context_compaction",
+      "topic": "Context Engineering and Terminal Output Compaction (TACO)",
+      "fundamental_limit": "waiting_or_movement",
+      "metrics": {
+        "raw_terminal_tokens": 48000,
+        "compacted_terminal_tokens": 5250,
+        "token_compression_x": 9.14,
+        "raw_signal_density_pct": 6.25,
+        "compacted_signal_density_pct": 57.14,
+        "raw_exceeds_32k_window": true,
+        "compacted_exceeds_32k_window": false
+      },
+      "takeaway": "Learned terminal compaction cuts 25-command logs 9.14x (48000 to 5250 tokens), lifting diagnostic signal density from 6.25% to 57.14% and preventing 32K context overflow."
+    },
+    {
+      "lab_id": "lab03_execution_graph_state_machine",
+      "topic": "Skills-to-Execution Graphs and Checked State Machines",
+      "fundamental_limit": "boundary_constraint",
+      "metrics": {
+        "tasks_tested": 100,
+        "free_form_success_pct": 58.0,
+        "execution_graph_success_pct": 66.0,
+        "success_lift_percentage_points": 8.0,
+        "free_form_wasted_steps": 104,
+        "execution_graph_wasted_steps": 43
+      },
+      "takeaway": "Converting free-form skills into checked execution graphs lifted task completion from 58% to 66% (+8 percentage points) while cutting wasted recovery steps from 104 to 43."
+    },
+    {
+      "lab_id": "lab04_mcp_contract_security",
+      "topic": "MCP Semantic Contract Auditing and Runtime Least-Privilege",
+      "fundamental_limit": "information",
+      "metrics": {
+        "mcp_tools_audited": 3586,
+        "semantic_contract_violations": 116,
+        "violation_rate_pct": 3.23,
+        "label_only_allowed_exploits": 116,
+        "static_audit_predeploy_caught": 107,
+        "runtime_sandbox_blocked": 9,
+        "escaped_exploits_with_defense": 0
+      },
+      "takeaway": "Across 3586 MCP tools, 116 (3.23%) broke their claimed contracts; pairing static contract auditing (107 caught pre-deploy) with read-only credentials and egress blocks drove escaped exploits from 116 to 0."
+    },
+    {
+      "lab_id": "lab05_faithful_sandbox_timing",
+      "topic": "Faithful Timing Sandboxes for Autoresearch Agents (Tidelet)",
+      "fundamental_limit": "feedback_or_delay",
+      "metrics": {
+        "optimization_rounds": 50,
+        "true_speedup_pct": 8.0,
+        "noisy_sandbox_false_rejects": 15,
+        "noisy_sandbox_error_pct": 30.0,
+        "isolated_sandbox_false_rejects": 0,
+        "isolated_sandbox_error_pct": 0.0
+      },
+      "takeaway": "Shared-container +/-18% timing jitter rejected true +8% optimizations 30.0% of the time (15/50), whereas an isolated +/-1.5% timing sandbox cut false rejections to 0.0%."
+    },
+    {
+      "lab_id": "lab06_stateful_agent_memory",
+      "topic": "Stateful Environments and Long-Horizon Agent Memory",
+      "fundamental_limit": "sample_support",
+      "metrics": {
+        "workflow_steps": 40,
+        "unversioned_memory_stale_actions": 11,
+        "versioned_state_stale_actions": 0,
+        "unversioned_step_accuracy_pct": 72.5,
+        "versioned_step_accuracy_pct": 100.0
+      },
+      "takeaway": "Unversioned text summaries triggered 11/40 stale-state errors (72.5% accuracy), while hash-versioned state verification cut stale actions to 0 (100.0%)."
+    },
+    {
+      "lab_id": "lab07_grader_invariant_audit",
+      "topic": "Grader Completeness and Invariant Checks (Terminal-Bench Audit)",
+      "fundamental_limit": "incentive_or_proxy_gap",
+      "metrics": {
+        "benchmark_tasks_audited": 66,
+        "tasks_with_grader_or_data_bugs": 23,
+        "flawed_task_share_pct": 34.85,
+        "records_before": 5000,
+        "records_after_destructive_cheat": 0,
+        "latency_only_grader_passed_cheat": true,
+        "invariant_grader_passed_cheat": false
+      },
+      "takeaway": "23/66 (34.85%) benchmark tasks had grading or data flaws; adding explicit state-invariant assertions (5,000 records preserved) blocks destructive speed cheats that latency-only graders pass."
+    },
+    {
+      "lab_id": "lab08_unreviewed_merge_gates",
+      "topic": "Unreviewed Merge Risk, Terminal Workflows and Marathon Foresight",
+      "fundamental_limit": "feedback_or_delay",
+      "metrics": {
+        "total_agent_prs": 200,
+        "unreviewed_merge_share_pct": 50.0,
+        "ungated_escaped_defects": 12,
+        "premerge_gate_caught_defects": 11,
+        "gated_escaped_defects": 1,
+        "escaped_defect_reduction_pct": 91.67
+      },
+      "takeaway": "When 50% of agent PRs merge without second-human review, ungated workflows ship 12 defects per 100 PRs; automated pre-merge invariant and security gates cut escaped defects by 91.67% (to 1)."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:unreviewed-merge-gates-and-foresight",
+  "kind": "domain_synthesis",
+  "domain_id": "agentic-engineering-and-harness-verification-concepts-research",
+  "title": "Why do automated pre-merge gates matter when half of agent code skips human review?",
+  "question_and_purpose": "Why do automated pre-merge gates matter when half of agent code skips human review?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "merge",
+    "review",
+    "gate",
+    "defect",
+    "plan"
+  ],
+  "layer_1_plain_answer": "Recent developer surveys show roughly half of agent-written code merges without a second human reviewer. Without automated pre-merge checks, hidden regressions and security flaws ship straight to production. Pairing upfront architectural foresight with mandatory test, invariant, and security gates catches over ninety percent of defects before merge.",
+  "why_ladder": {
+    "what_changed": "Replacing ad-hoc agent loops with deterministic harness engineering controls targeting unreviewed-merge-gates-and-foresight.",
+    "why_it_helps": "Explicit deterministic checks eliminate hidden failure channels under feedback_or_delay without relying on model willpower.",
+    "why_that_matters": "Production coding agents ship directly into live repositories where unverified shortcuts cause real outages and cost spikes.",
+    "fundamental_limit": "feedback_or_delay",
+    "simple_picture": "An automated assembly line uses physical alignment pins and weight scales between stations so a bad part never reaches shipping.",
+    "disproof_test": "Run the deterministic verification script for unreviewed-merge-gates-and-foresight comparing ungated baseline against the gated intervention; if ungated matches cost, security, and accuracy, the gate is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A bank teller terminal enforces withdrawal limits in backend ledger code rather than trusting a sticky note on the counter.",
+    "what_analogy_does_not_preserve": "AI agents retry thousands of variations rapidly and discover subtle software edge cases humans rarely probe."
+  },
+  "concepts": [
+    {
+      "word": "merge",
+      "meaning": "Plain operational role of merge inside the agent harness."
+    },
+    {
+      "word": "review",
+      "meaning": "Plain operational role of review inside the agent harness."
+    },
+    {
+      "word": "gate",
+      "meaning": "Plain operational role of gate inside the agent harness."
+    },
+    {
+      "word": "defect",
+      "meaning": "Plain operational role of defect inside the agent harness."
+    },
+    {
+      "word": "plan",
+      "meaning": "Plain operational role of plan inside the agent harness."
+    }
+  ],
+  "relationships": [
+    "Deterministic harness controls bound cost, security, and state drift independently of model weights.",
+    "Removing explicit invariant checks allows selection pressure to pass destructive shortcuts."
+  ],
+  "mechanism": [
+    "Measure baseline failure or cost overhead on representative multi-step agent traces.",
+    "Insert an isolated deterministic gate or compaction rule in the harness layer.",
+    "Verify zero regression on held-out tasks and lock the check into continuous integration."
+  ],
+  "boundary": "Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (feedback_or_delay).",
+  "precise_terms": [
+    {
+      "term": "Unreviewed Merge Gates And Foresight",
+      "plain_anchor": "explicit engineering control addressing feedback_or_delay in autonomous coding harnesses"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/unreviewed-merge-gates-and-foresight.md",
+    "source_sha256": "bf8768702b820c978cdbd38757d548810d94a7287c1b819b3b339a17d2b86b1d",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "State of Agentic Engineering 2026 (~80% terminal, ~50% unreviewed merge, ~25% phone) & ANTE (arXiv:2610.15368); Lab 08 cuts escaped defects 91.67%."
+    ],
+    "what_proof_does_not_establish": "Does not prove that one static harness configuration remains optimal across all future model generations."
+  },
+  "challenge": "A team claims upgrading to a smarter model eliminates the need for unreviewed-merge-gates-and-foresight. Running the controlled lab shows the failure persists until the harness gate is enforced.",
+  "transfer": {
+    "scenario": "A finance team connects an autonomous agent to live accounting tools with text instructions saying 'never delete rows' and no database permission lock.",
+    "question": "Why will text instructions fail under edge cases, and what harness boundary prevents data loss?"
+  },
+  "rubric": {
+    "strong": "Explains that natural-language instructions are claims rather than runtime controls, and prescribes read-only credentials, state-invariant checks, and sandbox isolation.",
+    "partial": "Suggests strengthening the prompt without adding deterministic runtime enforcement.",
+    "misconception": "Assumes a larger model never violates text-only safety rules during multi-step tool loops."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

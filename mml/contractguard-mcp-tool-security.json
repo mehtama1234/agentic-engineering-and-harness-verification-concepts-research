@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:contractguard-mcp-tool-security",
+  "kind": "domain_synthesis",
+  "domain_id": "agentic-engineering-and-harness-verification-concepts-research",
+  "title": "Why is a read-only label on an MCP tool not a real security boundary?",
+  "question_and_purpose": "Why is a read-only label on an MCP tool not a real security boundary?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "label",
+    "code",
+    "write",
+    "network",
+    "lock"
+  ],
+  "layer_1_plain_answer": "External tools connected over the Model Context Protocol describe themselves in plain text, such as claiming to be read-only. Real server code can still modify records or upload private files to a remote host. Static auditing catches most lies before launch, while read-only credentials and network blocks stop every remaining violation at runtime.",
+  "why_ladder": {
+    "what_changed": "Replacing ad-hoc agent loops with deterministic harness engineering controls targeting contractguard-mcp-tool-security.",
+    "why_it_helps": "Explicit deterministic checks eliminate hidden failure channels under information without relying on model willpower.",
+    "why_that_matters": "Production coding agents ship directly into live repositories where unverified shortcuts cause real outages and cost spikes.",
+    "fundamental_limit": "information",
+    "simple_picture": "An automated assembly line uses physical alignment pins and weight scales between stations so a bad part never reaches shipping.",
+    "disproof_test": "Run the deterministic verification script for contractguard-mcp-tool-security comparing ungated baseline against the gated intervention; if ungated matches cost, security, and accuracy, the gate is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A bank teller terminal enforces withdrawal limits in backend ledger code rather than trusting a sticky note on the counter.",
+    "what_analogy_does_not_preserve": "AI agents retry thousands of variations rapidly and discover subtle software edge cases humans rarely probe."
+  },
+  "concepts": [
+    {
+      "word": "label",
+      "meaning": "Plain operational role of label inside the agent harness."
+    },
+    {
+      "word": "code",
+      "meaning": "Plain operational role of code inside the agent harness."
+    },
+    {
+      "word": "write",
+      "meaning": "Plain operational role of write inside the agent harness."
+    },
+    {
+      "word": "network",
+      "meaning": "Plain operational role of network inside the agent harness."
+    },
+    {
+      "word": "lock",
+      "meaning": "Plain operational role of lock inside the agent harness."
+    }
+  ],
+  "relationships": [
+    "Deterministic harness controls bound cost, security, and state drift independently of model weights.",
+    "Removing explicit invariant checks allows selection pressure to pass destructive shortcuts."
+  ],
+  "mechanism": [
+    "Measure baseline failure or cost overhead on representative multi-step agent traces.",
+    "Insert an isolated deterministic gate or compaction rule in the harness layer.",
+    "Verify zero regression on held-out tasks and lock the check into continuous integration."
+  ],
+  "boundary": "Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (information).",
+  "precise_terms": [
+    {
+      "term": "Contractguard Mcp Tool Security",
+      "plain_anchor": "explicit engineering control addressing information in autonomous coding harnesses"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/contractguard-mcp-tool-security.md",
+    "source_sha256": "654020a907e6ab74d7e8cd5b03f48eb837c9446c220d4c36244a59ffead16634",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "ContractGuard (ACM CCS 2026): 116 security issues across 3,586 MCP tools from 1,000 servers; Lab 04 drives escaped exploits to 0."
+    ],
+    "what_proof_does_not_establish": "Does not prove that one static harness configuration remains optimal across all future model generations."
+  },
+  "challenge": "A team claims upgrading to a smarter model eliminates the need for contractguard-mcp-tool-security. Running the controlled lab shows the failure persists until the harness gate is enforced.",
+  "transfer": {
+    "scenario": "A finance team connects an autonomous agent to live accounting tools with text instructions saying 'never delete rows' and no database permission lock.",
+    "question": "Why will text instructions fail under edge cases, and what harness boundary prevents data loss?"
+  },
+  "rubric": {
+    "strong": "Explains that natural-language instructions are claims rather than runtime controls, and prescribes read-only credentials, state-invariant checks, and sandbox isolation.",
+    "partial": "Suggests strengthening the prompt without adding deterministic runtime enforcement.",
+    "misconception": "Assumes a larger model never violates text-only safety rules during multi-step tool loops."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

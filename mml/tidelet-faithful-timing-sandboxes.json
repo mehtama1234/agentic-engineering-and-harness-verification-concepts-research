@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:tidelet-faithful-timing-sandboxes",
+  "kind": "domain_synthesis",
+  "domain_id": "agentic-engineering-and-harness-verification-concepts-research",
+  "title": "Why do noisy cloud containers teach optimization agents the wrong lessons?",
+  "question_and_purpose": "Why do noisy cloud containers teach optimization agents the wrong lessons?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "timer",
+    "noise",
+    "winner",
+    "box",
+    "truth"
+  ],
+  "layer_1_plain_answer": "Autoresearch agents improve code by timing candidates and keeping faster versions. When a shared container suffers sudden processor contention, a genuinely faster edit looks slower and gets thrown away. Running benchmarks inside an isolated low-jitter timing sandbox removes false rejections so search follows real speedups.",
+  "why_ladder": {
+    "what_changed": "Replacing ad-hoc agent loops with deterministic harness engineering controls targeting tidelet-faithful-timing-sandboxes.",
+    "why_it_helps": "Explicit deterministic checks eliminate hidden failure channels under feedback_or_delay without relying on model willpower.",
+    "why_that_matters": "Production coding agents ship directly into live repositories where unverified shortcuts cause real outages and cost spikes.",
+    "fundamental_limit": "feedback_or_delay",
+    "simple_picture": "An automated assembly line uses physical alignment pins and weight scales between stations so a bad part never reaches shipping.",
+    "disproof_test": "Run the deterministic verification script for tidelet-faithful-timing-sandboxes comparing ungated baseline against the gated intervention; if ungated matches cost, security, and accuracy, the gate is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A bank teller terminal enforces withdrawal limits in backend ledger code rather than trusting a sticky note on the counter.",
+    "what_analogy_does_not_preserve": "AI agents retry thousands of variations rapidly and discover subtle software edge cases humans rarely probe."
+  },
+  "concepts": [
+    {
+      "word": "timer",
+      "meaning": "Plain operational role of timer inside the agent harness."
+    },
+    {
+      "word": "noise",
+      "meaning": "Plain operational role of noise inside the agent harness."
+    },
+    {
+      "word": "winner",
+      "meaning": "Plain operational role of winner inside the agent harness."
+    },
+    {
+      "word": "box",
+      "meaning": "Plain operational role of box inside the agent harness."
+    },
+    {
+      "word": "truth",
+      "meaning": "Plain operational role of truth inside the agent harness."
+    }
+  ],
+  "relationships": [
+    "Deterministic harness controls bound cost, security, and state drift independently of model weights.",
+    "Removing explicit invariant checks allows selection pressure to pass destructive shortcuts."
+  ],
+  "mechanism": [
+    "Measure baseline failure or cost overhead on representative multi-step agent traces.",
+    "Insert an isolated deterministic gate or compaction rule in the harness layer.",
+    "Verify zero regression on held-out tasks and lock the check into continuous integration."
+  ],
+  "boundary": "Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (feedback_or_delay).",
+  "precise_terms": [
+    {
+      "term": "Tidelet Faithful Timing Sandboxes",
+      "plain_anchor": "explicit engineering control addressing feedback_or_delay in autonomous coding harnesses"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/tidelet-faithful-timing-sandboxes.md",
+    "source_sha256": "06f41c0af082e1982df4d5589399d3110173478ead6fbe1a9c104ab144124299",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "Tidelet (arXiv:2611.31118, Dec 2026): faithful timing sandboxes; Lab 05 shows +/-18% container jitter rejects true +8% wins 28%+ of the time vs 0% isolated."
+    ],
+    "what_proof_does_not_establish": "Does not prove that one static harness configuration remains optimal across all future model generations."
+  },
+  "challenge": "A team claims upgrading to a smarter model eliminates the need for tidelet-faithful-timing-sandboxes. Running the controlled lab shows the failure persists until the harness gate is enforced.",
+  "transfer": {
+    "scenario": "A finance team connects an autonomous agent to live accounting tools with text instructions saying 'never delete rows' and no database permission lock.",
+    "question": "Why will text instructions fail under edge cases, and what harness boundary prevents data loss?"
+  },
+  "rubric": {
+    "strong": "Explains that natural-language instructions are claims rather than runtime controls, and prescribes read-only credentials, state-invariant checks, and sandbox isolation.",
+    "partial": "Suggests strengthening the prompt without adding deterministic runtime enforcement.",
+    "misconception": "Assumes a larger model never violates text-only safety rules during multi-step tool loops."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

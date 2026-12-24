@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:taco-context-compaction-and-budgeting",
+  "kind": "domain_synthesis",
+  "domain_id": "agentic-engineering-and-harness-verification-concepts-research",
+  "title": "Why do raw build logs break coding agents long before the task finishes?",
+  "question_and_purpose": "Why do raw build logs break coding agents long before the task finishes?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "log",
+    "noise",
+    "error",
+    "window",
+    "rule"
+  ],
+  "layer_1_plain_answer": "Coding agents run dozens of build and test commands that print thousands of repetitive status lines. Flooding the context window with boilerplate pushes real compiler errors out of focus and inflates token bills. Learned compaction rules strip repetitive lines while keeping exact error traces. That shrinks logs nine times and stops thirty-two-thousand-token overflows.",
+  "why_ladder": {
+    "what_changed": "Replacing ad-hoc agent loops with deterministic harness engineering controls targeting taco-context-compaction-and-budgeting.",
+    "why_it_helps": "Explicit deterministic checks eliminate hidden failure channels under waiting_or_movement without relying on model willpower.",
+    "why_that_matters": "Production coding agents ship directly into live repositories where unverified shortcuts cause real outages and cost spikes.",
+    "fundamental_limit": "waiting_or_movement",
+    "simple_picture": "An automated assembly line uses physical alignment pins and weight scales between stations so a bad part never reaches shipping.",
+    "disproof_test": "Run the deterministic verification script for taco-context-compaction-and-budgeting comparing ungated baseline against the gated intervention; if ungated matches cost, security, and accuracy, the gate is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A bank teller terminal enforces withdrawal limits in backend ledger code rather than trusting a sticky note on the counter.",
+    "what_analogy_does_not_preserve": "AI agents retry thousands of variations rapidly and discover subtle software edge cases humans rarely probe."
+  },
+  "concepts": [
+    {
+      "word": "log",
+      "meaning": "Plain operational role of log inside the agent harness."
+    },
+    {
+      "word": "noise",
+      "meaning": "Plain operational role of noise inside the agent harness."
+    },
+    {
+      "word": "error",
+      "meaning": "Plain operational role of error inside the agent harness."
+    },
+    {
+      "word": "window",
+      "meaning": "Plain operational role of window inside the agent harness."
+    },
+    {
+      "word": "rule",
+      "meaning": "Plain operational role of rule inside the agent harness."
+    }
+  ],
+  "relationships": [
+    "Deterministic harness controls bound cost, security, and state drift independently of model weights.",
+    "Removing explicit invariant checks allows selection pressure to pass destructive shortcuts."
+  ],
+  "mechanism": [
+    "Measure baseline failure or cost overhead on representative multi-step agent traces.",
+    "Insert an isolated deterministic gate or compaction rule in the harness layer.",
+    "Verify zero regression on held-out tasks and lock the check into continuous integration."
+  ],
+  "boundary": "Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (waiting_or_movement).",
+  "precise_terms": [
+    {
+      "term": "Taco Context Compaction And Budgeting",
+      "plain_anchor": "explicit engineering control addressing waiting_or_movement in autonomous coding harnesses"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/taco-context-compaction-and-budgeting.md",
+    "source_sha256": "f93648a67c5ed80ccbce9458773115e0e961ad86794ffb060e7ad9305af0771a",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "TACO (NeurIPS 2026, arXiv:2604.19572): learned terminal compaction rules; Lab 02 cuts 25-command logs 9.14x and raises signal density from 6.25% to 57.14%."
+    ],
+    "what_proof_does_not_establish": "Does not prove that one static harness configuration remains optimal across all future model generations."
+  },
+  "challenge": "A team claims upgrading to a smarter model eliminates the need for taco-context-compaction-and-budgeting. Running the controlled lab shows the failure persists until the harness gate is enforced.",
+  "transfer": {
+    "scenario": "A finance team connects an autonomous agent to live accounting tools with text instructions saying 'never delete rows' and no database permission lock.",
+    "question": "Why will text instructions fail under edge cases, and what harness boundary prevents data loss?"
+  },
+  "rubric": {
+    "strong": "Explains that natural-language instructions are claims rather than runtime controls, and prescribes read-only credentials, state-invariant checks, and sandbox isolation.",
+    "partial": "Suggests strengthening the prompt without adding deterministic runtime enforcement.",
+    "misconception": "Assumes a larger model never violates text-only safety rules during multi-step tool loops."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

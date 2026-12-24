@@ -1,0 +1,91 @@
+{
+  "contract": "first_principles_mml_packet.v1",
+  "id": "domain_synthesis:execution-graphs-and-state-machines",
+  "kind": "domain_synthesis",
+  "domain_id": "agentic-engineering-and-harness-verification-concepts-research",
+  "title": "Why do checked execution graphs beat loose text instructions for AI agents?",
+  "question_and_purpose": "Why do checked execution graphs beat loose text instructions for AI agents?",
+  "prior_understanding": "unknown",
+  "everyday_words": [
+    "graph",
+    "step",
+    "state",
+    "order",
+    "check"
+  ],
+  "layer_1_plain_answer": "Loose text instructions let an agent skip setup steps or repeat broken tool calls in the wrong order. Turning skills into an explicit execution graph restricts each state to only legal next actions. Invalid transitions are blocked immediately instead of wasting turns. This lifts task completion rates while cutting wasted recovery steps.",
+  "why_ladder": {
+    "what_changed": "Replacing ad-hoc agent loops with deterministic harness engineering controls targeting execution-graphs-and-state-machines.",
+    "why_it_helps": "Explicit deterministic checks eliminate hidden failure channels under boundary_constraint without relying on model willpower.",
+    "why_that_matters": "Production coding agents ship directly into live repositories where unverified shortcuts cause real outages and cost spikes.",
+    "fundamental_limit": "boundary_constraint",
+    "simple_picture": "An automated assembly line uses physical alignment pins and weight scales between stations so a bad part never reaches shipping.",
+    "disproof_test": "Run the deterministic verification script for execution-graphs-and-state-machines comparing ungated baseline against the gated intervention; if ungated matches cost, security, and accuracy, the gate is unnecessary."
+  },
+  "familiar_situation": {
+    "example": "A bank teller terminal enforces withdrawal limits in backend ledger code rather than trusting a sticky note on the counter.",
+    "what_analogy_does_not_preserve": "AI agents retry thousands of variations rapidly and discover subtle software edge cases humans rarely probe."
+  },
+  "concepts": [
+    {
+      "word": "graph",
+      "meaning": "Plain operational role of graph inside the agent harness."
+    },
+    {
+      "word": "step",
+      "meaning": "Plain operational role of step inside the agent harness."
+    },
+    {
+      "word": "state",
+      "meaning": "Plain operational role of state inside the agent harness."
+    },
+    {
+      "word": "order",
+      "meaning": "Plain operational role of order inside the agent harness."
+    },
+    {
+      "word": "check",
+      "meaning": "Plain operational role of check inside the agent harness."
+    }
+  ],
+  "relationships": [
+    "Deterministic harness controls bound cost, security, and state drift independently of model weights.",
+    "Removing explicit invariant checks allows selection pressure to pass destructive shortcuts."
+  ],
+  "mechanism": [
+    "Measure baseline failure or cost overhead on representative multi-step agent traces.",
+    "Insert an isolated deterministic gate or compaction rule in the harness layer.",
+    "Verify zero regression on held-out tasks and lock the check into continuous integration."
+  ],
+  "boundary": "Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (boundary_constraint).",
+  "precise_terms": [
+    {
+      "term": "Execution Graphs And State Machines",
+      "plain_anchor": "explicit engineering control addressing boundary_constraint in autonomous coding harnesses"
+    }
+  ],
+  "evidence": {
+    "source": "research/deep-surveys/execution-graphs-and-state-machines.md",
+    "source_sha256": "04b44e611d6929378d8db95c27c18f4e38ad5e2720f8e5287b2955ce8a88613c",
+    "inspection_scope": "complete_source_read",
+    "source_spans": [
+      "SkillsBench Dec 2026: execution graphs lifted Claude Sonnet from 53% to 67% on 27 tasks; poly state machines block illegal transitions."
+    ],
+    "what_proof_does_not_establish": "Does not prove that one static harness configuration remains optimal across all future model generations."
+  },
+  "challenge": "A team claims upgrading to a smarter model eliminates the need for execution-graphs-and-state-machines. Running the controlled lab shows the failure persists until the harness gate is enforced.",
+  "transfer": {
+    "scenario": "A finance team connects an autonomous agent to live accounting tools with text instructions saying 'never delete rows' and no database permission lock.",
+    "question": "Why will text instructions fail under edge cases, and what harness boundary prevents data loss?"
+  },
+  "rubric": {
+    "strong": "Explains that natural-language instructions are claims rather than runtime controls, and prescribes read-only credentials, state-invariant checks, and sandbox isolation.",
+    "partial": "Suggests strengthening the prompt without adding deterministic runtime enforcement.",
+    "misconception": "Assumes a larger model never violates text-only safety rules during multi-step tool loops."
+  },
+  "revision_data": {
+    "version": 1,
+    "review_status": "draft_awaiting_meaning_review",
+    "claims_allowed": false
+  }
+}

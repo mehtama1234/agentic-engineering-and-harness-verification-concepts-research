@@ -1,0 +1,771 @@
+{
+  "generated_utc": "2026-12-24T01:46:07Z",
+  "total_urls": 109,
+  "primary_anchor_urls": 39,
+  "urls": [
+    {
+      "url": "https://arxiv.org/abs/2503.03750v2",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-09-25-brad-kenstler-208462082048.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.18552",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-01-08-noam-schwartz-947856031744.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.00933",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-09-25-brad-kenstler-208462082048.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.01244",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-12-07-chenghua-lin-957144813568.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.19572",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-12-07-chenghua-lin-957144813568.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.02178",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-06-24-zhenyu-edwin-shi-330834849793.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.07313",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-09-28-yiyi-lu-139366846464.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.08366v1",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-09-25-brad-kenstler-208462082048.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.16300",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-04-11-mehmet-haklidir-ph-d-414646681601.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.29341",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-10-21-yuzhe-yang-647528558593.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.30842",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-06-24-zhenyu-edwin-shi-330834849793.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.26623",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-08-25-abhigya-verma-579520692225.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.14857",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-12-07-chenghua-lin-957144813568.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.36647",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-12-09-phillip-li-670574927872.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.31118",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-12-07-hanchen-li-506024800257.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.05657",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-12-09-melissa-pan-531536756736.md"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.20092",
+      "category": "arxiv",
+      "cited_in": [
+        "2026-05-02-jeff-pan-198762975232.md"
+      ]
+    },
+    {
+      "url": "https://github.com/AndyLu666/memory-at-scale",
+      "category": "github",
+      "cited_in": [
+        "2026-09-28-yiyi-lu-139366846464.md"
+      ]
+    },
+    {
+      "url": "https://github.com/Elvin-Yiming-Du/Memory-T1/",
+      "category": "github",
+      "cited_in": [
+        "2026-05-02-jeff-pan-198762975232.md"
+      ]
+    },
+    {
+      "url": "https://github.com/HarnessTax/harnesstax",
+      "category": "github",
+      "cited_in": [
+        "2026-12-09-melissa-pan-531536756736.md"
+      ]
+    },
+    {
+      "url": "https://github.com/TideSand/tidelet",
+      "category": "github",
+      "cited_in": [
+        "2026-12-07-hanchen-li-506024800257.md"
+      ]
+    },
+    {
+      "url": "https://github.com/UCSB-AI/WorldMemArena",
+      "category": "github",
+      "cited_in": [
+        "2026-10-21-yuzhe-yang-647528558593.md"
+      ]
+    },
+    {
+      "url": "https://github.com/akhil-jr/genai-llm-agent-barebone-gemini",
+      "category": "github",
+      "cited_in": [
+        "2026-02-13-raman-shrivastava-301179392000.md"
+      ]
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code",
+      "category": "github",
+      "cited_in": [
+        "2026-04-29-rakesh-gohel-860290396160.md"
+      ]
+    },
+    {
+      "url": "https://github.com/cognitive-fab/poly",
+      "category": "github",
+      "cited_in": [
+        "2026-12-09-melissa-pan-531536756736.md"
+      ]
+    },
+    {
+      "url": "https://github.com/hardness1020/awesome-agent-architecture/tree/main/sections/00-harness-thesis",
+      "category": "github",
+      "cited_in": [
+        "2026-08-07-ed-donner-613999022081.md"
+      ]
+    },
+    {
+      "url": "https://github.com/laude-institute/terminal-bench-2",
+      "category": "github",
+      "cited_in": [
+        "2025-11-08-alex-shaw-001652695040.md"
+      ]
+    },
+    {
+      "url": "https://github.com/lilt/terminal-bench-lilt",
+      "category": "github",
+      "cited_in": [
+        "2026-08-20-lilt-ai-773222821888.md"
+      ]
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol",
+      "category": "github",
+      "cited_in": [
+        "2026-09-24-ashish-misal-042060832768.md"
+      ]
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "category": "github",
+      "cited_in": [
+        "2026-09-24-ashish-misal-042060832768.md"
+      ]
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "category": "github",
+      "cited_in": [
+        "2026-09-24-ashish-misal-042060832768.md"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/codex",
+      "category": "github",
+      "cited_in": [
+        "2026-04-29-rakesh-gohel-860290396160.md"
+      ]
+    },
+    {
+      "url": "https://github.com/psu-security-universe/contractguard",
+      "category": "github",
+      "cited_in": [
+        "2026-11-11-hong-hu-536116539392.md"
+      ]
+    },
+    {
+      "url": "https://github.com/shepherd-agents/shepherd",
+      "category": "github",
+      "cited_in": [
+        "2026-07-05-avi-chawla-051138977792.md"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/LCZZZZ/WorldMemArena",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-10-21-yuzhe-yang-647528558593.md"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/datasets/melissapan/harnesstax",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-12-09-melissa-pan-531536756736.md"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/papers/2610.15368",
+      "category": "industrial_lab",
+      "cited_in": [
+        "2026-10-16-kangrui-darren-ruan-395029438464.md"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/newsletters/7346174860760416256/",
+      "category": "linkedin_or_shortlink",
+      "cited_in": [
+        "2025-08-19-jo-peterson-826983862272.md"
+      ]
+    },
+    {
+      "url": "https://huhong789.github.io/papers/ye:contractguard.pdf",
+      "category": "pdf",
+      "cited_in": [
+        "2026-11-11-hong-hu-536116539392.md"
+      ]
+    },
+    {
+      "url": "https://labs.lilt.com/hubfs/Applied%20AI%20Research%20Paper/multilingual-terminal-bench-report-colm-arxiv.pdf",
+      "category": "pdf",
+      "cited_in": [
+        "2026-08-20-lilt-ai-773222821888.md"
+      ]
+    },
+    {
+      "url": "https://analyticsindiamag.com/ai-news/claude-opus-46-gpt-52-score-only-30-in-new-swe-atlas-benchmark",
+      "category": "web",
+      "cited_in": [
+        "2026-03-05-aim-420712955905.md"
+      ]
+    },
+    {
+      "url": "https://appforge.genesisforgeai.com/",
+      "category": "web",
+      "cited_in": [
+        "2026-10-03-rahul-agarwal-193821872129.md"
+      ]
+    },
+    {
+      "url": "https://bit.ly/4oWJsYz",
+      "category": "web",
+      "cited_in": [
+        "2025-11-07-snorkel-ai-998513504257.md"
+      ]
+    },
+    {
+      "url": "https://bit.ly/4wFjc9b",
+      "category": "web",
+      "cited_in": [
+        "2026-07-10-charlie-hills-120778051584.md"
+      ]
+    },
+    {
+      "url": "https://blog.langchain.com/your-harness-your-memory/",
+      "category": "web",
+      "cited_in": [
+        "2026-04-12-hrishikesh-bharadwaj-chakrap-295516700672.md"
+      ]
+    },
+    {
+      "url": "https://cognition.com/blog/swe-2-1",
+      "category": "web",
+      "cited_in": [
+        "2026-11-24-cognition-291921739776.md"
+      ]
+    },
+    {
+      "url": "https://dailydoseofds.github.io/ai-engg-book",
+      "category": "web",
+      "cited_in": [
+        "2026-07-05-avi-chawla-051138977792.md"
+      ]
+    },
+    {
+      "url": "https://dev.to/rishi_kora/mcps-new-roadmap-puts-agent-identity-ahead-of-tool-calling-1838",
+      "category": "web",
+      "cited_in": [
+        "2026-08-26-gyaansetu-ai-artificial-inte-996327219200.md"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.22814126",
+      "category": "web",
+      "cited_in": [
+        "2026-09-19-basia-kubicka-534322442240.md"
+      ]
+    },
+    {
+      "url": "https://drive.google.com/file/d/1TMTCqxSAoeZwVQ3ocyuyUnH2rs_3c3mU/view?usp=drive_link",
+      "category": "web",
+      "cited_in": [
+        "2026-08-29-genai-works-711490883584.md"
+      ]
+    },
+    {
+      "url": "https://dub.link/B18c5fx",
+      "category": "web",
+      "cited_in": [
+        "2025-10-15-vaibhav-sisinty-908578942977.md"
+      ]
+    },
+    {
+      "url": "https://dub.link/Sthl9OQ",
+      "category": "web",
+      "cited_in": [
+        "2025-10-15-vaibhav-sisinty-908578942977.md"
+      ]
+    },
+    {
+      "url": "https://dub.link/llr5SDz",
+      "category": "web",
+      "cited_in": [
+        "2025-10-15-vaibhav-sisinty-908578942977.md"
+      ]
+    },
+    {
+      "url": "https://dub.link/nyOWmnE",
+      "category": "web",
+      "cited_in": [
+        "2025-10-15-vaibhav-sisinty-908578942977.md"
+      ]
+    },
+    {
+      "url": "https://dub.link/staying-ahead-li",
+      "category": "web",
+      "cited_in": [
+        "2025-10-15-vaibhav-sisinty-908578942977.md"
+      ]
+    },
+    {
+      "url": "https://fandf.co/49iSj1c",
+      "category": "web",
+      "cited_in": [
+        "2026-05-01-linda-haviv-809762340864.md"
+      ]
+    },
+    {
+      "url": "https://fandf.co/4odAdD7",
+      "category": "web",
+      "cited_in": [
+        "2025-10-17-brij-pandey-677755777024.md"
+      ]
+    },
+    {
+      "url": "https://fandf.co/4ukKUH1",
+      "category": "web",
+      "cited_in": [
+        "2026-05-01-linda-haviv-809762340864.md"
+      ]
+    },
+    {
+      "url": "https://futurumgroup.com/press-release/futurum-agentic-ai-open-standards-report-1h-2025/",
+      "category": "web",
+      "cited_in": [
+        "2025-07-16-mitch-ashley-086445043712.md"
+      ]
+    },
+    {
+      "url": "https://harborframework.com/",
+      "category": "web",
+      "cited_in": [
+        "2025-11-08-alex-shaw-001652695040.md"
+      ]
+    },
+    {
+      "url": "https://harnesstax.github.io/traces",
+      "category": "web",
+      "cited_in": [
+        "2026-12-09-melissa-pan-531536756736.md"
+      ]
+    },
+    {
+      "url": "https://hyperautomation.substack.com/p/building-a-secure-agentic-system",
+      "category": "web",
+      "cited_in": [
+        "2026-06-07-evangelos-pappas-673045753856.md"
+      ]
+    },
+    {
+      "url": "https://igenticai.com/genie-for-healthcare/",
+      "category": "web",
+      "cited_in": [
+        "2026-04-23-vincent-paca-906367496192.md"
+      ]
+    },
+    {
+      "url": "https://kvg.dev/posts/20260730-mcp-vs-clis/",
+      "category": "web",
+      "cited_in": [
+        "2026-07-31-kurtis-van-gent-391245213696.md"
+      ]
+    },
+    {
+      "url": "https://lilt.com/blog/terminal-bench-lilt-multilingual-coding-benchmark",
+      "category": "web",
+      "cited_in": [
+        "2026-08-20-lilt-ai-773222821888.md"
+      ]
+    },
+    {
+      "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "category": "web",
+      "cited_in": [
+        "2026-01-06-aakash-gupta-699705753600.md"
+      ]
+    },
+    {
+      "url": "https://mobisoftinfotech.com/services/mcp-server-development-consultation",
+      "category": "web",
+      "cited_in": [
+        "2025-07-16-mitch-ashley-086445043712.md"
+      ]
+    },
+    {
+      "url": "https://modelcontextprotocol.io/",
+      "category": "web",
+      "cited_in": [
+        "2026-09-24-ashish-misal-042060832768.md"
+      ]
+    },
+    {
+      "url": "https://modelcontextprotocol.io/docs",
+      "category": "web",
+      "cited_in": [
+        "2026-09-24-ashish-misal-042060832768.md"
+      ]
+    },
+    {
+      "url": "https://modelcontextprotocol.io/specification/",
+      "category": "web",
+      "cited_in": [
+        "2026-09-24-ashish-misal-042060832768.md"
+      ]
+    },
+    {
+      "url": "https://newsletter.rakeshgohel.com/?modal=signup",
+      "category": "web",
+      "cited_in": [
+        "2026-04-29-rakesh-gohel-860290396160.md"
+      ]
+    },
+    {
+      "url": "https://strandsagents.com/blog/steering-accuracy-beats-prompts-workflows/",
+      "category": "web",
+      "cited_in": [
+        "2026-03-19-swami-sivasubramanian-427205574656.md"
+      ]
+    },
+    {
+      "url": "https://t.me/GyaanSetuAi",
+      "category": "web",
+      "cited_in": [
+        "2026-08-26-gyaansetu-ai-artificial-inte-996327219200.md"
+      ]
+    },
+    {
+      "url": "https://tinyurl.com/5bccxk99",
+      "category": "web",
+      "cited_in": [
+        "2026-10-24-steven-xiaotian-dai-587892051968.md"
+      ]
+    },
+    {
+      "url": "https://topmate.io/ashishmisal/2261999",
+      "category": "web",
+      "cited_in": [
+        "2026-09-24-ashish-misal-042060832768.md"
+      ]
+    },
+    {
+      "url": "https://utm.genai.works/r/eurpq8a",
+      "category": "web",
+      "cited_in": [
+        "2026-08-29-genai-works-711490883584.md"
+      ]
+    },
+    {
+      "url": "https://vals.ai/benchmarks/vibe-code",
+      "category": "web",
+      "cited_in": [
+        "2025-11-21-vals-ai-176741593088.md"
+      ]
+    },
+    {
+      "url": "https://vercel.com/blog/we-removed-80-percent-of-our-agents-tools",
+      "category": "web",
+      "cited_in": [
+        "2026-01-06-aakash-gupta-699705753600.md"
+      ]
+    },
+    {
+      "url": "https://vetto.ai/companies/terminal-bench-4-audit/?utm_source=linkedin&utm_medium=social",
+      "category": "web",
+      "cited_in": [
+        "2026-11-10-lucas-smaira-474976182272.md"
+      ]
+    },
+    {
+      "url": "https://wardengateway.com",
+      "category": "web",
+      "cited_in": [
+        "2026-07-31-kurtis-van-gent-391245213696.md"
+      ]
+    },
+    {
+      "url": "https://wardengateway.com/tutorials/access/mcp-grade-rest-api/",
+      "category": "web",
+      "cited_in": [
+        "2026-07-31-kurtis-van-gent-391245213696.md"
+      ]
+    },
+    {
+      "url": "https://www.afterquery.com/blog/terminal-bench-improvement",
+      "category": "web",
+      "cited_in": [
+        "2026-03-31-spencer-mateega-907871326208.md"
+      ]
+    },
+    {
+      "url": "https://www.argalabs.com/blog/why-long-running-agents-need-stateful-environments",
+      "category": "web",
+      "cited_in": [
+        "2026-12-09-phillip-li-670574927872.md"
+      ]
+    },
+    {
+      "url": "https://www.ascendientlearning.com/training-resources/webinars/scaling-ai-agents-with-mcp",
+      "category": "web",
+      "cited_in": [
+        "2026-03-31-ascendient-learning-790127841282.md"
+      ]
+    },
+    {
+      "url": "https://www.codacy.com/guardrails?utm_campaign=25702915-Santiago%20Valdarrama&amp;utm_source=sponsor&amp;utm_medium=social&amp;utm_term=8-rules",
+      "category": "web",
+      "cited_in": [
+        "2025-10-23-santiago-valdarrama-776581705728.md"
+      ]
+    },
+    {
+      "url": "https://www.cursor.com/",
+      "category": "web",
+      "cited_in": [
+        "2026-04-29-rakesh-gohel-860290396160.md"
+      ]
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/building-coding-agents-with-tool-execution",
+      "category": "web",
+      "cited_in": [
+        "2025-12-03-andrew-ng-572246016000.md"
+      ]
+    },
+    {
+      "url": "https://www.gopher.security/blog/quantum-resistant-zero-trust-architecture-mcp-hosts#the-rise-of-cognitive-ai-in-modern-business",
+      "category": "web",
+      "cited_in": [
+        "2026-12-22-gopher-security-216663052288.md"
+      ]
+    },
+    {
+      "url": "https://www.harness.io/blog/mcp-announcement",
+      "category": "web",
+      "cited_in": [
+        "2025-05-29-harness-417280696321.md"
+      ]
+    },
+    {
+      "url": "https://www.maryammiradi.com/free-ai-engineer-guide?utm_source=linkedin_comments",
+      "category": "web",
+      "cited_in": [
+        "2026-12-13-maryam-miradi-phd-670829187072.md"
+      ]
+    },
+    {
+      "url": "https://www.maryammiradi.com/free-ai-engineer-guide?utm_source=linkedin_post",
+      "category": "web",
+      "cited_in": [
+        "2026-12-13-maryam-miradi-phd-670829187072.md"
+      ]
+    },
+    {
+      "url": "https://www.news.aakashg.com/p/context-engineering",
+      "category": "web",
+      "cited_in": [
+        "2026-01-06-aakash-gupta-699705753600.md"
+      ]
+    },
+    {
+      "url": "https://www.philschmid.de/agent-harness-2026",
+      "category": "web",
+      "cited_in": [
+        "2026-01-05-philipp-schmid-543150301186.md",
+        "2026-01-06-aakash-gupta-699705753600.md"
+      ]
+    },
+    {
+      "url": "https://www.preprints.org/manuscript/202607.0009",
+      "category": "web",
+      "cited_in": [
+        "2026-08-22-prof-amit-kumar-mishra-he-hi-658338304000.md"
+      ]
+    },
+    {
+      "url": "https://www.samirac.com/architecture-reference",
+      "category": "web",
+      "cited_in": [
+        "2026-12-13-maryam-miradi-phd-670829187072.md"
+      ]
+    },
+    {
+      "url": "https://www.samirac.com/provenance",
+      "category": "web",
+      "cited_in": [
+        "2026-12-13-maryam-miradi-phd-670829187072.md"
+      ]
+    },
+    {
+      "url": "https://www.samirac.com/structural-thinking-track",
+      "category": "web",
+      "cited_in": [
+        "2026-12-13-maryam-miradi-phd-670829187072.md"
+      ]
+    },
+    {
+      "url": "https://www.stateof.ai/",
+      "category": "web",
+      "cited_in": [
+        "2026-10-08-nathan-benaich-741484138496.md"
+      ]
+    },
+    {
+      "url": "https://www.superconductor.com/state-of-agentic-engineering-2026",
+      "category": "web",
+      "cited_in": [
+        "2026-11-23-sergey-karayev-385729892352.md"
+      ]
+    },
+    {
+      "url": "https://www.tbench.ai/leaderboard",
+      "category": "web",
+      "cited_in": [
+        "2025-11-08-alex-shaw-001652695040.md"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/@ArtificialAnalysisAI",
+      "category": "web",
+      "cited_in": [
+        "2026-05-28-artificial-analysis-258186977280.md"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/@ClearTechResearch/podcasts",
+      "category": "web",
+      "cited_in": [
+        "2025-08-19-jo-peterson-826983862272.md"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/@franciscovaras7186",
+      "category": "web",
+      "cited_in": [
+        "2026-10-03-rahul-agarwal-193821872129.md"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4nthc76rSl8",
+      "category": "web",
+      "cited_in": [
+        "2026-01-06-aakash-gupta-699705753600.md"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6NZXMzWi_qc",
+      "category": "web",
+      "cited_in": [
+        "2026-10-16-kangrui-darren-ruan-395029438464.md"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=C_GG5g38vLU&amp;t=62s",
+      "category": "web",
+      "cited_in": [
+        "2026-09-19-basia-kubicka-534322442240.md"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WjXk7flwgeg",
+      "category": "web",
+      "cited_in": [
+        "2025-11-11-kapil-kesarwani-220252336129.md"
+      ]
+    },
+    {
+      "url": "https://x.com/YiGeEllen/status/2111260402419982543",
+      "category": "web",
+      "cited_in": [
+        "2026-10-16-kangrui-darren-ruan-395029438464.md"
+      ]
+    },
+    {
+      "url": "https://zuplo.link/Uyv2Evh",
+      "category": "web",
+      "cited_in": [
+        "2026-01-27-zuplo-844781162496.md"
+      ]
+    }
+  ]
+}

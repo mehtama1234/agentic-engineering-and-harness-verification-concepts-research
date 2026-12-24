@@ -1,0 +1,1887 @@
+{
+  "schema_version": "1.1",
+  "generated_utc": "2026-12-24T01:46:07Z",
+  "review_status": "draft_awaiting_meaning_review",
+  "claims_allowed": false,
+  "post_count": 90,
+  "days_detected": [],
+  "signal_triage": {
+    "unique_posts": 90,
+    "primary_anchor_urls": 39,
+    "total_seed_urls": 109,
+    "shortlinks_resolved": 66,
+    "ready_for_course_factory": true
+  },
+  "posts": [
+    {
+      "path": "raw-material/uploaded/linkedin/2025-05-29-harness-417280696321.md",
+      "filename": "2025-05-29-harness-417280696321.md",
+      "activity_urn": "urn:li:activity:7333858417280696321",
+      "post_url": "https://www.linkedin.com/posts/harnessinc_meet-the-harness-model-context-protocol-activity-7333858417280696321-13S9",
+      "date_published": "2025-05-29T14:15:03.154Z",
+      "author_name": "Harness",
+      "author_url": "https://www.linkedin.com/company/harnessinc",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gcYUigD5"
+      ],
+      "resolved_urls": [
+        "https://www.harness.io/blog/mcp-announcement"
+      ],
+      "bytes": 1768,
+      "sha256": "22ee2f0103453443e7c076d7122cca4115eed2b28a41ea9b8004dfbed4b2f2da"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-07-16-mitch-ashley-086445043712.md",
+      "filename": "2025-07-16-mitch-ashley-086445043712.md",
+      "activity_urn": "urn:li:activity:7351372086445043712",
+      "post_url": "https://www.linkedin.com/posts/mitchellashley_lets-talk-about-mcp-model-context-protocol-activity-7351372086445043712-UAQ3",
+      "date_published": "2025-07-16T22:08:07.270Z",
+      "author_name": "Mitch Ashley",
+      "author_url": "https://www.linkedin.com/in/mitchellashley",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://futurumgroup.com/press-release/futurum-agentic-ai-open-standards-report-1h-2025/",
+        "https://mobisoftinfotech.com/services/mcp-server-development-consultation"
+      ],
+      "resolved_urls": [
+        "https://futurumgroup.com/press-release/futurum-agentic-ai-open-standards-report-1h-2025/",
+        "https://mobisoftinfotech.com/services/mcp-server-development-consultation"
+      ],
+      "bytes": 4040,
+      "sha256": "58d23e2e2ae3714515b27d041e4d764208238a2a28e2f8eb955733a1984363df"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-08-19-jo-peterson-826983862272.md",
+      "filename": "2025-08-19-jo-peterson-826983862272.md",
+      "activity_urn": "urn:li:activity:7363537826983862272",
+      "post_url": "https://www.linkedin.com/posts/jopeterson1_mcp-aisecurity-cybersecurity-activity-7363537826983862272-fAiI",
+      "date_published": "2025-08-19T11:50:25.835Z",
+      "author_name": "Jo Peterson",
+      "author_url": "https://www.linkedin.com/in/jopeterson1",
+      "series_day": null,
+      "hashtags": [
+        "#AISecurity",
+        "#CISO",
+        "#Cybersecurity",
+        "#MCP"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/eBNcYk4R",
+        "https://lnkd.in/e2wFre3b"
+      ],
+      "resolved_urls": [
+        "https://www.youtube.com/@ClearTechResearch/podcasts",
+        "https://www.linkedin.com/newsletters/7346174860760416256/"
+      ],
+      "bytes": 3319,
+      "sha256": "22b7e95ff36ee382ed9a3f9bea3953de1e4e7fa3e72270dd86e7b7aeee5b0b32"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-10-15-vaibhav-sisinty-908578942977.md",
+      "filename": "2025-10-15-vaibhav-sisinty-908578942977.md",
+      "activity_urn": "urn:li:activity:7384102908578942977",
+      "post_url": "https://www.linkedin.com/posts/vaibhavsisinty_ai-coding-benchmarks-are-the-biggest-illusion-activity-7384102908578942977-Leed",
+      "date_published": "2025-10-15T05:48:43.378Z",
+      "author_name": "Vaibhav Sisinty",
+      "author_url": "https://in.linkedin.com/in/vaibhavsisinty",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://dub.link/B18c5fx",
+        "https://dub.link/Sthl9OQ",
+        "https://dub.link/nyOWmnE",
+        "https://dub.link/llr5SDz",
+        "https://lnkd.in/gDEUN_Tz"
+      ],
+      "resolved_urls": [
+        "https://dub.link/B18c5fx",
+        "https://dub.link/Sthl9OQ",
+        "https://dub.link/nyOWmnE",
+        "https://dub.link/llr5SDz",
+        "https://dub.link/staying-ahead-li"
+      ],
+      "bytes": 5095,
+      "sha256": "841e368069ee7b473bddcbec6bcd2e17c396194fa79753c18bd7c2433897cf63"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-10-17-brij-pandey-677755777024.md",
+      "filename": "2025-10-17-brij-pandey-677755777024.md",
+      "activity_urn": "urn:li:activity:7384785677755777024",
+      "post_url": "https://www.linkedin.com/posts/brijpandeyji_as-enterprises-begin-deploying-model-context-activity-7384785677755777024-okX_",
+      "date_published": "2025-10-17T03:01:48.220Z",
+      "author_name": "Brij Pandey",
+      "author_url": "https://www.linkedin.com/in/brijpandeyji",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://fandf.co/4odAdD7"
+      ],
+      "resolved_urls": [
+        "https://fandf.co/4odAdD7"
+      ],
+      "bytes": 4759,
+      "sha256": "b05694f457ed35f359a3a94793ede647fdb3d7713dd994a6f4d7ae8fd8665cd1"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-10-23-santiago-valdarrama-776581705728.md",
+      "filename": "2025-10-23-santiago-valdarrama-776581705728.md",
+      "activity_urn": "urn:li:activity:7387144776581705728",
+      "post_url": "https://www.linkedin.com/posts/svpino_8-rules-to-improve-your-ai-coding-agent-activity-7387144776581705728-DKtK",
+      "date_published": "2025-10-23T15:16:01.223Z",
+      "author_name": "Santiago Valdarrama",
+      "author_url": "https://www.linkedin.com/in/svpino",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gJDxK_SW"
+      ],
+      "resolved_urls": [
+        "https://www.codacy.com/guardrails?utm_campaign=25702915-Santiago%20Valdarrama&amp;utm_source=sponsor&amp;utm_medium=social&amp;utm_term=8-rules"
+      ],
+      "bytes": 3757,
+      "sha256": "789eced43817e5baa3eb852b17ecab837b88d419ceb3de0c9d517bc96b907fd7"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-11-07-snorkel-ai-998513504257.md",
+      "filename": "2025-11-07-snorkel-ai-998513504257.md",
+      "activity_urn": "urn:li:activity:7392679998513504257",
+      "post_url": "https://www.linkedin.com/posts/snorkel-ai_great-ai-starts-with-great-data-and-great-activity-7392679998513504257-6hVS",
+      "date_published": "2025-11-07T21:51:00.976Z",
+      "author_name": "Snorkel AI",
+      "author_url": "https://www.linkedin.com/company/snorkel-ai",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://bit.ly/4oWJsYz"
+      ],
+      "resolved_urls": [
+        "https://bit.ly/4oWJsYz"
+      ],
+      "bytes": 1911,
+      "sha256": "daaf8985fd8964b8e6bf434b99b0353d621fe1f6509695cfab281a3aebac118a"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-11-08-alex-shaw-001652695040.md",
+      "filename": "2025-11-08-alex-shaw-001652695040.md",
+      "activity_urn": "urn:li:activity:7392719001652695040",
+      "post_url": "https://www.linkedin.com/posts/alexgshaw_mike-merrill-and-i-are-excited-to-announce-activity-7392719001652695040-415Y",
+      "date_published": "2025-11-08T00:26:00.039Z",
+      "author_name": "Alex Shaw",
+      "author_url": "https://www.linkedin.com/in/alexgshaw",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/guZXbPVn",
+        "https://lnkd.in/g7xqkjK8",
+        "https://lnkd.in/gETM-wkx"
+      ],
+      "resolved_urls": [
+        "https://github.com/laude-institute/terminal-bench-2",
+        "https://harborframework.com/",
+        "https://www.tbench.ai/leaderboard"
+      ],
+      "bytes": 4576,
+      "sha256": "4a4d8c90c455920192482b516dbe3137e2b171ceb99a4318a6448735083474dc"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-11-11-kapil-kesarwani-220252336129.md",
+      "filename": "2025-11-11-kapil-kesarwani-220252336129.md",
+      "activity_urn": "urn:li:activity:7394081220252336129",
+      "post_url": "https://www.linkedin.com/posts/kapil-kesarwani_ai-agents-part-2-ais-secret-language-activity-7394081220252336129-qrnG",
+      "date_published": "2025-11-11T18:38:58.268Z",
+      "author_name": "Kapil Kesarwani",
+      "author_url": "https://in.linkedin.com/in/kapil-kesarwani",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#AIAgents",
+        "#AIArchitecture",
+        "#AICommunity",
+        "#AgentTools",
+        "#Google",
+        "#Interoperability",
+        "#Kaggle",
+        "#MCP",
+        "#TechInnovation"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gyRFMZff"
+      ],
+      "resolved_urls": [
+        "https://www.youtube.com/watch?v=WjXk7flwgeg"
+      ],
+      "bytes": 2841,
+      "sha256": "0d6cfe07da24aa486be15aaba7219e8a5206e352c40cdce41db297b3c4efea55"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-11-21-vals-ai-176741593088.md",
+      "filename": "2025-11-21-vals-ai-176741593088.md",
+      "activity_urn": "urn:li:activity:7397726176741593088",
+      "post_url": "https://www.linkedin.com/posts/vals-ai_stop-vibe-checking-your-vibe-code-today-activity-7397726176741593088-oGal",
+      "date_published": "2025-11-21T20:02:43.608Z",
+      "author_name": "Vals AI",
+      "author_url": "https://www.linkedin.com/company/vals-ai",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://vals.ai/benchmarks/vibe-code"
+      ],
+      "resolved_urls": [
+        "https://vals.ai/benchmarks/vibe-code"
+      ],
+      "bytes": 2828,
+      "sha256": "dab665194edd5904afb1f9e882854debe90bff799fd8bcef02257fdac414a4ef"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-12-03-andrew-ng-572246016000.md",
+      "filename": "2025-12-03-andrew-ng-572246016000.md",
+      "activity_urn": "urn:li:activity:7402016572246016000",
+      "post_url": "https://www.linkedin.com/posts/andrewyng_new-course-building-coding-agents-with-tool-activity-7402016572246016000-qA4e",
+      "date_published": "2025-12-03T16:11:13.611Z",
+      "author_name": "Andrew Ng",
+      "author_url": "https://www.linkedin.com/in/andrewyng",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gmbUriZf"
+      ],
+      "resolved_urls": [
+        "https://www.deeplearning.ai/short-courses/building-coding-agents-with-tool-execution"
+      ],
+      "bytes": 3554,
+      "sha256": "47b6d1fece18977caa11d0efa8b0afb0ac09e53e065cb32a0d845575765d9ce1"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-12-05-greg-coquillo-484415766528.md",
+      "filename": "2025-12-05-greg-coquillo-484415766528.md",
+      "activity_urn": "urn:li:activity:7402723484415766528",
+      "post_url": "https://www.linkedin.com/posts/greg-coquillo_aiagents-activity-7402723484415766528-Kpe5",
+      "date_published": "2025-12-05T15:00:14.603Z",
+      "author_name": "Greg Coquillo",
+      "author_url": "https://www.linkedin.com/in/greg-coquillo",
+      "series_day": null,
+      "hashtags": [
+        "#AIAgents"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 3928,
+      "sha256": "c57739bc672eef8484227aefa141f78b90c8a6faebb5b409d1b417135eeda782"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-12-18-carter-busse-880348061696.md",
+      "filename": "2025-12-18-carter-busse-880348061696.md",
+      "activity_urn": "urn:li:activity:7407512880348061696",
+      "post_url": "https://www.linkedin.com/posts/carterbusse_bigideas2026-mcp-activity-7407512880348061696-YtwZ",
+      "date_published": "2025-12-18T20:11:35.581Z",
+      "author_name": "Carter Busse",
+      "author_url": "https://www.linkedin.com/in/carterbusse",
+      "series_day": null,
+      "hashtags": [
+        "#1",
+        "#2",
+        "#3",
+        "#BigIdeas2026",
+        "#MCP"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4516,
+      "sha256": "107af3b994ec7ca3f08cecfa293af1aa3d8e00a390f5484210afda23e70a9b8b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-12-24-avinash-a-317231349760.md",
+      "filename": "2025-12-24-avinash-a-317231349760.md",
+      "activity_urn": "urn:li:activity:7409383317231349760",
+      "post_url": "https://www.linkedin.com/posts/anantharamuavinash_why-do-we-need-mcp-model-context-protocol-activity-7409383317231349760-BSjP",
+      "date_published": "2025-12-24T00:04:02.473Z",
+      "author_name": "Avinash A.",
+      "author_url": "https://in.linkedin.com/in/anantharamuavinash",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2097,
+      "sha256": "79f4221a7bb2a5ec4e8f9411fbf134e13ffe03b8f0d328ded8557c02c862db76"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-12-24-aishwarya-srinivasan-919750545408.md",
+      "filename": "2025-12-24-aishwarya-srinivasan-919750545408.md",
+      "activity_urn": "urn:li:activity:7409456919750545408",
+      "post_url": "https://www.linkedin.com/posts/aishwarya-srinivasan_if-you-are-an-ai-engineer-trying-to-deeply-activity-7409456919750545408-Ap8a",
+      "date_published": "2025-12-24T04:56:30.695Z",
+      "author_name": "Aishwarya Srinivasan",
+      "author_url": "https://www.linkedin.com/in/aishwarya-srinivasan",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 3656,
+      "sha256": "21e61c9d0e34c68e898dbc6b74f4e73739c56f0fff0a2d4b04910f9b21ad4361"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2025-12-27-armin-parchami-098868936704.md",
+      "filename": "2025-12-27-armin-parchami-098868936704.md",
+      "activity_urn": "urn:li:activity:7410738098868936704",
+      "post_url": "https://www.linkedin.com/posts/parchami_evaluating-agentic-llms-especially-coding-activity-7410738098868936704-zinx",
+      "date_published": "2025-12-27T17:47:27.609Z",
+      "author_name": "Armin Parchami",
+      "author_url": "https://www.linkedin.com/in/parchami",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4244,
+      "sha256": "d1422df8da11b179ea076e4ef035b5114b7f4e0899d295aacebd8d8e1f80c30d"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-05-philipp-schmid-543150301186.md",
+      "filename": "2026-01-05-philipp-schmid-543150301186.md",
+      "activity_urn": "urn:li:activity:7413943543150301186",
+      "post_url": "https://www.linkedin.com/posts/philipp-schmid-a6a2bb196_if-2025-was-the-beginning-of-agents-2026-activity-7413943543150301186-etiy",
+      "date_published": "2026-01-05T14:04:45.074Z",
+      "author_name": "Philipp Schmid",
+      "author_url": "https://de.linkedin.com/in/philipp-schmid-a6a2bb196",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/dzW2tmkh"
+      ],
+      "resolved_urls": [
+        "https://www.philschmid.de/agent-harness-2026"
+      ],
+      "bytes": 4661,
+      "sha256": "97d236a49791eb68f16035e9af9ad1261b40059c0fd9438c594a712a4888b454"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-06-brij-pandey-974733402114.md",
+      "filename": "2026-01-06-brij-pandey-974733402114.md",
+      "activity_urn": "urn:li:activity:7414343974733402114",
+      "post_url": "https://www.linkedin.com/posts/brijpandeyji_most-people-are-asking-which-ai-tool-should-activity-7414343974733402114-67J8",
+      "date_published": "2026-01-06T16:35:55.400Z",
+      "author_name": "Brij Pandey",
+      "author_url": "https://www.linkedin.com/in/brijpandeyji",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 3024,
+      "sha256": "06899d70504f5db62c1c16854cce827cf9b62db86b78205c57b58de053c6b46f"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-06-aakash-gupta-699705753600.md",
+      "filename": "2026-01-06-aakash-gupta-699705753600.md",
+      "activity_urn": "urn:li:activity:7414408699705753600",
+      "post_url": "https://www.linkedin.com/posts/aagupta_if-2025-was-the-year-of-agents-2026-is-the-activity-7414408699705753600-QX1R",
+      "date_published": "2026-01-06T20:53:07.040Z",
+      "author_name": "Aakash Gupta",
+      "author_url": "https://www.linkedin.com/in/aagupta",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eUyPEAma",
+        "https://lnkd.in/eECJiXmV",
+        "https://lnkd.in/ez_wyx5j",
+        "https://lnkd.in/e_Dx9TAj",
+        "https://lnkd.in/eUUPMmJK"
+      ],
+      "resolved_urls": [
+        "https://www.youtube.com/watch?v=4nthc76rSl8",
+        "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+        "https://vercel.com/blog/we-removed-80-percent-of-our-agents-tools",
+        "https://www.philschmid.de/agent-harness-2026",
+        "https://www.news.aakashg.com/p/context-engineering"
+      ],
+      "bytes": 4665,
+      "sha256": "beaef266e85aa29429df4b87f70852fbcf694a905ed7879a4a7c29fc6ce08342"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-08-noam-schwartz-947856031744.md",
+      "filename": "2026-01-08-noam-schwartz-947856031744.md",
+      "activity_urn": "urn:li:activity:7415089947856031744",
+      "post_url": "https://www.linkedin.com/posts/noamsp_meta-published-a-research-paper-that-introduces-activity-7415089947856031744-_mub",
+      "date_published": "2026-01-08T18:00:09.259Z",
+      "author_name": "Noam Schwartz",
+      "author_url": "https://www.linkedin.com/in/noamsp",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/eZz9E8Et"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2512.18552"
+      ],
+      "bytes": 2790,
+      "sha256": "ede6e12bc1fe96b489d2a1e0c4229f6b9c0915ff4f98d7e17357db76bce804d4"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-12-sudip-kandel-637430845440.md",
+      "filename": "2026-01-12-sudip-kandel-637430845440.md",
+      "activity_urn": "urn:li:activity:7416469637430845440",
+      "post_url": "https://www.linkedin.com/posts/sudipkandel123_top-llms-for-building-ai-agents-in-2026-activity-7416469637430845440-rxK7",
+      "date_published": "2026-01-12T13:22:32.887Z",
+      "author_name": "Sudip Kandel",
+      "author_url": "https://uk.linkedin.com/in/sudipkandel123",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2938,
+      "sha256": "1cfaecb0f840da0975f9df8eee0fdf178ac9d0a622e02149c5aac54cc68bc521"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-01-27-zuplo-844781162496.md",
+      "filename": "2026-01-27-zuplo-844781162496.md",
+      "activity_urn": "urn:li:activity:7421960844781162496",
+      "post_url": "https://www.linkedin.com/posts/zuplo_the-state-of-mcp-2026-everything-you-need-activity-7421960844781162496-ZvJK",
+      "date_published": "2026-01-27T17:02:38.741Z",
+      "author_name": "Zuplo",
+      "author_url": "https://www.linkedin.com/company/zuplo",
+      "series_day": null,
+      "hashtags": [
+        "#1"
+      ],
+      "extracted_urls": [
+        "https://zuplo.link/Uyv2Evh"
+      ],
+      "resolved_urls": [
+        "https://zuplo.link/Uyv2Evh"
+      ],
+      "bytes": 2055,
+      "sha256": "741bafcc3a77a5244cdbeea1ee78110114691a106c585a124236af03feea4e49"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-13-raman-shrivastava-301179392000.md",
+      "filename": "2026-02-13-raman-shrivastava-301179392000.md",
+      "activity_urn": "urn:li:activity:7428145301179392000",
+      "post_url": "https://www.linkedin.com/posts/ramanshrivastava_%F0%9D%97%96%F0%9D%97%B9%F0%9D%97%AE%F0%9D%98%82%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%97%96%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%97%B6%F0%9D%98%80%F0%9D%97%BB%F0%9D%98%81-%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B6%F0%9D%97%B0-activity-7428145301179392000-3A8S",
+      "date_published": "2026-02-13T18:37:28.049Z",
+      "author_name": "Raman SHRIVASTAVA",
+      "author_url": "https://fr.linkedin.com/in/ramanshrivastava",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://github.com/akhil-jr/genai-llm-agent-barebone-gemini"
+      ],
+      "resolved_urls": [
+        "https://github.com/akhil-jr/genai-llm-agent-barebone-gemini"
+      ],
+      "bytes": 6204,
+      "sha256": "268f90c6c007b9f9e45e36fdc63086b51795f10618ddb7d2d5bc067a9b602f65"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-02-27-bin-yu-ph-d-512651358210.md",
+      "filename": "2026-02-27-bin-yu-ph-d-512651358210.md",
+      "activity_urn": "urn:li:activity:7433134512651358210",
+      "post_url": "https://www.linkedin.com/posts/binyuqli_in-2026-a-new-term-will-take-off-harness-activity-7433134512651358210-OsNy",
+      "date_published": "2026-02-27T13:02:48.758Z",
+      "author_name": "Bin Yu, Ph.D.",
+      "author_url": "https://www.linkedin.com/in/binyuqli",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2403,
+      "sha256": "74455125613a7e2c94f99530d0286286ef8fcc9cfc800a171d63be9f8992107a"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-05-aim-420712955905.md",
+      "filename": "2026-03-05-aim-420712955905.md",
+      "activity_urn": "urn:li:activity:7435275420712955905",
+      "post_url": "https://www.linkedin.com/posts/analytics-india-magazine_scale-ai-has-introduced-swe-atlas-a-new-activity-7435275420712955905-6Ije",
+      "date_published": "2026-03-05T10:50:01.013Z",
+      "author_name": "AIM",
+      "author_url": "https://in.linkedin.com/company/analytics-india-magazine",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gv_ZAhep"
+      ],
+      "resolved_urls": [
+        "https://analyticsindiamag.com/ai-news/claude-opus-46-gpt-52-score-only-30-in-new-swe-atlas-benchmark"
+      ],
+      "bytes": 1703,
+      "sha256": "850cc8898def0028ffd1fc5f298d7a1582f96c0edb43ba85d0f99645af26f548"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-10-peter-bell-619846180864.md",
+      "filename": "2026-03-10-peter-bell-619846180864.md",
+      "activity_urn": "urn:li:activity:7437221619846180864",
+      "post_url": "https://www.linkedin.com/posts/peterfbell_harness-and-context-engineering-is-the-activity-7437221619846180864-gACp",
+      "date_published": "2026-03-10T19:43:31.041Z",
+      "author_name": "Peter Bell",
+      "author_url": "https://www.linkedin.com/in/peterfbell",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4022,
+      "sha256": "1bfc5589e802ac9a4d10654beb7fa8ddc6c072f6d0f3b15082c5eb4d538e1ac3"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-19-swami-sivasubramanian-427205574656.md",
+      "filename": "2026-03-19-swami-sivasubramanian-427205574656.md",
+      "activity_urn": "urn:li:activity:7440433427205574656",
+      "post_url": "https://www.linkedin.com/posts/swaminathansivasubramanian_building-reliable-ai-agents-often-goes-something-activity-7440433427205574656-ZTdR",
+      "date_published": "2026-03-19T16:26:05.599Z",
+      "author_name": "Swami Sivasubramanian",
+      "author_url": "https://www.linkedin.com/in/swaminathansivasubramanian",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gk_ZqjyM"
+      ],
+      "resolved_urls": [
+        "https://strandsagents.com/blog/steering-accuracy-beats-prompts-workflows/"
+      ],
+      "bytes": 4804,
+      "sha256": "af857fe4f5656ea3ffc12890a161ee4d4a6d6e76bb8b22355529e260798d7670"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-26-vinny-sharma-210279391233.md",
+      "filename": "2026-03-26-vinny-sharma-210279391233.md",
+      "activity_urn": "urn:li:activity:7442958210279391233",
+      "post_url": "https://www.linkedin.com/posts/vinnysh_oilandgas-ai-mcp-activity-7442958210279391233-3S0i",
+      "date_published": "2026-03-26T15:38:40.778Z",
+      "author_name": "Vinny Sharma",
+      "author_url": "https://www.linkedin.com/in/vinnysh",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#CyberSecurity",
+        "#DigitalTransformation",
+        "#MCP",
+        "#OTSecurity",
+        "#OilAndGas"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2936,
+      "sha256": "5a08bb6f985e15eefc8f59fd17fa81bed893fcba9e72b034b6f18d6a19cd9fa9"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-30-brij-pandey-414273110016.md",
+      "filename": "2026-03-30-brij-pandey-414273110016.md",
+      "activity_urn": "urn:li:activity:7444407414273110016",
+      "post_url": "https://www.linkedin.com/posts/brijpandeyji_most-people-think-skills-and-mcp-are-the-activity-7444407414273110016-OonL",
+      "date_published": "2026-03-30T15:37:17.939Z",
+      "author_name": "Brij Pandey",
+      "author_url": "https://www.linkedin.com/in/brijpandeyji",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 5709,
+      "sha256": "7ba9923a110e940ad5b8813a7984485e33a732f2e7ca4208108ad1ca775c27b5"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-31-ascendient-learning-790127841282.md",
+      "filename": "2026-03-31-ascendient-learning-790127841282.md",
+      "activity_urn": "urn:li:activity:7444739790127841282",
+      "post_url": "https://www.linkedin.com/posts/ascendient-learning_mcp-modelcontextprotocol-aiagents-activity-7444739790127841282--J2C",
+      "date_published": "2026-03-31T13:38:02.520Z",
+      "author_name": "Ascendient Learning",
+      "author_url": "https://www.linkedin.com/company/ascendient-learning",
+      "series_day": null,
+      "hashtags": [
+        "#AIAgents",
+        "#MCP",
+        "#ModelContextProtocol"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/dfDPfd3U"
+      ],
+      "resolved_urls": [
+        "https://www.ascendientlearning.com/training-resources/webinars/scaling-ai-agents-with-mcp"
+      ],
+      "bytes": 1931,
+      "sha256": "dc2b85055cd679e207cc178bb7b18e029a43c9a4a5771393faf98f34bb84734c"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-03-31-spencer-mateega-907871326208.md",
+      "filename": "2026-03-31-spencer-mateega-907871326208.md",
+      "activity_urn": "urn:li:activity:7444856907871326208",
+      "post_url": "https://www.linkedin.com/posts/spencermateega_we-improved-terminal-bench-20-scores-by-activity-7444856907871326208-SJuY",
+      "date_published": "2026-03-31T21:23:25.568Z",
+      "author_name": "Spencer Mateega",
+      "author_url": "https://www.linkedin.com/in/spencermateega",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://www.afterquery.com/blog/terminal-bench-improvement"
+      ],
+      "resolved_urls": [
+        "https://www.afterquery.com/blog/terminal-bench-improvement"
+      ],
+      "bytes": 2256,
+      "sha256": "748f9587f94108f43d4eb3bc3192ff9f7c3700d1565517cc038285d39fa91cd4"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-04-02-saurabh-shahane-676246908928.md",
+      "filename": "2026-04-02-saurabh-shahane-676246908928.md",
+      "activity_urn": "urn:li:activity:7445375676246908928",
+      "post_url": "https://www.linkedin.com/posts/saurabh-shahane_the-meme-is-funny-but-in-2026-the-real-signal-activity-7445375676246908928-AcuY",
+      "date_published": "2026-04-02T07:44:49.576Z",
+      "author_name": "Saurabh Shahane",
+      "author_url": "https://in.linkedin.com/in/saurabh-shahane",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4011,
+      "sha256": "aeb907f29056fb4436ed662ef9531aa4529941f6fbde88320adafe70d8a9a587"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-04-06-ellie-zhou-601411653632.md",
+      "filename": "2026-04-06-ellie-zhou-601411653632.md",
+      "activity_urn": "urn:li:activity:7446736601411653632",
+      "post_url": "https://www.linkedin.com/posts/ellie-zhou-xl_ai-harness-engineering-beyond-the-coding-activity-7446736601411653632-_W-K",
+      "date_published": "2026-04-06T01:52:39.430Z",
+      "author_name": "Ellie Zhou",
+      "author_url": "https://www.linkedin.com/in/ellie-zhou-xl",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1260,
+      "sha256": "cbab15ac5b2ec19a8ea30a98342c54253545db228f65b654d846d070d75799a2"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-04-11-mehmet-haklidir-ph-d-414646681601.md",
+      "filename": "2026-04-11-mehmet-haklidir-ph-d-414646681601.md",
+      "activity_urn": "urn:li:activity:7448622414646681601",
+      "post_url": "https://www.linkedin.com/posts/mehmet-haklidir_icra2026-robotethics-hri-activity-7448622414646681601-mnc3",
+      "date_published": "2026-04-11T06:46:12.337Z",
+      "author_name": "Mehmet HAKLIDIR, Ph.D.",
+      "author_url": "https://tr.linkedin.com/in/mehmet-haklidir",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#EUAIAct",
+        "#HRI",
+        "#ICRA2026",
+        "#MultiAgentSystems",
+        "#ResponsibleAI",
+        "#RobotEthics"
+      ],
+      "extracted_urls": [
+        "https://arxiv.org/abs/2605.16300"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2605.16300"
+      ],
+      "bytes": 3763,
+      "sha256": "5a4e9a86f8fd1a21af47d3cf9b8ed94577a1964f941946dd05fa43a4a0e1a06a"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-04-12-hrishikesh-bharadwaj-chakrap-295516700672.md",
+      "filename": "2026-04-12-hrishikesh-bharadwaj-chakrap-295516700672.md",
+      "activity_urn": "urn:li:activity:7449138295516700672",
+      "post_url": "https://www.linkedin.com/posts/hrishikeshbharadwaj_your-harness-your-memory-activity-7449138295516700672-Kq17",
+      "date_published": "2026-04-12T16:56:07.926Z",
+      "author_name": "Hrishikesh Bharadwaj Chakrapani",
+      "author_url": "https://www.linkedin.com/in/hrishikeshbharadwaj",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#AgenticAI",
+        "#ContextEngineering",
+        "#DataOwnership",
+        "#LLM",
+        "#LangGraph"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gEQvsx4i"
+      ],
+      "resolved_urls": [
+        "https://blog.langchain.com/your-harness-your-memory/"
+      ],
+      "bytes": 2435,
+      "sha256": "496397e82434ecd73a73731e68fa9586d576f423a37676d79319532eb1de4142"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-04-21-yong-jae-lee-823168937984.md",
+      "filename": "2026-04-21-yong-jae-lee-823168937984.md",
+      "activity_urn": "urn:li:activity:7452158823168937984",
+      "post_url": "https://www.linkedin.com/posts/yong-jae-lee-5977b94a_iclr2026-activity-7452158823168937984-3LPf",
+      "date_published": "2026-04-21T00:58:37.835Z",
+      "author_name": "Yong Jae Lee",
+      "author_url": "https://www.linkedin.com/in/yong-jae-lee-5977b94a",
+      "series_day": null,
+      "hashtags": [
+        "#ICLR2026"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1284,
+      "sha256": "b918567742a84ef5d5d3293784d193097f88629497f23af27e1081fa3cca7e82"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-04-23-vincent-paca-906367496192.md",
+      "filename": "2026-04-23-vincent-paca-906367496192.md",
+      "activity_urn": "urn:li:activity:7452966906367496192",
+      "post_url": "https://www.linkedin.com/posts/vincentpaca_bcgx-ai-agenticai-activity-7452966906367496192-P1y9",
+      "date_published": "2026-04-23T06:29:39.882Z",
+      "author_name": "Vincent Paca",
+      "author_url": "https://sg.linkedin.com/in/vincentpaca",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#AgenticAI",
+        "#BCGX",
+        "#HarnessEngineering"
+      ],
+      "extracted_urls": [
+        "https://igenticai.com/genie-for-healthcare/"
+      ],
+      "resolved_urls": [
+        "https://igenticai.com/genie-for-healthcare/"
+      ],
+      "bytes": 2371,
+      "sha256": "4a574cf66d30d35c79a452a93092ebf3d1746cde3ee0ec689a7c5bdb8f196e6b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-04-29-rakesh-gohel-860290396160.md",
+      "filename": "2026-04-29-rakesh-gohel-860290396160.md",
+      "activity_urn": "urn:li:activity:7455231860290396160",
+      "post_url": "https://www.linkedin.com/posts/rakeshgohel01_the-ai-skills-that-pay-in-2026-involve-ai-activity-7455231860290396160-a09A",
+      "date_published": "2026-04-29T12:29:46.987Z",
+      "author_name": "Rakesh Gohel",
+      "author_url": "https://ca.linkedin.com/in/rakeshgohel01",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/g2pmqcUm",
+        "https://lnkd.in/gmw9mTcc",
+        "https://www.cursor.com/",
+        "https://lnkd.in/esJDdA5Q"
+      ],
+      "resolved_urls": [
+        "https://github.com/anthropics/claude-code",
+        "https://github.com/openai/codex",
+        "https://www.cursor.com/",
+        "https://newsletter.rakeshgohel.com/?modal=signup"
+      ],
+      "bytes": 5141,
+      "sha256": "1904aa5ccd6c33a364012ab46b2459b7e9661a84b500fb7511d3237e9061b5ec"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-05-01-linda-haviv-809762340864.md",
+      "filename": "2026-05-01-linda-haviv-809762340864.md",
+      "activity_urn": "urn:li:activity:7456006809762340864",
+      "post_url": "https://www.linkedin.com/posts/lindahaviv_context-vs-memory-vs-harness-engineering-activity-7456006809762340864-Cryv",
+      "date_published": "2026-05-01T15:49:09.333Z",
+      "author_name": "Linda Haviv",
+      "author_url": "https://www.linkedin.com/in/lindahaviv",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://fandf.co/49iSj1c",
+        "https://fandf.co/4ukKUH1"
+      ],
+      "resolved_urls": [
+        "https://fandf.co/49iSj1c",
+        "https://fandf.co/4ukKUH1"
+      ],
+      "bytes": 4198,
+      "sha256": "67d3d1412606994e5f5c58476d0cf348aa20044219931a35b375cf93276e6b2f"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-05-02-brij-pandey-717855211521.md",
+      "filename": "2026-05-02-brij-pandey-717855211521.md",
+      "activity_urn": "urn:li:activity:7456169717855211521",
+      "post_url": "https://www.linkedin.com/posts/brijpandeyji_your-ai-agent-just-updated-the-wrong-customer-activity-7456169717855211521-cHpx",
+      "date_published": "2026-05-02T02:36:29.646Z",
+      "author_name": "Brij Pandey",
+      "author_url": "https://www.linkedin.com/in/brijpandeyji",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 7893,
+      "sha256": "43613a5932ed6d1bf401b185a48d7ff9590adc692b050c2265ed9f03e048bbfd"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-05-02-jeff-pan-198762975232.md",
+      "filename": "2026-05-02-jeff-pan-198762975232.md",
+      "activity_urn": "urn:li:activity:7456456198762975232",
+      "post_url": "https://www.linkedin.com/posts/jeffpan2011_agentmemory-llmagents-temporalreasoning-activity-7456456198762975232-tOwZ",
+      "date_published": "2026-05-02T21:34:52.025Z",
+      "author_name": "Jeff Pan",
+      "author_url": "https://uk.linkedin.com/in/jeffpan2011",
+      "series_day": null,
+      "hashtags": [
+        "#AIResearch",
+        "#AgentMemory",
+        "#ConversationalAI",
+        "#LLMAgents",
+        "#LongContext",
+        "#MachineLearning",
+        "#RAG",
+        "#ReinforcementLearning",
+        "#SelfManagedAgents",
+        "#TemporalReasoning"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gb9utFnU",
+        "https://lnkd.in/gafPgCar"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/pdf/2512.20092",
+        "https://github.com/Elvin-Yiming-Du/Memory-T1/"
+      ],
+      "bytes": 2700,
+      "sha256": "f121746ba432d0dc3091e693502e10f1d9ac6f1b45971e6f49365c8e092dee0d"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-05-22-caleb-eom-401192181761.md",
+      "filename": "2026-05-22-caleb-eom-401192181761.md",
+      "activity_urn": "urn:li:activity:7463676401192181761",
+      "post_url": "https://www.linkedin.com/posts/calebeom_brief-history-of-harness-engineering-in-activity-7463676401192181761-oVBi",
+      "date_published": "2026-05-22T19:45:22.399Z",
+      "author_name": "Caleb Eom",
+      "author_url": "https://www.linkedin.com/in/calebeom",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1097,
+      "sha256": "a1c00f80089e6c797f51d2137996b882b41c368b9593a41aeb9e44bc0bd56851"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-05-28-artificial-analysis-258186977280.md",
+      "filename": "2026-05-28-artificial-analysis-258186977280.md",
+      "activity_urn": "urn:li:activity:7465662258186977280",
+      "post_url": "https://www.linkedin.com/posts/artificial-analysis_overview-of-our-recent-launch-of-coding-agent-activity-7465662258186977280-BSMt",
+      "date_published": "2026-05-28T07:16:27.627Z",
+      "author_name": "Artificial Analysis",
+      "author_url": "https://www.linkedin.com/company/artificial-analysis",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gEfnAcBu"
+      ],
+      "resolved_urls": [
+        "https://www.youtube.com/@ArtificialAnalysisAI"
+      ],
+      "bytes": 1952,
+      "sha256": "2985cc2f79da9d7db4bd687fff7e2d5e106e617694b7dfdb12037d8e0e133793"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-06-07-evangelos-pappas-673045753856.md",
+      "filename": "2026-06-07-evangelos-pappas-673045753856.md",
+      "activity_urn": "urn:li:activity:7469423673045753856",
+      "post_url": "https://www.linkedin.com/posts/evalon_how-to-build-a-secure-agentic-system-activity-7469423673045753856-xte2",
+      "date_published": "2026-06-07T16:22:58.819Z",
+      "author_name": "Evangelos Pappas",
+      "author_url": "https://uk.linkedin.com/in/evalon",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#artificialintelligence",
+        "#cybersecurity",
+        "#security"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/eJeyrP7e"
+      ],
+      "resolved_urls": [
+        "https://hyperautomation.substack.com/p/building-a-secure-agentic-system"
+      ],
+      "bytes": 1408,
+      "sha256": "1402e4c5cb91f3e62ffd0ff1d9ae230cc22692161d71eac14fcaf450fcfd4776"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-06-11-ananya-ghosh-chowdhury-974705049600.md",
+      "filename": "2026-06-11-ananya-ghosh-chowdhury-974705049600.md",
+      "activity_urn": "urn:li:activity:7470887974705049600",
+      "post_url": "https://www.linkedin.com/posts/ananyaghoshchowdhury_mcp-model-context-protocol-explained-simply-activity-7470887974705049600-qh-f",
+      "date_published": "2026-06-11T17:21:35.538Z",
+      "author_name": "Ananya Ghosh Chowdhury",
+      "author_url": "https://www.linkedin.com/in/ananyaghoshchowdhury",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#AIAgents",
+        "#MCP"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2618,
+      "sha256": "3528f215a9a71fdd48ab9b3107e4c60298aec1fa35db666cc8b2a1cc0a875ba4"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-06-24-zhenyu-edwin-shi-330834849793.md",
+      "filename": "2026-06-24-zhenyu-edwin-shi-330834849793.md",
+      "activity_urn": "urn:li:activity:7475623330834849793",
+      "post_url": "https://www.linkedin.com/posts/zhenyu-edwin-shi-a479a327_icml2026-machinelearning-ai-activity-7475623330834849793-bcqq",
+      "date_published": "2026-06-24T18:58:12.419Z",
+      "author_name": "Zhenyu (Edwin) Shi",
+      "author_url": "https://www.linkedin.com/in/zhenyu-edwin-shi-a479a327",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#AgenticAI",
+        "#ICML2026",
+        "#LLMs",
+        "#MachineLearning"
+      ],
+      "extracted_urls": [
+        "https://arxiv.org/abs/2605.02178",
+        "https://arxiv.org/abs/2605.30842"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2605.02178",
+        "https://arxiv.org/abs/2605.30842"
+      ],
+      "bytes": 2228,
+      "sha256": "e1b689af5b8efe8e97a72684d7481e3bbdd73e4376b00bc37a971f6bc1b78ace"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-07-05-avi-chawla-051138977792.md",
+      "filename": "2026-07-05-avi-chawla-051138977792.md",
+      "activity_urn": "urn:li:activity:7479513051138977792",
+      "post_url": "https://www.linkedin.com/posts/avi-chawla_stanford-researchers-did-it-again-they-activity-7479513051138977792-9sSu",
+      "date_published": "2026-07-05T12:34:34.004Z",
+      "author_name": "Avi Chawla",
+      "author_url": "https://in.linkedin.com/in/avi-chawla",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://dailydoseofds.github.io/ai-engg-book",
+        "https://github.com/shepherd-agents/shepherd"
+      ],
+      "resolved_urls": [
+        "https://dailydoseofds.github.io/ai-engg-book",
+        "https://github.com/shepherd-agents/shepherd"
+      ],
+      "bytes": 6031,
+      "sha256": "ab80820243e4cbe4d7fb4e9feeea4e7112a2ef6c24e944bf771a08344c8bb01c"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-07-10-charlie-hills-120778051584.md",
+      "filename": "2026-07-10-charlie-hills-120778051584.md",
+      "activity_urn": "urn:li:activity:7481286120778051584",
+      "post_url": "https://www.linkedin.com/posts/charlie-hills_zapierpartner-activity-7481286120778051584-z6J9",
+      "date_published": "2026-07-10T10:00:06.752Z",
+      "author_name": "Charlie Hills \ud83e\udda9",
+      "author_url": "https://uk.linkedin.com/in/charlie-hills",
+      "series_day": null,
+      "hashtags": [
+        "#ZapierPartner"
+      ],
+      "extracted_urls": [
+        "https://bit.ly/4wFjc9b"
+      ],
+      "resolved_urls": [
+        "https://bit.ly/4wFjc9b"
+      ],
+      "bytes": 3311,
+      "sha256": "a99c3e9ca96aa2bd42a4687f7aef9745a22d76307b0742a7b2a2eb95f240132b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-07-14-hyeong-kyu-choi-691672096768.md",
+      "filename": "2026-07-14-hyeong-kyu-choi-691672096768.md",
+      "activity_urn": "urn:li:activity:7482654691672096768",
+      "post_url": "https://www.linkedin.com/posts/hyeonggyufroilanchoi_ai-artificialintelligence-machinelearning-activity-7482654691672096768-qsB1",
+      "date_published": "2026-07-14T04:38:19.479Z",
+      "author_name": "Hyeong-Kyu Choi",
+      "author_url": "https://www.linkedin.com/in/hyeonggyufroilanchoi",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#ArtificialIntelligence",
+        "#DeepLearning",
+        "#Exploration",
+        "#LLM",
+        "#MachineLearning",
+        "#MultiAgent",
+        "#MultiAgentSystems",
+        "#ReliableAI",
+        "#TrustworthyAI"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 3086,
+      "sha256": "16bdbf4cb51174a4fef0c357ef46c48bc5418d7d4acbd85f191fa2b611bfe0aa"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-07-14-james-gardner-071275999232.md",
+      "filename": "2026-07-14-james-gardner-071275999232.md",
+      "activity_urn": "urn:li:activity:7482825071275999232",
+      "post_url": "https://www.linkedin.com/posts/jamestexasgardner_you-cant-know-what-an-agent-will-do-activity-7482825071275999232-c7SB",
+      "date_published": "2026-07-14T15:55:21.142Z",
+      "author_name": "James Gardner",
+      "author_url": "https://www.linkedin.com/in/jamestexasgardner",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1495,
+      "sha256": "3047d59e685f721e64cde5af77a9cf25376f95673352e9a8062cc4721bf30e82"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-07-29-aishwarya-naresh-reganti-055103213568.md",
+      "filename": "2026-07-29-aishwarya-naresh-reganti-055103213568.md",
+      "activity_urn": "urn:li:activity:7488247055103213568",
+      "post_url": "https://www.linkedin.com/posts/areganti_over-the-past-few-months-so-many-new-activity-7488247055103213568-4yL1",
+      "date_published": "2026-07-29T15:00:22.819Z",
+      "author_name": "Aishwarya Naresh Reganti",
+      "author_url": "https://www.linkedin.com/in/areganti",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 3745,
+      "sha256": "54a5332a0e0ce7782e93573574f0a5a3e4085e2b36f50af46f790a417faaea75"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-07-30-melissa-pan-389050953728.md",
+      "filename": "2026-07-30-melissa-pan-389050953728.md",
+      "activity_urn": "urn:li:activity:7488628389050953728",
+      "post_url": "https://www.linkedin.com/posts/melissa-pan-zhiyang_neurips2026-activity-7488628389050953728-ILXZ",
+      "date_published": "2026-07-30T16:15:39.913Z",
+      "author_name": "Melissa Pan",
+      "author_url": "https://www.linkedin.com/in/melissa-pan-zhiyang",
+      "series_day": null,
+      "hashtags": [
+        "#NeurIPS2026"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1340,
+      "sha256": "ec0a1c9a5851363cf5899bb70e6066b83523ab9f5f2c37bfa3b5ccf1f62d2186"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-07-31-kurtis-van-gent-391245213696.md",
+      "filename": "2026-07-31-kurtis-van-gent-391245213696.md",
+      "activity_urn": "urn:li:activity:7488778391245213696",
+      "post_url": "https://www.linkedin.com/posts/kurtisvg_mcp-vs-clis-the-good-the-bad-and-the-ugly-activity-7488778391245213696-GijM",
+      "date_published": "2026-07-31T02:11:43.224Z",
+      "author_name": "Kurtis Van Gent",
+      "author_url": "https://www.linkedin.com/in/kurtisvg",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gZX7V89y",
+        "https://wardengateway.com",
+        "https://wardengateway.com/tutorials/access/mcp-grade-rest-api/"
+      ],
+      "resolved_urls": [
+        "https://kvg.dev/posts/20260730-mcp-vs-clis/",
+        "https://wardengateway.com",
+        "https://wardengateway.com/tutorials/access/mcp-grade-rest-api/"
+      ],
+      "bytes": 3029,
+      "sha256": "c061abfb3a6dc8b551f35ff24be1a0845ec3e0ee73dc1c9bcfac7e71670e934c"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-03-raul-junco-792522649600.md",
+      "filename": "2026-08-03-raul-junco-792522649600.md",
+      "activity_urn": "urn:li:activity:7490023792522649600",
+      "post_url": "https://www.linkedin.com/posts/raul-junco_i-think-people-are-overcomplicating-agent-activity-7490023792522649600-XHOm",
+      "date_published": "2026-08-03T12:40:30.032Z",
+      "author_name": "Raul Junco",
+      "author_url": "https://www.linkedin.com/in/raul-junco",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4262,
+      "sha256": "af2bf589e97a3da557592bc8c7ad81008f909fb11166f6ea84e5cbf46c46a91b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-07-ed-donner-613999022081.md",
+      "filename": "2026-08-07-ed-donner-613999022081.md",
+      "activity_urn": "urn:li:activity:7491557613999022081",
+      "post_url": "https://www.linkedin.com/posts/eddonner_if-context-engineering-was-the-skill-of-2025-activity-7491557613999022081-Xmh7",
+      "date_published": "2026-08-07T18:15:21.559Z",
+      "author_name": "Ed Donner",
+      "author_url": "https://www.linkedin.com/in/eddonner",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://github.com/hardness1020/awesome-agent-architecture/tree/main/sections/00-harness-thesis"
+      ],
+      "resolved_urls": [
+        "https://github.com/hardness1020/awesome-agent-architecture/tree/main/sections/00-harness-thesis"
+      ],
+      "bytes": 5309,
+      "sha256": "d705fc0a547f93f29f33e3ac425d1cfd43e53edb7626dd0b690aca00efbb6c46"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-20-lilt-ai-773222821888.md",
+      "filename": "2026-08-20-lilt-ai-773222821888.md",
+      "activity_urn": "urn:li:activity:7496242773222821888",
+      "post_url": "https://www.linkedin.com/posts/lilthq_aievaluation-multilingual-llm-activity-7496242773222821888-Xl8C",
+      "date_published": "2026-08-20T16:32:30.563Z",
+      "author_name": "LILT AI",
+      "author_url": "https://www.linkedin.com/company/lilthq",
+      "series_day": null,
+      "hashtags": [
+        "#AIEvaluation",
+        "#Benchmarks",
+        "#LLM",
+        "#Multilingual"
+      ],
+      "extracted_urls": [
+        "https://lilt.com/blog/terminal-bench-lilt-multilingual-coding-benchmark",
+        "https://labs.lilt.com/hubfs/Applied%20AI%20Research%20Paper/multilingual-terminal-bench-report-colm-arxiv.pdf",
+        "https://github.com/lilt/terminal-bench-lilt"
+      ],
+      "resolved_urls": [
+        "https://lilt.com/blog/terminal-bench-lilt-multilingual-coding-benchmark",
+        "https://labs.lilt.com/hubfs/Applied%20AI%20Research%20Paper/multilingual-terminal-bench-report-colm-arxiv.pdf",
+        "https://github.com/lilt/terminal-bench-lilt"
+      ],
+      "bytes": 4087,
+      "sha256": "82f1b274c097c562f9f0e8131890d79771b804358dbaa1a273b974284678bd29"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-22-prof-amit-kumar-mishra-he-hi-658338304000.md",
+      "filename": "2026-08-22-prof-amit-kumar-mishra-he-hi-658338304000.md",
+      "activity_urn": "urn:li:activity:7497008658338304000",
+      "post_url": "https://www.linkedin.com/posts/prof-amit-kumar-mishra-he-him-phd-3101181b_preprintsorg-the-multidisciplinary-preprint-activity-7497008658338304000-67ZJ",
+      "date_published": "2026-08-22T19:15:51.807Z",
+      "author_name": "Prof. Amit Kumar Mishra (He/Him), PhD",
+      "author_url": "https://uk.linkedin.com/in/prof-amit-kumar-mishra-he-him-phd-3101181b",
+      "series_day": null,
+      "hashtags": [
+        "#AIAgents",
+        "#AISecurity",
+        "#Cybersecurity",
+        "#LLM",
+        "#LLMSecurity",
+        "#MCP",
+        "#MCPSecurity",
+        "#ModelContextProtocol",
+        "#Security"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/eUZ4ry5R"
+      ],
+      "resolved_urls": [
+        "https://www.preprints.org/manuscript/202607.0009"
+      ],
+      "bytes": 3041,
+      "sha256": "1d79a116ec78994ef35b8f936545da491a4b75712a8ff93dd6a4314a3048f755"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-25-abhigya-verma-579520692225.md",
+      "filename": "2026-08-25-abhigya-verma-579520692225.md",
+      "activity_urn": "urn:li:activity:7497907579520692225",
+      "post_url": "https://www.linkedin.com/posts/abhigya02_emnlp2026-nlp-multilingualnlp-activity-7497907579520692225-ZkAL",
+      "date_published": "2026-08-25T06:47:51.317Z",
+      "author_name": "Abhigya Verma",
+      "author_url": "https://in.linkedin.com/in/abhigya02",
+      "series_day": null,
+      "hashtags": [
+        "#EMNLP2026",
+        "#MultilingualNLP",
+        "#NLP"
+      ],
+      "extracted_urls": [
+        "https://arxiv.org/abs/2608.26623"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2608.26623"
+      ],
+      "bytes": 2595,
+      "sha256": "b6ffb27d51ec9cb10101b47e027efde436bd91f46c4b6cdd3fe526299bd0a66f"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-26-gyaansetu-ai-artificial-inte-996327219200.md",
+      "filename": "2026-08-26-gyaansetu-ai-artificial-inte-996327219200.md",
+      "activity_urn": "urn:li:activity:7498255996327219200",
+      "post_url": "https://www.linkedin.com/posts/gyaansetu-ai_%F0%9D%97%A0%F0%9D%97%96%F0%9D%97%A3-%F0%9D%97%A5%F0%9D%97%BC%F0%9D%97%AE%F0%9D%97%B1%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BD-%F0%9D%97%A3%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B6%F0%9D%98%87%F0%9D%97%B2%F0%9D%98%80-activity-7498255996327219200-jC1x",
+      "date_published": "2026-08-26T05:52:20.365Z",
+      "author_name": "GyaanSetu AI (Artificial Intelligence)",
+      "author_url": "https://www.linkedin.com/company/gyaansetu-ai",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gwgq88st",
+        "https://t.me/GyaanSetuAi"
+      ],
+      "resolved_urls": [
+        "https://dev.to/rishi_kora/mcps-new-roadmap-puts-agent-identity-ahead-of-tool-calling-1838",
+        "https://t.me/GyaanSetuAi"
+      ],
+      "bytes": 2629,
+      "sha256": "47d1986fb063684c5183432db3e2078fd51ef31059993739dd8f82614015a192"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-29-genai-works-711490883584.md",
+      "filename": "2026-08-29-genai-works-711490883584.md",
+      "activity_urn": "urn:li:activity:7499378711490883584",
+      "post_url": "https://www.linkedin.com/posts/genai-works_this-is-exactly-what-you-are-looking-for-activity-7499378711490883584-NUPa",
+      "date_published": "2026-08-29T08:13:36.537Z",
+      "author_name": "GenAI Works",
+      "author_url": "https://www.linkedin.com/company/genai-works",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/dE_DVhbQ",
+        "https://drive.google.com/file/d/1TMTCqxSAoeZwVQ3ocyuyUnH2rs_3c3mU/view?usp=drive_link"
+      ],
+      "resolved_urls": [
+        "https://utm.genai.works/r/eurpq8a",
+        "https://drive.google.com/file/d/1TMTCqxSAoeZwVQ3ocyuyUnH2rs_3c3mU/view?usp=drive_link"
+      ],
+      "bytes": 5067,
+      "sha256": "89a98f8799ac814717625605c4183e05847cd37303640c0c9a7f11c2831baf35"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-08-31-realaization-455132925952.md",
+      "filename": "2026-08-31-realaization-455132925952.md",
+      "activity_urn": "urn:li:activity:7500187455132925952",
+      "post_url": "https://www.linkedin.com/posts/realaization_we-compared-the-5-major-coding-agents-of-activity-7500187455132925952-9RVO",
+      "date_published": "2026-08-31T13:47:16.028Z",
+      "author_name": "RealAIzation",
+      "author_url": "https://www.linkedin.com/company/realaization",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4202,
+      "sha256": "57484878f110502e887183df58139889f7ed31c28aa67a08b01ac5ca26f0e042"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-03-rushikesh-meharwade-243817918465.md",
+      "filename": "2026-09-03-rushikesh-meharwade-243817918465.md",
+      "activity_urn": "urn:li:activity:7501115243817918465",
+      "post_url": "https://www.linkedin.com/posts/rushikesh-meharwade-2807b842_your-agent-answered-correctly-yesterday-activity-7501115243817918465-7RY6",
+      "date_published": "2026-09-03T03:13:58.088Z",
+      "author_name": "Rushikesh Meharwade",
+      "author_url": "https://in.linkedin.com/in/rushikesh-meharwade-2807b842",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4417,
+      "sha256": "7e338bb0942d5c1d29f8cb67092539972ccde4280f977ffb0ded0e8ac10f962f"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-08-10x-partners-774002061312.md",
+      "filename": "2026-09-08-10x-partners-774002061312.md",
+      "activity_urn": "urn:li:activity:7502989774002061312",
+      "post_url": "https://www.linkedin.com/posts/10x-partners-picking-best-model-for-ai-activity-7502989774002061312-0YQO",
+      "date_published": "2026-09-08T07:22:40.907Z",
+      "author_name": "10x Partners",
+      "author_url": "https://www.linkedin.com/company/10x-partners",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1608,
+      "sha256": "5beb6ceec8d3bf0dca6f303d3dc82834ee26f2c6442f0f4047c34a1e602b0580"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-19-basia-kubicka-534322442240.md",
+      "filename": "2026-09-19-basia-kubicka-534322442240.md",
+      "activity_urn": "urn:li:activity:7507061534322442240",
+      "post_url": "https://www.linkedin.com/posts/basiakubicka_an-ibm-engineer-explains-agentic-harnesses-activity-7507061534322442240-pFDu",
+      "date_published": "2026-09-19T13:02:24.241Z",
+      "author_name": "Basia Kubicka",
+      "author_url": "https://www.linkedin.com/in/basiakubicka",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gt7Vx8xb",
+        "https://doi.org/10.5281/zenodo.22814126"
+      ],
+      "resolved_urls": [
+        "https://www.youtube.com/watch?v=C_GG5g38vLU&amp;t=62s",
+        "https://doi.org/10.5281/zenodo.22814126"
+      ],
+      "bytes": 6684,
+      "sha256": "d8e955a9160f11cb42a5989bd4452f90c3d55ffc63b568ac83474403df97071b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-21-sonja-alushi-397109116928.md",
+      "filename": "2026-09-21-sonja-alushi-397109116928.md",
+      "activity_urn": "urn:li:activity:7507740397109116928",
+      "post_url": "https://www.linkedin.com/posts/sonja-alushi_makewaves2026-multiagentsystems-aimakers-activity-7507740397109116928-oYUj",
+      "date_published": "2026-09-21T09:59:57.680Z",
+      "author_name": "Sonja Alushi",
+      "author_url": "https://al.linkedin.com/in/sonja-alushi",
+      "series_day": null,
+      "hashtags": [
+        "#AIMakers",
+        "#MakeWaves2026",
+        "#MultiAgentSystems"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1999,
+      "sha256": "32ccb07a6b165d388b77657fb6a03932fa3213e73b2c2a726eea4a98518bc08e"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-24-ashish-misal-042060832768.md",
+      "filename": "2026-09-24-ashish-misal-042060832768.md",
+      "activity_urn": "urn:li:activity:7508809042060832768",
+      "post_url": "https://www.linkedin.com/posts/ashishmisal_modelcontextprotocol-mcp-aidevelopment-activity-7508809042060832768-ILlF",
+      "date_published": "2026-09-24T08:46:22.552Z",
+      "author_name": "Ashish Misal",
+      "author_url": "https://in.linkedin.com/in/ashishmisal",
+      "series_day": null,
+      "hashtags": [
+        "#AIDevelopment",
+        "#ArtificialIntelligence",
+        "#DSA",
+        "#MCP",
+        "#ModelContextProtocol"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/eW8AhGFP",
+        "https://lnkd.in/e8ggvWZS",
+        "https://lnkd.in/e8SqGkKS",
+        "https://lnkd.in/eKVA4_yq",
+        "https://lnkd.in/e7wcpbNW",
+        "https://lnkd.in/emkZnnDw",
+        "https://lnkd.in/dmNmeZMy"
+      ],
+      "resolved_urls": [
+        "https://modelcontextprotocol.io/",
+        "https://modelcontextprotocol.io/specification/",
+        "https://github.com/modelcontextprotocol",
+        "https://github.com/modelcontextprotocol/python-sdk",
+        "https://github.com/modelcontextprotocol/typescript-sdk",
+        "https://modelcontextprotocol.io/docs",
+        "https://topmate.io/ashishmisal/2261999"
+      ],
+      "bytes": 4767,
+      "sha256": "5037f647ff38f04f9812fb2c46f5e3933c7991741eed1eea469071c848af8c70"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-25-brad-kenstler-208462082048.md",
+      "filename": "2026-09-25-brad-kenstler-208462082048.md",
+      "activity_urn": "urn:li:activity:7509054208462082048",
+      "post_url": "https://www.linkedin.com/posts/brad-kenstler_swe-atlas-benchmarking-coding-agents-beyond-activity-7509054208462082048-emX3",
+      "date_published": "2026-09-25T01:00:34.777Z",
+      "author_name": "Brad Kenstler",
+      "author_url": "https://www.linkedin.com/in/brad-kenstler",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gZ3FB7hJ",
+        "https://lnkd.in/gA5azuaD",
+        "https://lnkd.in/gBrHCmpC"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2605.08366v1",
+        "https://arxiv.org/abs/2602.00933",
+        "https://arxiv.org/abs/2503.03750v2"
+      ],
+      "bytes": 2927,
+      "sha256": "bc2521e62b0ab5bb0f5868f344bdc810a1826910e1fa34fc1b9ad76dfef4704d"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-09-28-yiyi-lu-139366846464.md",
+      "filename": "2026-09-28-yiyi-lu-139366846464.md",
+      "activity_urn": "urn:li:activity:7510212139366846464",
+      "post_url": "https://www.linkedin.com/posts/andy-lu-datascience_neurips2026-llmagents-agentmemory-activity-7510212139366846464-upaS",
+      "date_published": "2026-09-28T05:41:47.018Z",
+      "author_name": "Yiyi Lu",
+      "author_url": "https://www.linkedin.com/in/andy-lu-datascience",
+      "series_day": null,
+      "hashtags": [
+        "#AI",
+        "#AgentMemory",
+        "#Evaluation",
+        "#LLM",
+        "#LLMAgents",
+        "#MachineLearning",
+        "#NeurIPS2026"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/euUJDRng",
+        "https://lnkd.in/eZpjhFUu"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2605.07313",
+        "https://github.com/AndyLu666/memory-at-scale"
+      ],
+      "bytes": 3134,
+      "sha256": "7dc8b5208a5715711ed6b5f9e74b8635e2bafa818e94b8b45e2fd128654fb349"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-01-he-ye-065885917184.md",
+      "filename": "2026-10-01-he-ye-065885917184.md",
+      "activity_urn": "urn:li:activity:7511504065885917184",
+      "post_url": "https://www.linkedin.com/posts/ye-he-ye_excited-to-share-that-our-work-terminalworld-activity-7511504065885917184-LFvR",
+      "date_published": "2026-10-01T19:15:26.303Z",
+      "author_name": "He Ye",
+      "author_url": "https://uk.linkedin.com/in/ye-he-ye",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1485,
+      "sha256": "2d27d6408126dd7fcd0d15911c1eef4157df72ab9d6da9b10a0dc1a38e0fd38d"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-03-rahul-agarwal-193821872129.md",
+      "filename": "2026-10-03-rahul-agarwal-193821872129.md",
+      "activity_urn": "urn:li:activity:7512006193821872129",
+      "post_url": "https://www.linkedin.com/posts/thescholarbaniya_mcp-vs-api-many-people-get-confused-ive-activity-7512006193821872129-SZNY",
+      "date_published": "2026-10-03T04:30:42.932Z",
+      "author_name": "Rahul Agarwal",
+      "author_url": "https://hk.linkedin.com/in/thescholarbaniya",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://appforge.genesisforgeai.com/",
+        "https://www.youtube.com/@franciscovaras7186"
+      ],
+      "resolved_urls": [
+        "https://appforge.genesisforgeai.com/",
+        "https://www.youtube.com/@franciscovaras7186"
+      ],
+      "bytes": 7545,
+      "sha256": "2bca7995c5632ad21a8d8f05208bde807ea40268244b7fc34a345b574c47c3d9"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-08-nathan-benaich-741484138496.md",
+      "filename": "2026-10-08-nathan-benaich-741484138496.md",
+      "activity_urn": "urn:li:activity:7513866741484138496",
+      "post_url": "https://www.linkedin.com/posts/nathanbenaich_the-state-of-ai-report-2026-is-now-live-activity-7513866741484138496-tc1_",
+      "date_published": "2026-10-08T07:43:52.062Z",
+      "author_name": "Nathan Benaich",
+      "author_url": "https://uk.linkedin.com/in/nathanbenaich",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://www.stateof.ai/"
+      ],
+      "resolved_urls": [
+        "https://www.stateof.ai/"
+      ],
+      "bytes": 4173,
+      "sha256": "d802a1226ede79f790b1192ebf846f9b4d2e523680825b45b315146347937a82"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-08-genai-works-150800547841.md",
+      "filename": "2026-10-08-genai-works-150800547841.md",
+      "activity_urn": "urn:li:activity:7513916150800547841",
+      "post_url": "https://www.linkedin.com/posts/genai-works_top-things-you-need-to-know-before-building-activity-7513916150800547841-GN_L",
+      "date_published": "2026-10-08T11:00:12.161Z",
+      "author_name": "GenAI Works",
+      "author_url": "https://www.linkedin.com/company/genai-works",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 5212,
+      "sha256": "a2cebda38cc878681f33908bcc2cc8c46c7a038d044a346ce9c95b855a881cd9"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-08-greg-coquillo-261546061824.md",
+      "filename": "2026-10-08-greg-coquillo-261546061824.md",
+      "activity_urn": "urn:li:activity:7513975261546061824",
+      "post_url": "https://www.linkedin.com/posts/greg-coquillo_harnessengineering-agenticai-aiagents-activity-7513975261546061824-vVEj",
+      "date_published": "2026-10-08T14:55:05.260Z",
+      "author_name": "Greg Coquillo",
+      "author_url": "https://www.linkedin.com/in/greg-coquillo",
+      "series_day": null,
+      "hashtags": [
+        "#AIAgents",
+        "#AIEngineering",
+        "#AgenticAI",
+        "#HarnessEngineering",
+        "#LLMOps"
+      ],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 3516,
+      "sha256": "8161c4b1829e3ad6d36a2c91f0f3df208d46d8de893153d1f7e4acccedabd0b4"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-16-kangrui-darren-ruan-395029438464.md",
+      "filename": "2026-10-16-kangrui-darren-ruan-395029438464.md",
+      "activity_urn": "urn:li:activity:7516657395029438464",
+      "post_url": "https://www.linkedin.com/posts/kangrui-ruan_ai-codingagents-reinforcementlearning-activity-7516657395029438464-5TJJ",
+      "date_published": "2026-10-16T00:32:55.714Z",
+      "author_name": "Kangrui (Darren) Ruan",
+      "author_url": "https://www.linkedin.com/in/kangrui-ruan",
+      "series_day": null,
+      "hashtags": [
+        "#14349",
+        "#AI",
+        "#CodingAgents",
+        "#LLM",
+        "#ReinforcementLearning",
+        "#SWEbench"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gmD_sRmb",
+        "https://lnkd.in/gixW4TQ6",
+        "https://lnkd.in/gaEsPJbv"
+      ],
+      "resolved_urls": [
+        "https://x.com/YiGeEllen/status/2111260402419982543",
+        "https://huggingface.co/papers/2610.15368",
+        "https://www.youtube.com/watch?v=6NZXMzWi_qc"
+      ],
+      "bytes": 3224,
+      "sha256": "50555276e9d7e1fb6a9f40f697be8d95772a93f5952ef9c5a91ae3dd8a4577a8"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-21-yuzhe-yang-647528558593.md",
+      "filename": "2026-10-21-yuzhe-yang-647528558593.md",
+      "activity_urn": "urn:li:activity:7518559647528558593",
+      "post_url": "https://www.linkedin.com/posts/yuzheyang_worldmemarena-evaluating-multimodal-agent-activity-7518559647528558593-F6wy",
+      "date_published": "2026-10-21T06:31:48.052Z",
+      "author_name": "Yuzhe Yang",
+      "author_url": "https://www.linkedin.com/in/yuzheyang",
+      "series_day": null,
+      "hashtags": [
+        "#AIAgents",
+        "#AgentMemory",
+        "#MultimodalAI",
+        "#NeurIPS2026"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gU_YNQeu",
+        "https://lnkd.in/gv3hTira",
+        "https://lnkd.in/gKvEGGXh"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2605.29341",
+        "https://github.com/UCSB-AI/WorldMemArena",
+        "https://huggingface.co/datasets/LCZZZZ/WorldMemArena"
+      ],
+      "bytes": 4183,
+      "sha256": "fd6d411d1543e028ddce18c5315545490eb174eec43570afd9649a78fe754b61"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-22-harshit-anand-425414131712.md",
+      "filename": "2026-10-22-harshit-anand-425414131712.md",
+      "activity_urn": "urn:li:activity:7518960425414131712",
+      "post_url": "https://www.linkedin.com/posts/anandharshit_a-40b-coding-model-you-can-run-on-your-own-activity-7518960425414131712-o7XA",
+      "date_published": "2026-10-22T09:04:20.947Z",
+      "author_name": "Harshit Anand",
+      "author_url": "https://in.linkedin.com/in/anandharshit",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 1945,
+      "sha256": "6ff731d08bf81760caf8a99b17ab4deb5647b8e01bab6f505f3701efa7fb4d5e"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-10-24-steven-xiaotian-dai-587892051968.md",
+      "filename": "2026-10-24-steven-xiaotian-dai-587892051968.md",
+      "activity_urn": "urn:li:activity:7519551587892051968",
+      "post_url": "https://www.linkedin.com/posts/xdai3_sponsored-terminalbench-agenticai-activity-7519551587892051968-J3n5",
+      "date_published": "2026-10-24T00:13:25.065Z",
+      "author_name": "Steven Xiaotian Dai",
+      "author_url": "https://uk.linkedin.com/in/xdai3",
+      "series_day": null,
+      "hashtags": [
+        "#AIAgents",
+        "#AIBenchmarking",
+        "#AgenticAI",
+        "#Sponsored",
+        "#TerminalBench"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/evys5CCF"
+      ],
+      "resolved_urls": [
+        "https://tinyurl.com/5bccxk99"
+      ],
+      "bytes": 2651,
+      "sha256": "594194bfb0a932967b15fe73462c0cc480b31263a0993fb9655ff97b0829eece"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-10-lucas-smaira-474976182272.md",
+      "filename": "2026-11-10-lucas-smaira-474976182272.md",
+      "activity_urn": "urn:li:activity:7525932474976182272",
+      "post_url": "https://www.linkedin.com/posts/lsmaira_at-vetto-ai-we-reviewed-all-66-tasks-in-activity-7525932474976182272-IYcL",
+      "date_published": "2026-11-10T14:48:47.096Z",
+      "author_name": "Lucas Smaira",
+      "author_url": "https://www.linkedin.com/in/lsmaira",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://vetto.ai/companies/terminal-bench-4-audit/?utm_source=linkedin&utm_medium=social"
+      ],
+      "resolved_urls": [
+        "https://vetto.ai/companies/terminal-bench-4-audit/?utm_source=linkedin&utm_medium=social"
+      ],
+      "bytes": 2498,
+      "sha256": "d86bd4734f1d840f4eec0aa6a4b3f95d3bb2355433e29a6fa5681287bcd46618"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-11-hong-hu-536116539392.md",
+      "filename": "2026-11-11-hong-hu-536116539392.md",
+      "activity_urn": "urn:li:activity:7526122536116539392",
+      "post_url": "https://www.linkedin.com/posts/hong-hu-52894652_contractguard-auditing-semantic-contracts-activity-7526122536116539392-BB5H",
+      "date_published": "2026-11-11T03:24:01.204Z",
+      "author_name": "Hong Hu",
+      "author_url": "https://www.linkedin.com/in/hong-hu-52894652",
+      "series_day": null,
+      "hashtags": [
+        "#ACMCCS",
+        "#AIAgents",
+        "#Cybersecurity",
+        "#LLMSecurity",
+        "#MCP",
+        "#SoftwareSecurity"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/g5vRyeWz",
+        "https://lnkd.in/gEXVBa8a"
+      ],
+      "resolved_urls": [
+        "https://huhong789.github.io/papers/ye:contractguard.pdf",
+        "https://github.com/psu-security-universe/contractguard"
+      ],
+      "bytes": 3049,
+      "sha256": "fc90437d1c693c7bc1c304138dc601d5016371c0e554790849075519b4deed82"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-23-sergey-karayev-385729892352.md",
+      "filename": "2026-11-23-sergey-karayev-385729892352.md",
+      "activity_urn": "urn:li:activity:7530755385729892352",
+      "post_url": "https://www.linkedin.com/posts/sergeykarayev_the-state-of-agentic-engineering-2026-activity-7530755385729892352-dsi5",
+      "date_published": "2026-11-23T22:13:18.625Z",
+      "author_name": "Sergey Karayev",
+      "author_url": "https://www.linkedin.com/in/sergeykarayev",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/ebvPjtkZ"
+      ],
+      "resolved_urls": [
+        "https://www.superconductor.com/state-of-agentic-engineering-2026"
+      ],
+      "bytes": 1703,
+      "sha256": "55ffbc9337f69e243f1b0a422a257fa829d29f25f09dd8c3ef45c0cf0dba2335"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-11-24-cognition-291921739776.md",
+      "filename": "2026-11-24-cognition-291921739776.md",
+      "activity_urn": "urn:li:activity:7531072291921739776",
+      "post_url": "https://www.linkedin.com/posts/cognition-ai-labs_today-were-releasing-swe-21-our-latest-activity-7531072291921739776-I6rw",
+      "date_published": "2026-11-24T19:12:34.950Z",
+      "author_name": "Cognition",
+      "author_url": "https://www.linkedin.com/company/cognition-ai-labs",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://cognition.com/blog/swe-2-1"
+      ],
+      "resolved_urls": [
+        "https://cognition.com/blog/swe-2-1"
+      ],
+      "bytes": 3365,
+      "sha256": "3e5cfd585ef1ae32839fc54c01eb9d490ab0d542dcd780d7531c0e0bbbcd3344"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-01-ashish-patel-400599990272.md",
+      "filename": "2026-12-01-ashish-patel-400599990272.md",
+      "activity_urn": "urn:li:activity:7533526400599990272",
+      "post_url": "https://www.linkedin.com/posts/ashishpatel2604_agentic-design-pattern-sandbox-8-best-practices-activity-7533526400599990272-wraH",
+      "date_published": "2026-12-01T13:44:20.053Z",
+      "author_name": "Ashish Patel \ud83c\uddee\ud83c\uddf3",
+      "author_url": "https://in.linkedin.com/in/ashishpatel2604",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 2862,
+      "sha256": "457d91016a65994ae81c0fe8a0e6069eae93aead6866da49753f2da490c96b6a"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-04-deepinfra-978885210112.md",
+      "filename": "2026-12-04-deepinfra-978885210112.md",
+      "activity_urn": "urn:li:activity:7534702978885210112",
+      "post_url": "https://www.linkedin.com/posts/deep-infra_deepinfra-made-ramps-top-100-fastest-growing-activity-7534702978885210112-ftzg",
+      "date_published": "2026-12-04T19:39:38.177Z",
+      "author_name": "DeepInfra",
+      "author_url": "https://www.linkedin.com/company/deep-infra",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 976,
+      "sha256": "088429436c8d859dd3d445a60ef0e2bdea9f2ea87f453d3fa14f86da5fa9a29b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-07-chenghua-lin-957144813568.md",
+      "filename": "2026-12-07-chenghua-lin-957144813568.md",
+      "activity_urn": "urn:li:activity:7535680957144813568",
+      "post_url": "https://www.linkedin.com/posts/chenghua-lin-b7607721_a-self-evolving-framework-for-efficient-terminal-activity-7535680957144813568-jI43",
+      "date_published": "2026-12-07T12:25:46.363Z",
+      "author_name": "Chenghua Lin",
+      "author_url": "https://uk.linkedin.com/in/chenghua-lin-b7607721",
+      "series_day": null,
+      "hashtags": [
+        "#AgenticAI",
+        "#CodingAgents",
+        "#NeurIPS2026",
+        "#SelfEvolution"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/e8e_yMnW",
+        "https://lnkd.in/ePhAt7Dd",
+        "https://lnkd.in/e_AAQERE"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2604.19572",
+        "https://arxiv.org/abs/2609.14857",
+        "https://arxiv.org/abs/2602.01244"
+      ],
+      "bytes": 4426,
+      "sha256": "41012c3f7756a481fa0c4b0a78ae065770b87ffafb7abaf938f6bbde37c0820a"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-07-hanchen-li-506024800257.md",
+      "filename": "2026-12-07-hanchen-li-506024800257.md",
+      "activity_urn": "urn:li:activity:7535779506024800257",
+      "post_url": "https://www.linkedin.com/posts/hanchen-li-79936a1a7_tidesand-performance-accurate-sandbox-multiplexing-activity-7535779506024800257-3hwF",
+      "date_published": "2026-12-07T18:57:22.248Z",
+      "author_name": "Hanchen Li",
+      "author_url": "https://www.linkedin.com/in/hanchen-li-79936a1a7",
+      "series_day": null,
+      "hashtags": [
+        "#AIAgents",
+        "#AIInfrastructure",
+        "#AutoResearch",
+        "#MLSystems",
+        "#Sandboxing"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/g7Z3W-uz",
+        "https://lnkd.in/giMkjqUM"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2611.31118",
+        "https://github.com/TideSand/tidelet"
+      ],
+      "bytes": 2683,
+      "sha256": "332ca346154cafd6fc6f0fdf2e801982b322613b016fd1df3c6290ee1f5edc4b"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-09-phillip-li-670574927872.md",
+      "filename": "2026-12-09-phillip-li-670574927872.md",
+      "activity_urn": "urn:li:activity:7536496670574927872",
+      "post_url": "https://www.linkedin.com/posts/phillip-li-a28a84217_happy-neurips-2026-were-excited-to-share-activity-7536496670574927872-23HJ",
+      "date_published": "2026-12-09T18:27:07.601Z",
+      "author_name": "Phillip Li",
+      "author_url": "https://www.linkedin.com/in/phillip-li-a28a84217",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://www.argalabs.com/blog/why-long-running-agents-need-stateful-environments",
+        "https://arxiv.org/abs/2609.36647"
+      ],
+      "resolved_urls": [
+        "https://www.argalabs.com/blog/why-long-running-agents-need-stateful-environments",
+        "https://arxiv.org/abs/2609.36647"
+      ],
+      "bytes": 4067,
+      "sha256": "ef7dbe70134273f3f414777e70de225769b2318cccd5e0c82256202213af7da1"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-09-melissa-pan-531536756736.md",
+      "filename": "2026-12-09-melissa-pan-531536756736.md",
+      "activity_urn": "urn:li:activity:7536519531536756736",
+      "post_url": "https://www.linkedin.com/posts/melissa-pan-zhiyang_your-choice-of-coding-agent-harness-can-mean-activity-7536519531536756736-wW69",
+      "date_published": "2026-12-09T19:57:58.079Z",
+      "author_name": "Melissa Pan",
+      "author_url": "https://www.linkedin.com/in/melissa-pan-zhiyang",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/gBEjWMER",
+        "https://lnkd.in/gD7c_-_7",
+        "https://lnkd.in/gpUr3bgt",
+        "https://lnkd.in/gJWNUwV6",
+        "https://github.com/cognitive-fab/poly"
+      ],
+      "resolved_urls": [
+        "https://arxiv.org/abs/2612.05657",
+        "https://huggingface.co/datasets/melissapan/harnesstax",
+        "https://harnesstax.github.io/traces",
+        "https://github.com/HarnessTax/harnesstax",
+        "https://github.com/cognitive-fab/poly"
+      ],
+      "bytes": 3986,
+      "sha256": "1df5a10f84fba296dbe41254715312bdd0dff7408c0bef5a0c0677f75019e515"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-12-alexandru-dan-851079958528.md",
+      "filename": "2026-12-12-alexandru-dan-851079958528.md",
+      "activity_urn": "urn:li:activity:7537517851079958528",
+      "post_url": "https://www.linkedin.com/posts/alexandrudan_converting-ai-agent-skills-into-execution-activity-7537517851079958528-vuqk",
+      "date_published": "2026-12-12T14:04:56.006Z",
+      "author_name": "Alexandru Dan",
+      "author_url": "https://lu.linkedin.com/in/alexandrudan",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [],
+      "resolved_urls": [],
+      "bytes": 4594,
+      "sha256": "34e44d4245d3a28674c397ddf74f49b46d7655b70c7bb90b1a32aa6fe39a337c"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-13-maryam-miradi-phd-670829187072.md",
+      "filename": "2026-12-13-maryam-miradi-phd-670829187072.md",
+      "activity_urn": "urn:li:activity:7537980670829187072",
+      "post_url": "https://www.linkedin.com/posts/maryammiradi_i-went-down-the-ai-agent-harness-engineering-activity-7537980670829187072-0BPY",
+      "date_published": "2026-12-13T20:44:00.833Z",
+      "author_name": "Maryam Miradi, PhD",
+      "author_url": "https://nl.linkedin.com/in/maryammiradi",
+      "series_day": null,
+      "hashtags": [],
+      "extracted_urls": [
+        "https://lnkd.in/emwf_Bqf",
+        "https://www.maryammiradi.com/free-ai-engineer-guide?utm_source=linkedin_comments",
+        "https://www.samirac.com/structural-thinking-track",
+        "https://www.samirac.com/architecture-reference",
+        "https://www.samirac.com/provenance"
+      ],
+      "resolved_urls": [
+        "https://www.maryammiradi.com/free-ai-engineer-guide?utm_source=linkedin_post",
+        "https://www.maryammiradi.com/free-ai-engineer-guide?utm_source=linkedin_comments",
+        "https://www.samirac.com/structural-thinking-track",
+        "https://www.samirac.com/architecture-reference",
+        "https://www.samirac.com/provenance"
+      ],
+      "bytes": 8329,
+      "sha256": "588525888d9ab28e824c18932d3125abf4514170577b62b7ade9cce530cfadec"
+    },
+    {
+      "path": "raw-material/uploaded/linkedin/2026-12-22-gopher-security-216663052288.md",
+      "filename": "2026-12-22-gopher-security-216663052288.md",
+      "activity_urn": "urn:li:activity:7541212216663052288",
+      "post_url": "https://www.linkedin.com/posts/gophersecurity_quantum-resistant-zero-trust-for-mcp-hosts-activity-7541212216663052288-0b92",
+      "date_published": "2026-12-22T18:45:01.399Z",
+      "author_name": "Gopher Security",
+      "author_url": "https://www.linkedin.com/company/gophersecurity",
+      "series_day": null,
+      "hashtags": [
+        "#AISecurity",
+        "#GopherSecurity",
+        "#MCP",
+        "#PostQuantumCryptography",
+        "#QuantumSecurity",
+        "#ZeroTrust"
+      ],
+      "extracted_urls": [
+        "https://lnkd.in/gZYUrTbU"
+      ],
+      "resolved_urls": [
+        "https://www.gopher.security/blog/quantum-resistant-zero-trust-architecture-mcp-hosts#the-rise-of-cognitive-ai-in-modern-business"
+      ],
+      "bytes": 2521,
+      "sha256": "a2ae6097c0aa1b028fa445867b67cd2a48912dbd3200d978409af69bfa68d3c8"
+    }
+  ]
+}
