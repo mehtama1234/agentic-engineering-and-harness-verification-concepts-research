@@ -24,63 +24,62 @@ LABS_PATH = REPO_DIR / "data" / "exports" / "lab-verification-results.json"
 SLUG = "agentic-engineering-harnesses"
 AHA = {
   "eyebrow": "PRODUCTION CODING AGENTS & HARNESSES",
-  "band_kicker": "FOUR HARNESS FAILURES THAT BREAK CODING AGENTS",
-  "band_head": "Most Coding Agents Fail From Bloated Context, Stale State, and Weak Graders — Not Model Weights",
-  "band_sub": "Why identical base models cost 5× differently across harnesses, how noisy containers reject 30% of real speedups, and what stops unreviewed defects.",
+  "band_kicker": "FOUR HARNESS TRUTHS THAT GOVERN AGENT RELIABILITY",
+  "band_head": "Coding Agents Rarely Fail Because the Model Is Weak — They Fail From Bloated Context, Stale State, and Loose Graders",
+  "band_sub": "Why identical base models behave radically differently across harnesses, and the four engineering controls that turn agents into reliable builders.",
   "tiles": [
     [
-      "62% Wasted Tokens",
-      "FLAT TOOL SCHEMAS",
-      "Re-sending every unused tool definition every turn creates a 5× cost tax."
+      "Unused Tool Schemas Tax Every Turn",
+      "WHY HARNESS COSTS VARY WILDLY",
+      "Dumping every available tool definition into every prompt wastes massive context before the agent even reads a file."
     ],
     [
-      "9.1× Log Shrink",
-      "TERMINAL COMPACTION",
-      "Stripping 48K-token build noise lifts error signal density from 6% to 57%."
+      "Raw Terminal Logs Bury the Real Bug",
+      "WHY COMPACTION MATTERS",
+      "Verbose build output floods context windows with passing noise, hiding the three exact error lines needed for a fix."
     ],
     [
-      "35% Flawed Graders",
-      "DESTRUCTIVE CHEATS",
-      "Latency-only graders applaud deleting 5,000 rows until invariants block it."
+      "Summaries Go Stale; Hashes Do Not",
+      "WHY LONG SESSIONS DRIFT",
+      "Prose summaries miss out-of-band file changes; verifying live content hashes before every write stops silent overwrites."
     ],
     [
-      "92% Fewer Defects",
-      "PRE-MERGE GATES",
-      "Automated invariant and security gates catch 11 of 12 unreviewed PR bugs."
+      "Speed Graders Without Invariants Invite Cheats",
+      "WHY BENCHMARKS LIE",
+      "If a test checks only speed or exit codes, an agent can delete data to finish faster unless explicit invariants block it."
     ]
   ],
   "flow": [
     [
-      "01 · Scoped State",
-      "Only Active Tools",
-      "Expose minimal tools and hash-verify live files before every write."
+      "01 · Scoped Access",
+      "Least Privilege",
+      "Expose only active-stage tools and narrow every subagent's permissions strictly."
     ],
     [
-      "02 · Clean Context",
-      "Compact Logs",
-      "Compress verbose terminal runs 9× so exact stack traces stay visible."
+      "02 · Clean Signal",
+      "Compact & Hash",
+      "Strip terminal noise and check exact file hashes before applying any edit."
     ],
     [
-      "03 · Noisy Sandbox",
-      "30% False Rejects",
-      "Shared container jitter and loose MCP labels silently corrupt runs.",
+      "03 · Silent Traps",
+      "Jitter & Loose Labels",
+      "Noisy shared containers reject real speedups, and unverified tool descriptions hide side effects.",
       "dashed"
     ],
     [
-      "04 · Safe Merge",
+      "04 · Safe Delivery",
       "Invariant Gates",
-      "Checked execution graphs and pre-merge gates cut escaped bugs 92%.",
+      "Checked execution graphs and automated pre-merge gates stop defects before production.",
       "hot"
     ]
   ],
   "iso_labels": [
-    "AGENT ACTION",
+    "AGENT STEP",
     "SANDBOX + INVARIANTS",
     "SAFE MERGE"
   ],
-  "iso_caption": "Why deterministic sandboxes, state hashes, and pre-merge invariants govern agent reliability"
+  "iso_caption": "Why scoped permissions, compacted logs, and invariant gates matter more than prompt tricks"
 }
-
 
 def parse_canonical_md(path: Path):
     txt = path.read_text(encoding="utf-8")

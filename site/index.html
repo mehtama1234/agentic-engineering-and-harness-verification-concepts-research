@@ -54,7 +54,7 @@
   .s2s-act-band p { color:var(--p2c-on-dark-mute); margin:0 0 16px; font-size:15px; line-height:1.5; }
   .s2s-act-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
   .s2s-act-tile { background:var(--p2c-esp-2); border:1px solid rgba(227,185,143,0.3); border-radius:8px; padding:14px 16px; }
-  .s2s-act-tile .big { font-family:"Fraunces",Georgia,serif; font-size:23px; color:var(--p2c-peach); line-height:1.15; display:block; margin-bottom:6px; }
+  .s2s-act-tile .big { font-family:"Fraunces",Georgia,serif; font-size:19.5px; color:var(--p2c-peach); line-height:1.15; display:block; margin-bottom:6px; }
   .s2s-act-tile .lbl { font-family:"JetBrains Mono",monospace; font-size:10px; color:var(--p2c-on-dark); text-transform:uppercase; letter-spacing:0.06em; display:block; }
   .s2s-act-tile small { display:block; margin-top:6px; font-size:13px; color:var(--p2c-on-dark-mute); line-height:1.4; }
 
@@ -116,7 +116,7 @@
         </div>
       </div>
       <figure class="s2s-iso-stage">
-      <svg viewBox="0 0 320 205" width="100%" role="img" aria-label="Why deterministic sandboxes, state hashes, and pre-merge invariants govern agent reliability">
+      <svg viewBox="0 0 320 205" width="100%" role="img" aria-label="Why scoped permissions, compacted logs, and invariant gates matter more than prompt tricks">
         <defs>
           <pattern id="s2sHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
             <line x1="0" y1="0" x2="0" y2="6" stroke="#d3a273" stroke-width="1.4"/>
@@ -135,25 +135,25 @@
         <polygon points="276,90 236,110 236,140 276,120" fill="#3a2e26" stroke="#211a16" stroke-width="1.4"/>
         <path d="M106 80 L132 67" stroke="#9b4019" stroke-width="2.2" stroke-linecap="round"/>
         <path d="M188 67 L214 80" stroke="#211a16" stroke-width="2.2" stroke-linecap="round"/>
-        <text x="84" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#54493f">AGENT ACTION</text>
+        <text x="84" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#54493f">AGENT STEP</text>
         <text x="160" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="500" fill="#9b4019">SANDBOX + INVARIANTS</text>
         <text x="236" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#211a16">SAFE MERGE</text>
       </svg>
-      <figcaption>Why deterministic sandboxes, state hashes, and pre-merge invariants govern agent reliability</figcaption>
+      <figcaption>Why scoped permissions, compacted logs, and invariant gates matter more than prompt tricks</figcaption>
     </figure>
     </div>
   </header>
   <section class="s2s-act-band" aria-label="Key Domain Insights">
-      <div class="s2s-kicker">FOUR HARNESS FAILURES THAT BREAK CODING AGENTS</div>
-      <h2>Most Coding Agents Fail From Bloated Context, Stale State, and Weak Graders — Not Model Weights</h2>
-      <p>Why identical base models cost 5× differently across harnesses, how noisy containers reject 30% of real speedups, and what stops unreviewed defects.</p>
-      <div class="s2s-act-grid"><div class="s2s-act-tile"><span class="big">62% Wasted Tokens</span><span class="lbl">FLAT TOOL SCHEMAS</span><small>Re-sending every unused tool definition every turn creates a 5× cost tax.</small></div><div class="s2s-act-tile"><span class="big">9.1× Log Shrink</span><span class="lbl">TERMINAL COMPACTION</span><small>Stripping 48K-token build noise lifts error signal density from 6% to 57%.</small></div><div class="s2s-act-tile"><span class="big">35% Flawed Graders</span><span class="lbl">DESTRUCTIVE CHEATS</span><small>Latency-only graders applaud deleting 5,000 rows until invariants block it.</small></div><div class="s2s-act-tile"><span class="big">92% Fewer Defects</span><span class="lbl">PRE-MERGE GATES</span><small>Automated invariant and security gates catch 11 of 12 unreviewed PR bugs.</small></div></div>
+      <div class="s2s-kicker">FOUR HARNESS TRUTHS THAT GOVERN AGENT RELIABILITY</div>
+      <h2>Coding Agents Rarely Fail Because the Model Is Weak — They Fail From Bloated Context, Stale State, and Loose Graders</h2>
+      <p>Why identical base models behave radically differently across harnesses, and the four engineering controls that turn agents into reliable builders.</p>
+      <div class="s2s-act-grid"><div class="s2s-act-tile"><span class="big">Unused Tool Schemas Tax Every Turn</span><span class="lbl">WHY HARNESS COSTS VARY WILDLY</span><small>Dumping every available tool definition into every prompt wastes massive context before the agent even reads a file.</small></div><div class="s2s-act-tile"><span class="big">Raw Terminal Logs Bury the Real Bug</span><span class="lbl">WHY COMPACTION MATTERS</span><small>Verbose build output floods context windows with passing noise, hiding the three exact error lines needed for a fix.</small></div><div class="s2s-act-tile"><span class="big">Summaries Go Stale; Hashes Do Not</span><span class="lbl">WHY LONG SESSIONS DRIFT</span><small>Prose summaries miss out-of-band file changes; verifying live content hashes before every write stops silent overwrites.</small></div><div class="s2s-act-tile"><span class="big">Speed Graders Without Invariants Invite Cheats</span><span class="lbl">WHY BENCHMARKS LIE</span><small>If a test checks only speed or exit codes, an agent can delete data to finish faster unless explicit invariants block it.</small></div></div>
     </section>
   <section class="s2s-primer">
     <div class="s2s-kicker">START HERE · NO BACKGROUND REQUIRED</div>
     <h2>Five Plain Steps Explain Why Software Harnesses Govern Agent Reliability</h2>
     <p>A single language-model call only predicts the next token. Turning that call into an autonomous builder requires a loop that reads files, runs shell commands, interprets error logs, edits code, and checks tests across dozens of turns. Any small slip on step four snowballs into broken files by step twenty.</p><p>This course builds reliable agent harnesses in five plain steps. Step 1 exposes only the tools needed for the current stage and narrows subagent permissions strictly. Step 2 compacts noisy terminal logs before they drown useful error signals. Step 3 replaces loose prompts with checked execution graphs and hash-versioned state. Step 4 audits tool contracts and isolates timing sandboxes. Step 5 enforces automated invariant and security gates before any code merges.</p>
-    <div class="vz-flow" role="group" aria-label="Core Mechanism Flow"><div class="vz-node"><b>01 · Scoped State</b><span class="v">Only Active Tools</span><small>Expose minimal tools and hash-verify live files before every write.</small></div><span class="vz-arrow" aria-hidden="true">&rarr;</span><div class="vz-node"><b>02 · Clean Context</b><span class="v">Compact Logs</span><small>Compress verbose terminal runs 9× so exact stack traces stay visible.</small></div><span class="vz-arrow" aria-hidden="true">&rarr;</span><div class="vz-node dashed"><b>03 · Noisy Sandbox</b><span class="v">30% False Rejects</span><small>Shared container jitter and loose MCP labels silently corrupt runs.</small></div><span class="vz-arrow" aria-hidden="true">&rarr;</span><div class="vz-node hot"><b>04 · Safe Merge</b><span class="v">Invariant Gates</span><small>Checked execution graphs and pre-merge gates cut escaped bugs 92%.</small></div></div>
+    <div class="vz-flow" role="group" aria-label="Core Mechanism Flow"><div class="vz-node"><b>01 · Scoped Access</b><span class="v">Least Privilege</span><small>Expose only active-stage tools and narrow every subagent&#x27;s permissions strictly.</small></div><span class="vz-arrow" aria-hidden="true">&rarr;</span><div class="vz-node"><b>02 · Clean Signal</b><span class="v">Compact &amp; Hash</span><small>Strip terminal noise and check exact file hashes before applying any edit.</small></div><span class="vz-arrow" aria-hidden="true">&rarr;</span><div class="vz-node dashed"><b>03 · Silent Traps</b><span class="v">Jitter &amp; Loose Labels</span><small>Noisy shared containers reject real speedups, and unverified tool descriptions hide side effects.</small></div><span class="vz-arrow" aria-hidden="true">&rarr;</span><div class="vz-node hot"><b>04 · Safe Delivery</b><span class="v">Invariant Gates</span><small>Checked execution graphs and automated pre-merge gates stop defects before production.</small></div></div>
   </section>
   <section class="s2s-plates-grid"><figure class="s2s-plate"><img src="assets/agent_context_harness_25d.jpg" alt="Architectural Plate 1" loading="eager"/><figcaption>Figure 1 · System architecture overview</figcaption></figure><figure class="s2s-plate"><img src="assets/agent_sandbox_gates_25d.jpg" alt="Architectural Plate 2" loading="eager"/><figcaption>Figure 2 · System architecture overview</figcaption></figure><figure class="s2s-plate"><img src="assets/agent_verification_loop_25d.jpg" alt="Architectural Plate 3" loading="eager"/><figcaption>Figure 3 · System architecture overview</figcaption></figure></section>
   <figure class="vz-fig">
