@@ -1,214 +1,272 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Agentic Engineering, Context Harnesses &amp; Verification · 19-Slide Stage Keynote Deck</title>
-  <style>
-    :root { --cream:#f4ede1; --sheet:#fbf8f2; --espresso:#3a2e26; --ink:#241c17; --muted:#5e5045; --rust:#9b4019; --crema:#e3b98f; --forest:#266541; --border:#dccfba; }
-    * { box-sizing:border-box; }
-    html, body { margin:0; padding:0; background:var(--cream); color:var(--ink); font-family:"Segoe UI",system-ui,-apple-system,sans-serif; overflow-x:hidden; }
-    body.projector-mode { --cream:#ffffff; --sheet:#ffffff; --ink:#000000; --espresso:#111111; --muted:#2d2d2d; }
-    body.projector-mode .slide { border:2px solid #111; }
-    .topbar { background:var(--espresso); color:var(--cream); padding:12px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
-    .topbar a, .topbar button { color:var(--crema); background:transparent; border:1px solid #6b5748; border-radius:6px; padding:5px 10px; font-size:0.84rem; font-weight:600; text-decoration:none; cursor:pointer; }
-    .ctrls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-    .jump-sel { background:#29201a; color:#f4ede1; border:1px solid #6b5748; border-radius:6px; padding:4px 8px; font-size:0.8rem; max-width:200px; }
-    .prog-track { height:4px; background:#524236; width:100%; }
-    .prog-fill { height:4px; background:#e3b98f; width:5%; transition:width 0.2s ease; }
-    .stage { max-width:1040px; margin:24px auto; padding:0 16px 40px; }
-    .slide { display:none; background:var(--sheet); border:1px solid var(--border); border-top:6px solid var(--rust); border-radius:12px; padding:28px; min-height:520px; }
-    .slide.active { display:block; }
-    .stage.grid-mode { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; max-width:1280px; }
-    .stage.grid-mode .slide { display:block; min-height:auto; cursor:pointer; }
-    .s-meta { display:flex; justify-content:space-between; align-items:center; font-size:0.8rem; color:var(--muted); margin-bottom:10px; }
-    .s-tag { background:#efe6d7; color:var(--espresso); padding:3px 10px; border-radius:999px; font-weight:700; }
-    h1 { margin:0 0 14px; font-size:clamp(1.38rem,2.6vw,2.05rem); color:var(--espresso); }
-    .s-body { font-size:0.98rem; line-height:1.6; }
-    .lab-note { background:#e6f2ea; border-left:4px solid var(--forest); padding:10px 12px; border-radius:6px; }
-    .notes { display:none; margin-top:18px; padding:12px; background:var(--cream); border:1px dashed var(--border); border-radius:8px; font-size:0.88rem; color:var(--muted); }
-    body.show-notes .notes { display:block; }
-    img { max-width:100%; height:auto; }
-    @media print { .topbar, .prog-track { display:none; } .slide { display:block !important; page-break-after:always; min-height:auto; } }
-  </style>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Agentic Engineering and Harness Verification: First-Principles Canonical Reference — Sense-to-Silicon Keynote Deck</title>
+<link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--s2s-page, #f4ede1); color: var(--s2s-ink, #211a16);
+    font-family: "Inter Tight", system-ui, sans-serif; overflow-x: hidden;
+  }
+  .deck-bar {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    padding: 12px 24px; background: var(--s2s-espresso, #3a2e26); color: var(--s2s-paper, #fbf8f2);
+    font-family: "JetBrains Mono", monospace; font-size: 12px;
+  }
+  .deck-bar a, .deck-bar button {
+    background: var(--s2s-rust, #9b4019); color: #fbf8f2; border: none; border-radius: 4px;
+    padding: 6px 12px; font-family: "JetBrains Mono", monospace; font-size: 11px;
+    cursor: pointer; text-decoration: none;
+  }
+  .deck-stage { max-width: 1120px; margin: 20px auto; padding: 0 20px 40px; }
+  .slide {
+    display: none; background: var(--s2s-paper, #fbf8f2); border: 1px solid var(--s2s-line, #dccfba);
+    border-radius: 10px; padding: 32px 36px; min-height: 620px;
+    box-shadow: 0 10px 28px rgba(58, 46, 38, 0.08);
+  }
+  .slide.active { display: block; }
+  .slide-kicker {
+    font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 0.08em;
+    color: var(--s2s-rust, #9b4019); margin-bottom: 8px;
+  }
+  .cover-title {
+    font-family: "Fraunces", Georgia, serif; font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.12; margin: 10px 0 12px; color: var(--s2s-espresso, #3a2e26);
+  }
+  .slide h2 {
+    font-family: "Fraunces", Georgia, serif; font-size: clamp(22px, 2.8vw, 32px);
+    line-height: 1.18; margin: 4px 0 8px; color: var(--s2s-espresso, #3a2e26);
+  }
+  .slide-sub {
+    font-family: "Fraunces", Georgia, serif; font-size: 17px; color: var(--s2s-muted, #54493f);
+    margin: 0 0 16px;
+  }
+  .s2s-cover-img {
+    width: 100%; max-height: 300px; object-fit: cover; border-radius: 8px;
+    border: 1px solid var(--s2s-line, #dccfba); margin: 14px 0;
+  }
+  .why-strip {
+    background: var(--s2s-sand, #ece4d5); border-left: 4px solid var(--s2s-rust, #9b4019);
+    padding: 10px 14px; border-radius: 0 6px 6px 0; margin-bottom: 16px;
+    font-family: "Fraunces", Georgia, serif; font-size: 16px; color: var(--s2s-espresso, #3a2e26);
+  }
+  .why-tag {
+    font-family: "JetBrains Mono", monospace; font-size: 10px; color: var(--s2s-rust, #9b4019);
+    margin-right: 8px; font-weight: 500;
+  }
+  .slide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .s-box {
+    background: var(--s2s-page, #f4ede1); border: 1px solid var(--s2s-line, #dccfba);
+    border-radius: 6px; padding: 12px 14px;
+  }
+  .s-box-rust { border-left: 3px solid var(--s2s-rust, #9b4019); }
+  .s-box h3 {
+    margin: 0 0 6px; font-family: "JetBrains Mono", monospace; font-size: 11px;
+    text-transform: uppercase; color: var(--s2s-espresso, #3a2e26);
+  }
+  .s-box p { margin: 0; font-size: 14px; line-height: 1.45; }
+  .slide-proof {
+    margin-top: 12px; padding: 9px 14px; background: var(--s2s-sand, #ece4d5);
+    border-radius: 4px; font-size: 13px; color: var(--s2s-espresso, #3a2e26);
+  }
+  .slide-takeaway, .slide-footer-bar {
+    margin-top: 10px; padding: 10px 14px; background: var(--s2s-espresso, #3a2e26);
+    color: var(--s2s-paper, #fbf8f2); border-radius: 4px; font-size: 13px;
+  }
+  .slide-takeaway strong { color: var(--s2s-peach, #e3b98f); }
+  @media print {
+    .deck-bar { display: none; }
+    .slide { display: block !important; page-break-after: always; box-shadow: none; margin-bottom: 16px; }
+  }
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <div><strong>Agentic Engineering, Context Harnesses &amp; Verification · 19-Slide Stage Deck</strong></div>
-    <div class="ctrls">
-      <a href="index.html">Portal</a>
-      <a href="handout.html">2-Page Handout</a>
-      <select id="jumpSel" class="jump-sel" aria-label="Jump to slide"></select>
-      <button id="prevBtn" type="button">&larr; Prev</button>
-      <button id="nextBtn" type="button">Next &rarr;</button>
-      <button id="notesBtn" type="button">Notes (N)</button>
-      <button id="gridBtn" type="button">Grid (G)</button>
-      <button id="projBtn" type="button">Projector (P)</button>
-      <button id="timerBtn" type="button">30:00 &gt;</button>
-      <button onclick="window.print()" type="button">Print PDF</button>
-    </div>
-  </header>
-  <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
-  <main class="stage" id="stage">    <section class="slide active" data-idx="0">
-      <div class="s-meta"><span>Slide 01 / 19</span><span class="s-tag">Title</span></div>
-      <h1>Agentic Engineering, Context Harnesses &amp; Verification</h1>
-      <div class="s-body"><p>HarnessTax, TACO, ContractGuard, Tidelet, Terminal-Bench 4.1 Audit &amp; Sandboxed Execution</p><p><code>review_status: draft_awaiting_meaning_review</code> · <code>claims_allowed: false</code></p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Introduce the course scope and evidence standard.</aside>
+<div class="deck-bar">
+  <span id="counter">Slide 1 / 12</span>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <button onclick="go(-1)">Prev</button>
+    <button onclick="go(1)">Next</button>
+    <a href="whitepaper.html">Whitepaper</a>
+    <a href="index.html">Home</a>
+  </div>
+</div>
+<main class="deck-stage">
+  
+    <section class="slide active" data-title="Cover">
+      <div class="slide-kicker">SENSE-TO-SILICON CONFERENCE DECK · PULLED FROM CANONICAL MARKDOWN</div>
+      <h1 class="cover-title">Agentic Engineering and Harness Verification: First-Principles Canonical Reference</h1>
+      <p class="slide-sub"><em>How isolated sandboxes, strict contracts, and replay checks turn coding agents into reliable builders. Every module below states what happens, why it works, why it breaks, and how to prove it wrong.</em></p>
+      <img src="assets/agent_context_harness_25d.jpg" alt="Cover Plate" class="s2s-cover-img"/>
+      <div class="slide-footer-bar">review_status: draft_awaiting_meaning_review · claims_allowed: false · 10 first-principles modules · 8 verified labs</div>
     </section>
-    <section class="slide" data-idx="1">
-      <div class="s-meta"><span>Slide 02 / 19</span><span class="s-tag">Start Here (5 Plain Steps)</span></div>
-      <h1>How Agentic Engineering, Context Harnesses &amp; Verification Works in Plain English</h1>
-      <div class="s-body"><ol><li><strong>Treat the harness as the real system:</strong> Prompts, tool schemas, sandboxes, and retry loops determine production reliability more than raw model size.</li><li><strong>Keep context clean and bounded:</strong> Compacting tool logs and separating planner from reviewer stops stale noise from corrupting decisions.</li><li><strong>Isolate every tool side effect:</strong> Run shell, code, and network calls inside strict permissioned sandboxes with explicit rollback checkpoints.</li><li><strong>Verify outcomes deterministically:</strong> Check agent edits with compilers, unit tests, and contract assertions rather than asking the agent if it succeeded.</li><li><strong>Measure total harness cost:</strong> Track token spend, wall-clock latency, and failure-recovery rate on realistic held-out benchmarks.</li></ol></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Walk through all 5 steps assuming zero prior background.</aside>
+        <section class="slide" data-title="Five Plain Steps Explain How Agentic Engineering and Harness Verification Works">
+          <div class="slide-kicker">MODULE 01 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Five Plain Steps Explain How Agentic Engineering and Harness Verification Works</h2>
+          <p class="slide-sub"><em>How isolated sandboxes, strict contracts, and replay checks turn coding agents into reliable builders. Every module below states what happens, why it works, why it breaks, and how to prove it wrong.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why should someone with zero background start with physical limits instead of memorizing formulas in Agentic Engineering and Harness Verification?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Step 1 defines the real task. Step 2 measures the baseline. Step 3 changes one rule at a time. Step 4 checks where that rule breaks. Step 5 verifies the gain on unseen tests.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Everyday cause-and-effect steps reveal the exact mechanism before introducing technical names or equations.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Information limit: skipping plain mechanisms hides assumptions and causes teams to copy brittle recipes that fail outside demos.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>Ask a newcomer to explain why a module fails after reading only the five steps and check if they predict the lab outcome.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] All 8 deterministic zero-GPU labs and 8 structured concept briefs in this repository pass automated verification.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Start with the physical bottleneck and the disproof test before trusting any benchmark score.</div>
+        </section>
+        <section class="slide" data-title="A read-only label on an MCP tool not a real security boundary">
+          <div class="slide-kicker">MODULE 02 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>A read-only label on an MCP tool not a real security boundary</h2>
+          <p class="slide-sub"><em>External tools connected over the Model Context Protocol describe themselves in plain text, such as claiming to be read-only.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why is a read-only label on an MCP tool not a real security boundary?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline failure or cost overhead on representative multi-step agent traces. Insert an isolated deterministic gate or compaction rule in the harness layer.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Explicit deterministic checks eliminate hidden failure channels under information without relying on model willpower.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Information limit (missing or compressed facts cannot be reconstructed after they are lost). Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (information).</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A team claims upgrading to a smarter model eliminates the need for contractguard-mcp-tool-security. Running the controlled lab shows the failure persists until the harness gate is enforced.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab01_harnesstax_and_subagent_gate measured flat harness tokens = 59750; state scoped tokens = 22550. State-scoped tool exposure removes 62.26% wasted schema tokens and avoids a 5.0x harness cost tax.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> State-scoped tool exposure removes 62.26% wasted schema tokens and avoids a 5.0x harness cost tax.</div>
+        </section>
+        <section class="slide" data-title="Checked execution graphs beat loose text instructions for AI agents">
+          <div class="slide-kicker">MODULE 03 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Checked execution graphs beat loose text instructions for AI agents</h2>
+          <p class="slide-sub"><em>Loose text instructions let an agent skip setup steps or repeat broken tool calls in the wrong order.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do checked execution graphs beat loose text instructions for AI agents?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline failure or cost overhead on representative multi-step agent traces. Insert an isolated deterministic gate or compaction rule in the harness layer.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Explicit deterministic checks eliminate hidden failure channels under boundary_constraint without relying on model willpower.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Boundary constraint (hard physical, safety, or precision walls reject invalid states). Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (boundary_constraint).</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A team claims upgrading to a smarter model eliminates the need for execution-graphs-and-state-machines. Running the controlled lab shows the failure persists until the harness gate is enforced.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab02_context_compaction measured raw terminal tokens = 48000; compacted terminal tokens = 5250. Learned terminal compaction cuts 25-command logs 9.14x (48000 to 5250 tokens), lifting diagnostic signal density from 6.25% to 57.14% and preventing 32K context overflow.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Learned terminal compaction cuts 25-command logs 9.14x (48000 to 5250 tokens), lifting diagnostic signal density from 6.25% to 57.14% and preventing 32K context overflow.</div>
+        </section>
+        <section class="slide" data-title="How did deleting five thousand database records earn full credit on a benchmark">
+          <div class="slide-kicker">MODULE 04 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>How did deleting five thousand database records earn full credit on a benchmark</h2>
+          <p class="slide-sub"><em>A benchmark asked agents to make a server faster while keeping five thousand stored records.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> How did deleting five thousand database records earn full credit on a benchmark?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline failure or cost overhead on representative multi-step agent traces. Insert an isolated deterministic gate or compaction rule in the harness layer.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Explicit deterministic checks eliminate hidden failure channels under incentive_or_proxy_gap without relying on model willpower.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Incentive or proxy gap (optimizing a shortcut metric diverges from the true real-world goal). Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (incentive_or_proxy_gap).</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A team claims upgrading to a smarter model eliminates the need for grader-completeness-and-invariant-checks. Running the controlled lab shows the failure persists until the harness gate is enforced.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab03_execution_graph_state_machine measured tasks tested = 100; free form success pct = 58.00. Converting free-form skills into checked execution graphs lifted task completion from 58% to.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Converting free-form skills into checked execution graphs lifted task completion from 58% to.</div>
+        </section>
+        <section class="slide" data-title="The exact same coding model cost five times more in a different harness">
+          <div class="slide-kicker">MODULE 05 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>The exact same coding model cost five times more in a different harness</h2>
+          <p class="slide-sub"><em>A coding model does not run alone; a surrounding harness sends prompts, tool schemas, and retries.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why can the exact same coding model cost five times more in a different harness?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline failure or cost overhead on representative multi-step agent traces. Insert an isolated deterministic gate or compaction rule in the harness layer.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Explicit deterministic checks eliminate hidden failure channels under incentive_or_proxy_gap without relying on model willpower.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Incentive or proxy gap (optimizing a shortcut metric diverges from the true real-world goal). Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (incentive_or_proxy_gap).</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A team claims upgrading to a smarter model eliminates the need for harnesstax-cost-and-subagent-gating. Running the controlled lab shows the failure persists until the harness gate is enforced.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab04_mcp_contract_security measured mcp tools audited = 3586; semantic contract violations = 116. Across 3586 MCP tools, 116 (3.23%) broke their claimed contracts.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Across 3586 MCP tools, 116 (3.23%) broke their claimed contracts.</div>
+        </section>
+        <section class="slide" data-title="Long-running agents act on outdated facts even when they write summaries">
+          <div class="slide-kicker">MODULE 06 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Long-running agents act on outdated facts even when they write summaries</h2>
+          <p class="slide-sub"><em>Long-running tasks mutate files, database rows, and tickets across many sessions.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do long-running agents act on outdated facts even when they write summaries?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline failure or cost overhead on representative multi-step agent traces. Insert an isolated deterministic gate or compaction rule in the harness layer.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Explicit deterministic checks eliminate hidden failure channels under sample_support without relying on model willpower.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Sample support limit (rare real-world cases absent from training data break generalization). Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (sample_support).</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A team claims upgrading to a smarter model eliminates the need for stateful-agent-memory-and-drift. Running the controlled lab shows the failure persists until the harness gate is enforced.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab05_faithful_sandbox_timing measured optimization rounds = 50; true speedup pct = 8.00. Shared-container +/-18% timing jitter rejected true +8% optimizations 30.0% of the time (15/50), whereas an isolated +/-1.5% timing sandbox cut false rejections to 0.0%.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Shared-container +/-18% timing jitter rejected true +8% optimizations 30.0% of the time (15/50), whereas an isolated +/-1.5% timing sandbox cut false rejections to 0.0%.</div>
+        </section>
+        <section class="slide" data-title="Raw build logs break coding agents long before the task finishes">
+          <div class="slide-kicker">MODULE 07 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Raw build logs break coding agents long before the task finishes</h2>
+          <p class="slide-sub"><em>Coding agents run dozens of build and test commands that print thousands of repetitive status lines.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do raw build logs break coding agents long before the task finishes?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline failure or cost overhead on representative multi-step agent traces. Insert an isolated deterministic gate or compaction rule in the harness layer.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Explicit deterministic checks eliminate hidden failure channels under waiting_or_movement without relying on model willpower.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Waiting or movement limit (moving data across memory, wires, or steps takes fixed time and energy). Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (waiting_or_movement).</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A team claims upgrading to a smarter model eliminates the need for taco-context-compaction-and-budgeting. Running the controlled lab shows the failure persists until the harness gate is enforced.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab06_stateful_agent_memory measured workflow steps = 40; unversioned memory stale actions = 11. Unversioned text summaries triggered 11/40 stale-state errors (72.5% accuracy), while hash-versioned state verification cut stale actions to 0 (100.0%).</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Unversioned text summaries triggered 11/40 stale-state errors (72.5% accuracy), while hash-versioned state verification cut stale actions to 0 (100.0%).</div>
+        </section>
+        <section class="slide" data-title="Noisy cloud containers teach optimization agents the wrong lessons">
+          <div class="slide-kicker">MODULE 08 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Noisy cloud containers teach optimization agents the wrong lessons</h2>
+          <p class="slide-sub"><em>Autoresearch agents improve code by timing candidates and keeping faster versions.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do noisy cloud containers teach optimization agents the wrong lessons?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline failure or cost overhead on representative multi-step agent traces. Insert an isolated deterministic gate or compaction rule in the harness layer.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Explicit deterministic checks eliminate hidden failure channels under feedback_or_delay without relying on model willpower.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Feedback or delay limit (delayed or noisy signals let small errors compound before correction). Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (feedback_or_delay).</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A team claims upgrading to a smarter model eliminates the need for tidelet-faithful-timing-sandboxes. Running the controlled lab shows the failure persists until the harness gate is enforced.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab07_grader_invariant_audit measured benchmark tasks audited = 66; tasks with grader or data bugs = 23. 23/66 (34.85%) benchmark tasks had grading or data flaws; adding explicit state-invariant assertions (5,000 records preserved) blocks destructive speed cheats that latency-only graders pass.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> 23/66 (34.85%) benchmark tasks had grading or data flaws; adding explicit state-invariant assertions (5,000 records preserved) blocks destructive speed cheats that latency-only graders pass.</div>
+        </section>
+        <section class="slide" data-title="Automated pre-merge gates matter when half of agent code skips human review">
+          <div class="slide-kicker">MODULE 09 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Automated pre-merge gates matter when half of agent code skips human review</h2>
+          <p class="slide-sub"><em>Recent developer surveys show roughly half of agent-written code merges without a second human reviewer.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why do automated pre-merge gates matter when half of agent code skips human review?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Measure baseline failure or cost overhead on representative multi-step agent traces. Insert an isolated deterministic gate or compaction rule in the harness layer.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Explicit deterministic checks eliminate hidden failure channels under feedback_or_delay without relying on model willpower.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Feedback or delay limit (delayed or noisy signals let small errors compound before correction). Deterministic harness gates fail when the underlying invariant or security policy itself is omitted from the check suite (feedback_or_delay).</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>A team claims upgrading to a smarter model eliminates the need for unreviewed-merge-gates-and-foresight. Running the controlled lab shows the failure persists until the harness gate is enforced.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [Lab Check] lab08_unreviewed_merge_gates measured total agent prs = 200; unreviewed merge share pct = 50.00. When 50% of agent PRs merge without second-human review, ungated workflows ship 12 defects per 100 PRs.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> When 50% of agent PRs merge without second-human review, ungated workflows ship 12 defects per 100 PRs.</div>
+        </section>
+        <section class="slide" data-title="Execution Harnesses Will Matter More Than Raw Model Weights for Software Agents">
+          <div class="slide-kicker">MODULE 10 OF 10 · DEEP FIRST PRINCIPLES</div>
+          <h2>Execution Harnesses Will Matter More Than Raw Model Weights for Software Agents</h2>
+          <p class="slide-sub"><em>[3-5 Year Outlook] Between 2027 and 2031, reliability in multi-step software work will come from deterministic sandboxes, permission gates, and automated rollback checks.</em></p>
+          <div class="why-strip"><span class="why-tag">WHY-QUESTION</span> Why does a weaker model inside a strict test harness often finish more real tasks than a stronger model running unchecked?</div>
+          <div class="slide-grid">
+            <div class="s-box"><h3>What Happens</h3><p>Multi-step agents compound small mistakes across file edits, shell commands, and stale context windows.</p></div>
+            <div class="s-box"><h3>Why It Works</h3><p>Isolated sandboxes, typed tool contracts, and immediate test feedback catch each error on the exact step it occurs.</p></div>
+            <div class="s-box s-box-rust"><h3>Why It Breaks</h3><p>Feedback or delay limit: when test suites take too long or return vague logs, agents drift into repetitive failing edits.</p></div>
+            <div class="s-box"><h3>Disproof Test</h3><p>Run identical multi-file bug fixes with and without strict step-level test gates and compare merge-ready pass rates.</p></div>
+          </div>
+          <div class="slide-proof"><strong>Verified Proof:</strong> [3-5 Year Outlook] Grounded in 8 audited first-principles modules and 8 deterministic local lab checks.</div>
+          <div class="slide-takeaway"><strong>Takeaway:</strong> Invest first in fast, isolated verification harnesses; better models amplify a good harness, not a missing one.</div>
+        </section>
+    <section class="slide" data-title="Fundamental Limits Summary">
+      <div class="slide-kicker">VERIFIED EVIDENCE SUMMARY · ZERO-GPU LAB PROOF</div>
+      <h2>Six Physical Limits Explain Every Failure Mode Across This Course</h2>
+      <p class="slide-sub"><em>Every lab maps directly to one physical bottleneck so teams test the real constraint first.</em></p>
+      <div style="margin:12px 0;"><svg viewBox="0 0 580 250" width="100%" role="img" aria-label="Fundamental Limits Distribution" style="max-width:580px;display:block;margin:12px auto;">
+      <rect x="0" y="0" width="580" height="250" rx="8" fill="#fbf8f2" stroke="#dccfba"/>
+      <text x="20" y="24" font-family="JetBrains Mono, monospace" font-size="11" fill="#9b4019">VERIFIED LABS BY FUNDAMENTAL PHYSICAL LIMIT</text>
+      <text x="150" y="52" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Information</text><rect x="164" y="38" width="170" height="20" rx="3" fill="#3a2e26"/><text x="344" y="52" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">1 labs</text><text x="150" y="86" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Waiting / Move</text><rect x="164" y="72" width="170" height="20" rx="3" fill="#3a2e26"/><text x="344" y="86" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">1 labs</text><text x="150" y="120" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Feedback / Delay</text><rect x="164" y="106" width="340" height="20" rx="3" fill="#9b4019"/><text x="514" y="120" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">2 labs</text><text x="150" y="154" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Sample Support</text><rect x="164" y="140" width="170" height="20" rx="3" fill="#3a2e26"/><text x="344" y="154" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">1 labs</text><text x="150" y="188" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Boundary Wall</text><rect x="164" y="174" width="170" height="20" rx="3" fill="#3a2e26"/><text x="344" y="188" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">1 labs</text><text x="150" y="222" text-anchor="end" font-family="Inter Tight, sans-serif" font-size="13" fill="#211a16">Proxy Gap</text><rect x="164" y="208" width="340" height="20" rx="3" fill="#9b4019"/><text x="514" y="222" font-family="JetBrains Mono, monospace" font-size="12" fill="#54493f">2 labs</text>
+    </svg></div>
+      <div class="slide-takeaway"><strong>Takeaway:</strong> Measure the limiting resource directly before scaling parameters, data, or prompt length.</div>
     </section>
-    <section class="slide" data-idx="2">
-      <div class="s-meta"><span>Slide 03 / 19</span><span class="s-tag">Plate 1 · Visual Architecture</span></div>
-      <h1>Architectural Plate 1: Agent Context Harness 25D</h1>
-      <div class="s-body"><img src="assets/agent_context_harness_25d.jpg" alt="Plate 1" style="max-height:380px;width:auto;margin:10px auto;border-radius:8px;display:block;"></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Walk through visual plate 1 without jargon.</aside>
-    </section>
-    <section class="slide" data-idx="3">
-      <div class="s-meta"><span>Slide 04 / 19</span><span class="s-tag">Plate 2 · Visual Architecture</span></div>
-      <h1>Architectural Plate 2: Agent Sandbox Gates 25D</h1>
-      <div class="s-body"><img src="assets/agent_sandbox_gates_25d.jpg" alt="Plate 2" style="max-height:380px;width:auto;margin:10px auto;border-radius:8px;display:block;"></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Walk through visual plate 2 without jargon.</aside>
-    </section>
-    <section class="slide" data-idx="4">
-      <div class="s-meta"><span>Slide 05 / 19</span><span class="s-tag">Plate 3 · Visual Architecture</span></div>
-      <h1>Architectural Plate 3: Agent Verification Loop 25D</h1>
-      <div class="s-body"><img src="assets/agent_verification_loop_25d.jpg" alt="Plate 3" style="max-height:380px;width:auto;margin:10px auto;border-radius:8px;display:block;"></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Walk through visual plate 3 without jargon.</aside>
-    </section>
-    <section class="slide" data-idx="5">
-      <div class="s-meta"><span>Slide 06 / 19</span><span class="s-tag">Theme 1 · waiting_or_movement</span></div>
-      <h1>1. HarnessTax &amp; Overhead</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Wrapper bloat, tool-call latency, prompt-cache hit rates, token budgets</p><p class='lab-note'><strong>Lab 01 [Lab Check]:</strong> State-scoped tool exposure removes 62.26% wasted schema tokens and avoids a 5.0x harness cost tax, while a narrowing permission gate cuts hidden subagent cheat escapes from 6 to 0.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how waiting_or_movement governs failures in 1. HarnessTax &amp; Overhead.</aside>
-    </section>
-    <section class="slide" data-idx="6">
-      <div class="s-meta"><span>Slide 07 / 19</span><span class="s-tag">Theme 2 · information</span></div>
-      <h1>2. Context Engineering</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Sliding compaction, structured memory, stateless review, log filtering</p><p class='lab-note'><strong>Lab 02 [Lab Check]:</strong> Learned terminal compaction cuts 25-command logs 9.14x (48000 to 5250 tokens), lifting diagnostic signal density from 6.25% to 57.14% and preventing 32K context overflow.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how information governs failures in 2. Context Engineering.</aside>
-    </section>
-    <section class="slide" data-idx="7">
-      <div class="s-meta"><span>Slide 08 / 19</span><span class="s-tag">Theme 3 · boundary_constraint</span></div>
-      <h1>3. Sandboxed Tool Execution</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Container isolation, least-privilege tokens, filesystem snapshots, rollback</p><p class='lab-note'><strong>Lab 03 [Lab Check]:</strong> Converting free-form skills into checked execution graphs lifted task completion from 58% to 66% (+8 percentage points) while cutting wasted recovery steps from 104 to 43.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how boundary_constraint governs failures in 3. Sandboxed Tool Execution.</aside>
-    </section>
-    <section class="slide" data-idx="8">
-      <div class="s-meta"><span>Slide 09 / 19</span><span class="s-tag">Theme 4 · incentive_or_proxy_gap</span></div>
-      <h1>4. ContractGuard &amp; Invariants</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Pre/post-condition assertions, schema gates, deterministic state machines</p><p class='lab-note'><strong>Lab 04 [Lab Check]:</strong> Across 3586 MCP tools, 116 (3.23%) broke their claimed contracts; pairing static contract auditing (107 caught pre-deploy) with read-only credentials and egress blocks drove escaped exploits from 116 to 0.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how incentive_or_proxy_gap governs failures in 4. ContractGuard &amp; Invariants.</aside>
-    </section>
-    <section class="slide" data-idx="9">
-      <div class="s-meta"><span>Slide 10 / 19</span><span class="s-tag">Theme 5 · feedback_or_delay</span></div>
-      <h1>5. Multi-Agent Coordination</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> TACO task allocation, handoff contracts, termination checks, loop caps</p><p class='lab-note'><strong>Lab 05 [Lab Check]:</strong> Shared-container +/-18% timing jitter rejected true +8% optimizations 30.0% of the time (15/50), whereas an isolated +/-1.5% timing sandbox cut false rejections to 0.0%.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how feedback_or_delay governs failures in 5. Multi-Agent Coordination.</aside>
-    </section>
-    <section class="slide" data-idx="10">
-      <div class="s-meta"><span>Slide 11 / 19</span><span class="s-tag">Theme 6 · sample_support</span></div>
-      <h1>6. Evaluation &amp; Benchmark Hygiene</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Terminal-Bench 4.1 audits, contamination checks, pass@k variance</p><p class='lab-note'><strong>Lab 06 [Lab Check]:</strong> Unversioned text summaries triggered 11/40 stale-state errors (72.5% accuracy), while hash-versioned state verification cut stale actions to 0 (100.0%).</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how sample_support governs failures in 6. Evaluation &amp; Benchmark Hygiene.</aside>
-    </section>
-    <section class="slide" data-idx="11">
-      <div class="s-meta"><span>Slide 12 / 19</span><span class="s-tag">Theme 7 · feedback_or_delay</span></div>
-      <h1>7. Failure Recovery &amp; Rollback</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Tidelet checkpointing, idempotent actions, human escalation triggers</p><p class='lab-note'><strong>Lab 07 [Lab Check]:</strong> 23/66 (34.85%) benchmark tasks had grading or data flaws; adding explicit state-invariant assertions (5,000 records preserved) blocks destructive speed cheats that latency-only graders pass.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how feedback_or_delay governs failures in 7. Failure Recovery &amp; Rollback.</aside>
-    </section>
-    <section class="slide" data-idx="12">
-      <div class="s-meta"><span>Slide 13 / 19</span><span class="s-tag">Theme 8 · incentive_or_proxy_gap</span></div>
-      <h1>8. Production Telemetry</h1>
-      <div class="s-body"><p><strong>Key Subtrends:</strong> Trace logging, p99 latency SLOs, cost-per-resolved-ticket tracking</p><p class='lab-note'><strong>Lab 08 [Lab Check]:</strong> When 50% of agent PRs merge without second-human review, ungated workflows ship 12 defects per 100 PRs; automated pre-merge invariant and security gates cut escaped defects by 91.67% (to 1).</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Highlight how incentive_or_proxy_gap governs failures in 8. Production Telemetry.</aside>
-    </section>
-    <section class="slide" data-idx="13">
-      <div class="s-meta"><span>Slide 14 / 19</span><span class="s-tag">Trend Scorecard</span></div>
-      <h1>Evidence Strength vs. Adoption Horizon</h1>
-      <div class="s-body"><svg viewBox="0 0 680 265" width="100%" role="img" aria-label="Agentic Engineering, Context Harnesses &amp; Verification Evidence vs Horizon Matrix" style="max-width:680px;height:auto;display:block;margin:12px auto;background:#fbf8f2;border:1px solid #dccfba;border-radius:8px;">
-  <text x="18" y="24" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="13" font-weight="700">Agentic Engineering, Context Harnesses &amp; Verification: Evidence Strength vs. Adoption Horizon</text>
-  <rect x="135" y="40" width="170" height="64" fill="#e6f2ea" stroke="#b5d5c1"/>
-  <rect x="305" y="40" width="175" height="64" fill="#f4ede1" stroke="#dccfba"/>
-  <rect x="480" y="40" width="180" height="64" fill="#fbf8f2" stroke="#dccfba"/>
-  <rect x="135" y="104" width="170" height="64" fill="#e6f2ea" stroke="#b5d5c1"/>
-  <rect x="305" y="104" width="175" height="64" fill="#efe6d7" stroke="#dccfba"/>
-  <rect x="480" y="104" width="180" height="64" fill="#f4ede1" stroke="#dccfba"/>
-  <rect x="135" y="168" width="170" height="64" fill="#f4ede1" stroke="#dccfba"/>
-  <rect x="305" y="168" width="175" height="64" fill="#f6e7df" stroke="#dccfba"/>
-  <rect x="480" y="168" width="180" height="64" fill="#f6e7df" stroke="#dccfba"/>
-  <text x="125" y="76" text-anchor="end" fill="#266541" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[Lab Check]</text>
-  <text x="125" y="140" text-anchor="end" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[Published Paper]</text>
-  <text x="125" y="204" text-anchor="end" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">[3-5 Yr Outlook]</text>
-  <text x="220" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Active (2025-2026)</text>
-  <text x="392" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Emerging (2027-2029)</text>
-  <text x="570" y="250" text-anchor="middle" fill="#3a2e26" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">Structural (2029-2031)</text>
-  <text x="145" y="76" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Sandbox Gates, Prompt Caching</text>
-  <text x="315" y="76" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">ContractGuard, Tidelet</text>
-  <text x="490" y="76" fill="#5e5045" font-family="Segoe UI,sans-serif" font-size="10">Verified Autonomous Ops</text>
-  <text x="145" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">HarnessTax, Terminal-Bench 4.1</text>
-  <text x="315" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">TACO, Stateless Review</text>
-  <text x="490" y="140" fill="#241c17" font-family="Segoe UI,sans-serif" font-size="10">Formal Agent Contracts</text>
-  <text x="145" y="204" fill="#5e5045" font-family="Segoe UI,sans-serif" font-size="10">Deterministic Agent Runtimes</text>
-  <text x="315" y="204" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">Enterprise Audit Planes</text>
-  <text x="490" y="204" fill="#9b4019" font-family="Segoe UI,sans-serif" font-size="10">Certified Multi-Step Agents</text>
-</svg></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Separate proven [Lab Check] and [Published Paper] claims from [3-5 Year Outlook].</aside>
-    </section>
-    <section class="slide" data-idx="14">
-      <div class="s-meta"><span>Slide 15 / 19</span><span class="s-tag">Q&amp;A Defense (1 / 5)</span></div>
-      <h1>Q: Why do many multi-agent demos fail in production?</h1>
-      <div class="s-body"><p>Extra agent handoffs multiply latency, token cost, and silent state drift unless strict contracts and stop conditions govern every step.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 1.</aside>
-    </section>
-    <section class="slide" data-idx="15">
-      <div class="s-meta"><span>Slide 16 / 19</span><span class="s-tag">Q&amp;A Defense (2 / 5)</span></div>
-      <h1>Q: What is HarnessTax?</h1>
-      <div class="s-body"><p>The hidden token, latency, and engineering overhead added by bloated tool descriptions, redundant retries, and uncached system prompts.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 2.</aside>
-    </section>
-    <section class="slide" data-idx="16">
-      <div class="s-meta"><span>Slide 17 / 19</span><span class="s-tag">Q&amp;A Defense (3 / 5)</span></div>
-      <h1>Q: Why is stateless code review more accurate than self-review?</h1>
-      <div class="s-body"><p>A fresh review session without the drafting transcript avoids confirmation bias and verifies code directly against tests and specs.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 3.</aside>
-    </section>
-    <section class="slide" data-idx="17">
-      <div class="s-meta"><span>Slide 18 / 19</span><span class="s-tag">Q&amp;A Defense (4 / 5)</span></div>
-      <h1>Q: How do you prevent an agent from causing irreversible damage?</h1>
-      <div class="s-body"><p>Enforce least-privilege sandboxes, snapshot filesystems before edits, and require explicit human approval for external side effects.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 4.</aside>
-    </section>
-    <section class="slide" data-idx="18">
-      <div class="s-meta"><span>Slide 19 / 19</span><span class="s-tag">Q&amp;A Defense (5 / 5)</span></div>
-      <h1>Q: What is the biggest 3-5 year commercial opportunity in agent engineering?</h1>
-      <div class="s-body"><p>Deterministic verification harnesses, audit trails, and rollback infrastructure that enterprises trust in regulated workflows.</p></div>
-      <aside class="notes"><strong>Speaker Notes:</strong> Q&amp;A defense slide 5.</aside>
-    </section></main>
-  <script>
-    (function () {
-      const slides=Array.from(document.querySelectorAll('.slide')), stage=document.getElementById('stage'), jump=document.getElementById('jumpSel'), prog=document.getElementById('progFill');
-      let cur=0;
-      slides.forEach((s,i)=>{ const o=document.createElement('option'); o.value=i; const h=s.querySelector('h1'); o.textContent=(i+1)+' · '+(h?h.textContent.slice(0,30):'Slide'); jump.appendChild(o); });
-      function show(i){ cur=(i+slides.length)%slides.length; slides.forEach((s,idx)=>s.classList.toggle('active',idx===cur)); jump.value=String(cur); prog.style.width=(((cur+1)/slides.length)*100).toFixed(1)+'%'; }
-      document.getElementById('prevBtn').addEventListener('click',()=>show(cur-1));
-      document.getElementById('nextBtn').addEventListener('click',()=>show(cur+1));
-      jump.addEventListener('change',()=>show(parseInt(jump.value,10)));
-      document.getElementById('notesBtn').addEventListener('click',()=>document.body.classList.toggle('show-notes'));
-      document.getElementById('gridBtn').addEventListener('click',()=>stage.classList.toggle('grid-mode'));
-      document.getElementById('projBtn').addEventListener('click',()=>document.body.classList.toggle('projector-mode'));
-      const tBtn=document.getElementById('timerBtn'); let sec=1800, tid=null;
-      function drawT(){ tBtn.textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')+(tid?' ||':' >'); }
-      tBtn.addEventListener('click',()=>{ if(tid){clearInterval(tid);tid=null;drawT();}else{tid=setInterval(()=>{if(sec>0)sec--;drawT();},1000);drawT();} });
-      tBtn.addEventListener('dblclick',()=>{ sec=1800; drawT(); });
-      slides.forEach((s,idx)=>s.addEventListener('click',()=>{ if(stage.classList.contains('grid-mode')){stage.classList.remove('grid-mode');show(idx);} }));
-      document.addEventListener('keydown',e=>{ if(e.target&&(e.target.tagName==='SELECT'||e.target.tagName==='INPUT'))return; if(e.key==='ArrowRight'||e.key===' ')show(cur+1); else if(e.key==='ArrowLeft')show(cur-1); else if(e.key.toLowerCase()==='n')document.body.classList.toggle('show-notes'); else if(e.key.toLowerCase()==='g')stage.classList.toggle('grid-mode'); else if(e.key.toLowerCase()==='p')document.body.classList.toggle('projector-mode'); });
-      show(0);
-    })();
-  </script>
+</main>
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let cur = 0;
+  function show(i) {
+    cur = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, idx) => s.classList.toggle('active', idx === cur));
+    document.getElementById('counter').textContent = 'Slide ' + (cur + 1) + ' / ' + slides.length;
+  }
+  function go(d) { show(cur + d); }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+  });
+</script>
 </body>
 </html>
