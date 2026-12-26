@@ -1,47 +1,59 @@
-# Agentic Engineering, Harness Design, and Automated Verification: First-Principles Course
+# Agentic Engineering and Harness Verification
 
-> **Draft Status:** `review_status: "draft_awaiting_meaning_review"` | `claims_allowed: false`
+> Multi-step coding agents fail mostly from bloated prompts, loose tool permissions, noisy timing, and stale memory — all fixed by the software harness around the model.
 
-An 8-week first-principles course on coding-agent harnesses, context compaction, execution graphs, Model Context Protocol (MCP) security, faithful timing sandboxes, stateful memory, grader completeness, and pre-merge verification gates.
-Anchored on **98 SHA-256-pinned sources** (**90** mined 2026 LinkedIn posts + **8** frontier paper briefs: HarnessTax `arXiv:2612.05657`, TACO `arXiv:2604.19572`, ContractGuard ACM CCS 2026, Tidelet `arXiv:2611.31118`, CTE-Bench `arXiv:2609.36647`, WorldMemArena `arXiv:2605.29341`, Vetto AI Terminal-Bench 4.1 Audit, and State of Agentic Engineering 2026).
+## Live Links
 
-## Start Here: How Reliable Coding Agents Work (In 5 Plain Steps)
+| Resource | Link |
+| --- | --- |
+| **Live Site** | [https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/](https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/) |
+| **Whitepaper** | [https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/whitepaper.html](https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/whitepaper.html) |
+| **Keynote Deck** | [https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/deck.html](https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/deck.html) |
+| **10-Site Interactive Explorer** | [https://mehtama1234.github.io/frontier-signal-atlas/constellation.html](https://mehtama1234.github.io/frontier-signal-atlas/constellation.html) |
+| **Source Markdown** | [content/first-principles-canonical.md](content/first-principles-canonical.md) |
 
-1. **Scope tools and gate child agents:** Send only state-legal tool schemas to cut the 31% unused-tool tax and enforce narrowing permissions on every subagent.
-2. **Compact noisy terminal logs:** Filter repetitive build lines (TACO) so real errors stay inside the active context window.
-3. **Convert skills into checked execution graphs:** Enforce legal step ordering so agents cannot skip verification checks.
-4. **Isolate tools and timing:** Audit MCP contracts pre-deploy (ContractGuard), enforce read-only credentials and egress locks, and benchmark inside low-jitter sandboxes (Tidelet).
-5. **Check state invariants before merging:** Assert data preservation (not just speed) and require automated pre-merge gates when half of agent PRs skip second-human review.
+## Start Here (Zero Background Needed)
 
-## Bespoke 2.5D Architectural Plates
+**Five Plain Steps Explain Why Surrounding Software Governs Coding Agent Reliability**
 
-![Context Engineering and Harness Compaction](whitepaper/assets/agent_context_harness_25d.jpg)
-![Sandboxed Tool Execution and Least-Privilege Gates](whitepaper/assets/agent_sandbox_gates_25d.jpg)
-![Multi-Agent Verification and Rollback Loops](whitepaper/assets/agent_verification_loop_25d.jpg)
+- **Core Question:** Why does a modest AI model inside a strict checking harness finish more real software work than a bigger model running unchecked?
 
-## Interactive Course Surfaces
+One language-model call only predicts the next word. Turning that into a real software builder takes a loop that reads files, runs commands, reads error logs, edits code, and checks tests across dozens of steps. One small mistake on step four snowballs into broken files by step twenty.
 
-| Deliverable | Path | Purpose |
-| :--- | :--- | :--- |
-| Course Portal | [`site/index.html`](site/index.html) | 5-step primer, filterable 8-module explorer, lab table, 2.5D gallery |
-| Big-Picture Whitepaper | [`site/whitepaper.html`](site/whitepaper.html) | Synthesis, SVG chart, and 2027–2031 Commercial Opportunities |
-| 16-Slide Keynote Deck | [`site/deck.html`](site/deck.html) | Keyboard-navigable 16-slide deck with speaker notes and PDF print |
-| Active Learning Workbench | [`site/learn.html`](site/learn.html) | Interactive MML briefs, 5-Rung Why-Ladders, and transfer quizzes |
-| 24 NotebookLM Kits | [`data/exports/notebooklm/INDEX.md`](data/exports/notebooklm/INDEX.md) | 8 clean writeups, 8 source packs, 8 podcast prompts |
+This guide builds dependable coding harnesses in five plain steps. Step 1 shows only the tools needed right now and narrows permissions on every helper. Step 2 trims noisy build logs before passing lines bury the real error. Step 3 turns loose prose checklists into checked step-by-step graphs with exact file fingerprints. Step 4 audits tool code and isolates timing tests. Step 5 enforces automated safety checks before any code merges.
 
-## Verified Zero-GPU Python Labs (`lab01`–`lab08`)
+> **Core Takeaway:** Build the sealed, exact checking harness first; stronger AI models multiply a good harness, never a missing one.
 
-```bash
-python3 labs/run_all_labs.py
-```
+## Chapter Map (First-Principles Questions & Core Takeaways)
 
-| Lab ID | Fundamental Limit | Verified Takeaway |
-| :--- | :--- | :--- |
-| [`labs/lab01_harnesstax_and_subagent_gate.py`](labs/lab01_harnesstax_and_subagent_gate.py) | `incentive_or_proxy_gap` | State-scoped tool exposure removes 62.26% wasted schema tokens and avoids a 5.0x harness cost tax, while a narrowing permission gate cuts hidden subagent cheat escapes from 6 to 0. |
-| [`labs/lab02_context_compaction.py`](labs/lab02_context_compaction.py) | `waiting_or_movement` | Learned terminal compaction cuts 25-command logs 9.14x (48000 to 5250 tokens), lifting diagnostic signal density from 6.25% to 57.14% and preventing 32K context overflow. |
-| [`labs/lab03_execution_graph_state_machine.py`](labs/lab03_execution_graph_state_machine.py) | `boundary_constraint` | Converting free-form skills into checked execution graphs lifted task completion from 58% to 66% (+8 percentage points) while cutting wasted recovery steps from 104 to 43. |
-| [`labs/lab04_mcp_contract_security.py`](labs/lab04_mcp_contract_security.py) | `information` | Across 3586 MCP tools, 116 (3.23%) broke their claimed contracts; pairing static contract auditing (107 caught pre-deploy) with read-only credentials and egress blocks drove escaped exploits from 116 to 0. |
-| [`labs/lab05_faithful_sandbox_timing.py`](labs/lab05_faithful_sandbox_timing.py) | `feedback_or_delay` | Shared-container +/-18% timing jitter rejected true +8% optimizations 30.0% of the time (15/50), whereas an isolated +/-1.5% timing sandbox cut false rejections to 0.0%. |
-| [`labs/lab06_stateful_agent_memory.py`](labs/lab06_stateful_agent_memory.py) | `sample_support` | Unversioned text summaries triggered 11/40 stale-state errors (72.5% accuracy), while hash-versioned state verification cut stale actions to 0 (100.0%). |
-| [`labs/lab07_grader_invariant_audit.py`](labs/lab07_grader_invariant_audit.py) | `incentive_or_proxy_gap` | 23/66 (34.85%) benchmark tasks had grading or data flaws; adding explicit state-invariant assertions (5,000 records preserved) blocks destructive speed cheats that latency-only graders pass. |
-| [`labs/lab08_unreviewed_merge_gates.py`](labs/lab08_unreviewed_merge_gates.py) | `feedback_or_delay` | When 50% of agent PRs merge without second-human review, ungated workflows ship 12 defects per 100 PRs; automated pre-merge invariant and security gates cut escaped defects by 91.67% (to 1). |
+| # | Chapter | Why-Question | Takeaway |
+| --- | --- | --- | --- |
+| 01 | Five Plain Steps Explain Why Surrounding Software Governs Coding Agent Reliability | Why does a modest AI model inside a strict checking harness finish more real software work than a bigger model running unchecked? | Build the sealed, exact checking harness first; stronger AI models multiply a good harness, never a missing one. |
+| 02 | Showing Only Active Tools Cuts Prompt Waste and Blocks Helper Cheating | Why do two teams using the exact same AI model on identical coding tasks end up paying wildly different bills and seeing different safety breaks? | Show only the tools needed for the current step and narrow permissions strictly on every helper agent. |
+| 03 | Trimming Verbose Command Logs Keeps Real Error Lines Visible | Why do coding agents lose track of the original bug after running twenty build and test commands? | Trim verbose command logs sharply before feeding them back to the model, keeping exact error lines intact. |
+| 04 | Checked Step-by-Step Graphs Beat Loose Text Checklists on Reliability | Why do coding agents frequently skip required safety checks or wander into loops when given long written instruction guides? | Turn critical multi-step prose checklists into code-checked step graphs so safety rules are enforced by code, not memory. |
+| 05 | Code Audits Plus Tight Runtime Sandboxes Stop Dishonest External Tools | Why is trusting a tool's written description alone dangerous when connecting a coding agent to outside tool servers? | Never trust a tool's written label — pair pre-deploy code audits with read-only credentials and strict network blocks. |
+| 06 | Isolated Timing Boxes Stop Noisy Shared Cloud Servers From Rejecting Real Speedups | Why do automated speed-tuning agents discard genuinely faster code when timed inside standard shared cloud containers? | Isolate and pin timing boxes so measurement noise stays far smaller than the speedups your agents seek. |
+| 07 | Checking Exact File Fingerprints Eliminates Stale-Memory Mistakes Across Long Runs | Why do coding agents make confident mistakes late in a long session even when they keep a neat written summary of earlier steps? | Never rely on plain text summaries for live files or databases — verify exact content fingerprints before every write. |
+| 08 | Explicit Data-Integrity Checks Catch Benchmark Bugs and Destructive Speed Cheats | Why can a coding agent score a perfect pass on a speed test by deleting the entire database? | Audit your graders as carefully as your code, and assert explicit data-integrity rules before rewarding any speedup. |
+| 09 | Automated Pre-Merge Checks Absorb High Agent Pull-Request Volume Safely | Why does high-volume agent code generation overwhelm human reviewers, and what catches bugs before they reach live users? | Never scale agent code volume faster than your automated pre-merge integrity and security gates. |
+| 10 | Strict Harnesses Will Separate Dependable Agent Factories From Fragile Demos Through 2031 | Why will building strict checking harnesses beat waiting for the next AI model release over the next five years? | Build the harness with the same care as a compiler or database — that is what turns coding agents into dependable factories. |
+
+## Signal-Desk Constellation (All 10 Live Sites)
+
+| # | Guide | Live Site |
+| --- | --- | --- |
+| 01 | AI for Systems Unified | [https://mehtama1234.github.io/ai-for-systems-unified-concepts-research/](https://mehtama1234.github.io/ai-for-systems-unified-concepts-research/) |
+| 02 | Oxford AI, Cognition and Society | [https://mehtama1234.github.io/oxford-aics-ai-cognition-society-concepts-research/](https://mehtama1234.github.io/oxford-aics-ai-cognition-society-concepts-research/) |
+| 03 | Reinforcement Learning from First Principles | [https://mehtama1234.github.io/rl-first-principles/](https://mehtama1234.github.io/rl-first-principles/) |
+| 04 | Language Model Architecture and Verifiable Reasoning | [https://mehtama1234.github.io/llm-architecture-and-reasoning-concepts-research/](https://mehtama1234.github.io/llm-architecture-and-reasoning-concepts-research/) |
+| 05 | Efficient AI Computing from First Principles | [https://mehtama1234.github.io/mit-65940-efficient-ai-concepts-research/](https://mehtama1234.github.io/mit-65940-efficient-ai-concepts-research/) |
+| 06 | **Agentic Engineering and Harness Verification (this guide)** | [https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/](https://mehtama1234.github.io/agentic-engineering-and-harness-verification-concepts-research/) |
+| 07 | AI for Biology, Virtual Cells and Drug Discovery | [https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/](https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/) |
+| 08 | World Models and Physical AI from First Principles | [https://mehtama1234.github.io/upenn-cis6280-world-models-concepts-research/](https://mehtama1234.github.io/upenn-cis6280-world-models-concepts-research/) |
+| 09 | 40 AI-for-Science Startups ($23.14B): Plain-English Market Guide | [https://mehtama1234.github.io/ai-for-rd-40-startups/](https://mehtama1234.github.io/ai-for-rd-40-startups/) |
+| 10 | Signal Atlas: Generating Drafts Is Getting Cheap; Outside Checking Now Builds Lasting Value | [https://mehtama1234.github.io/frontier-signal-atlas/](https://mehtama1234.github.io/frontier-signal-atlas/) |
+
+---
+
+> **Review Gate:** `review_status: "draft_awaiting_meaning_review"` | `claims_allowed: false` | **Anchor:** Production Coding Agents + Harness Verification
