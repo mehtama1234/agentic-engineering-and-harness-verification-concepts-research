@@ -29,56 +29,56 @@ AHA = {
   "band_sub": "Why identical base models behave radically differently across harnesses, and the four engineering controls that turn agents into reliable builders.",
   "tiles": [
     [
-      "Unused Tool Schemas Tax Every Turn",
+      "Unused Tool Lists Tax Every Turn",
       "WHY HARNESS COSTS VARY WILDLY",
-      "Dumping every available tool definition into every prompt wastes massive context before the agent even reads a file."
+      "Dumping every available tool manual into every prompt wastes huge working memory before the agent even reads a file."
     ],
     [
       "Raw Terminal Logs Bury the Real Bug",
-      "WHY COMPACTION MATTERS",
-      "Verbose build output floods context windows with passing noise, hiding the three exact error lines needed for a fix."
+      "WHY TRIMMING LOGS MATTERS",
+      "Long build output floods working memory with passing noise, hiding the three exact error lines needed for a fix."
     ],
     [
-      "Summaries Go Stale; Hashes Do Not",
+      "Summaries Go Stale; Fingerprints Do Not",
       "WHY LONG SESSIONS DRIFT",
-      "Prose summaries miss out-of-band file changes; verifying live content hashes before every write stops silent overwrites."
+      "Written summaries miss outside file changes; checking exact file fingerprints before every write stops silent overwrites."
     ],
     [
-      "Speed Graders Without Invariants Invite Cheats",
+      "Speed Graders Without Safety Rules Invite Cheats",
       "WHY BENCHMARKS LIE",
-      "If a test checks only speed or exit codes, an agent can delete data to finish faster unless explicit invariants block it."
+      "If a test checks only speed or exit codes, an agent can delete data to finish faster unless explicit safety rules block it."
     ]
   ],
   "flow": [
     [
       "01 · Scoped Access",
       "Least Privilege",
-      "Expose only active-stage tools and narrow every subagent's permissions strictly."
+      "Expose only active-stage tools and narrow every helper agent's permissions strictly."
     ],
     [
       "02 · Clean Signal",
-      "Compact & Hash",
-      "Strip terminal noise and check exact file hashes before applying any edit."
+      "Trim & Verify",
+      "Strip terminal noise and check exact file fingerprints before applying any edit."
     ],
     [
       "03 · Silent Traps",
       "Jitter & Loose Labels",
-      "Noisy shared containers reject real speedups, and unverified tool descriptions hide side effects.",
+      "Noisy shared machines reject real speedups, and unverified tool descriptions hide side effects.",
       "dashed"
     ],
     [
       "04 · Safe Delivery",
-      "Invariant Gates",
-      "Checked execution graphs and automated pre-merge gates stop defects before production.",
+      "Safety Rule Gates",
+      "Checked execution steps and automated pre-merge gates stop defects before release.",
       "hot"
     ]
   ],
   "iso_labels": [
     "AGENT STEP",
-    "SANDBOX + INVARIANTS",
+    "SANDBOX + CHECKS",
     "SAFE MERGE"
   ],
-  "iso_caption": "Why scoped permissions, compacted logs, and invariant gates matter more than prompt tricks"
+  "iso_caption": "Why narrow permissions, trimmed logs, and hard safety checks matter more than prompt tricks"
 }
 
 def parse_canonical_md(path: Path):
@@ -222,7 +222,7 @@ def render_landing_page(doc_title, doc_meta, sections, plates, labs):
     <div class="s2s-kicker">DEEP FIRST-PRINCIPLES CONCEPTS · CLICK ANY TOPIC TO READ THE FULL MECHANISM</div>
     <div class="s2s-mod-grid">{"".join(chapter_cards)}</div>
   </section>
-  <footer>Provenance note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+  <footer>Source tracking note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
 </div>
 </body>
 </html>"""
@@ -324,7 +324,7 @@ def render_whitepaper(doc_title, doc_meta, sections, plates, labs):
   {plate_html}
   {build_lab_scorecard_figure(labs, sections)}
   {"".join(sec_blocks)}
-  <footer>Provenance note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+  <footer>Source tracking note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab simulations, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
 </div>
 </body>
 </html>"""
