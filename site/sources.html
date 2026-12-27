@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sources &amp; Evidence · Agentic Engineering and Harness Verification</title>
+<link rel="stylesheet" href="s2s/kit/s2s-tokens.css"/>
+<style>
+  @font-face{font-family:"Fraunces";font-style:normal;font-weight:400;font-display:swap;src:url("s2s/fonts/fraunces-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"Fraunces";font-style:italic;font-weight:400;font-display:swap;src:url("s2s/fonts/fraunces-latin-400-italic.woff2") format("woff2")}
+  @font-face{font-family:"Inter Tight";font-style:normal;font-weight:400;font-display:swap;src:url("s2s/fonts/inter-tight-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"Inter Tight";font-style:normal;font-weight:500;font-display:swap;src:url("s2s/fonts/inter-tight-latin-500-normal.woff2") format("woff2")}
+  @font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url("s2s/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url("s2s/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2")}
+  :root {
+    --p2c-page: #f4ede1; --p2c-paper: #fbf8f2; --p2c-sand: #ece4d5; --p2c-line: #dccfba;
+    --p2c-ink: #211a16; --p2c-esp: #3a2e26; --p2c-esp-2: #4a3a2f; --p2c-mute: #54493f;
+    --p2c-rust: #9b4019; --p2c-peach: #e3b98f; --p2c-peach-deep: #d3a273; --p2c-tint: #f5e6d3;
+    --p2c-mid: #8f7d69; --p2c-on-dark: #f4ede1; --p2c-on-dark-mute: #c9b8a2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--p2c-page); color: var(--p2c-ink); font-family: "Inter Tight", system-ui, sans-serif; line-height: 1.58; overflow-x: hidden; }
+  .s2s-wrap { max-width: 1100px; margin: 0 auto; padding: 28px 24px 60px; }
+  .s2s-nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--p2c-line); font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--p2c-mute); }
+  .s2s-nav-links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  .s2s-nav a { color: var(--p2c-rust); text-decoration: none; font-weight: 500; }
+  .s2s-nav a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .s2s-nav a.is-active { color: var(--p2c-esp); background: var(--p2c-tint); border: 1px solid var(--p2c-line); padding: 4px 10px; border-radius: 999px; }
+
+  .s2s-hero { padding: 24px 0 20px; border-bottom: 2px solid var(--p2c-esp); }
+  .s2s-kicker { font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--p2c-rust); font-weight: 500; }
+  .s2s-hero h1 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: clamp(28px, 4vw, 42px); line-height: 1.12; margin: 8px 0 10px; color: var(--p2c-esp); }
+  .s2s-sub { font-family: "Fraunces", Georgia, serif; font-size: 18px; color: var(--p2c-mute); margin: 0; max-width: 780px; line-height: 1.44; }
+
+  .ev-band { background: var(--p2c-esp); color: var(--p2c-on-dark); border-radius: 10px; padding: 22px 26px; margin: 24px 0; border: 1px solid var(--p2c-esp-2); }
+  .ev-band .s2s-kicker { color: var(--p2c-peach); }
+  .ev-band h2 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 22px; color: var(--p2c-on-dark); margin: 6px 0 8px; line-height: 1.24; }
+  .ev-band > p { color: var(--p2c-on-dark-mute); margin: 0 0 16px; font-size: 14.5px; line-height: 1.5; }
+  .ev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+  .ev-tile { background: var(--p2c-esp-2); border: 1px solid rgba(227, 185, 143, 0.32); border-radius: 8px; padding: 14px 16px; }
+  .ev-pill { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 4px; margin-bottom: 8px; }
+  .ev-pill-paper { background: var(--p2c-peach); color: var(--p2c-ink); }
+  .ev-pill-local { background: var(--p2c-paper); color: var(--p2c-esp); }
+  .ev-pill-outlook { background: var(--p2c-rust); color: var(--p2c-paper); }
+  .ev-tile p { margin: 0; font-size: 13.5px; color: var(--p2c-on-dark-mute); line-height: 1.45; }
+
+  .sec-block { margin: 28px 0; }
+  .sec-head { margin-bottom: 14px; }
+  .sec-head h2 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 24px; color: var(--p2c-esp); margin: 6px 0 6px; line-height: 1.2; }
+  .sec-head p { margin: 0; font-size: 14.5px; color: var(--p2c-mute); max-width: 78ch; }
+
+  .src-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; }
+  .src-card { background: var(--p2c-paper); border: 1px solid var(--p2c-line); border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .src-tag { align-self: flex-start; font-family: "JetBrains Mono", monospace; font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--p2c-rust); background: var(--p2c-tint); border: 1px solid var(--p2c-line); padding: 2px 8px; border-radius: 999px; }
+  .src-card h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 17px; line-height: 1.3; margin: 2px 0 0; color: var(--p2c-esp); overflow-wrap: anywhere; }
+  .src-card h3 a { color: var(--p2c-esp); text-decoration: underline; text-decoration-color: var(--p2c-peach-deep); text-underline-offset: 3px; }
+  .src-card h3 a:hover { color: var(--p2c-rust); text-decoration-color: var(--p2c-rust); }
+  .src-meta { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--p2c-mute); line-height: 1.45; overflow-wrap: anywhere; }
+  .src-sum { margin: 4px 0 0; font-size: 13.5px; color: var(--p2c-ink); line-height: 1.48; }
+
+  .vz-fig { margin: 22px 0; padding: 18px 20px; border: 1px solid var(--p2c-line); border-radius: 10px; background: var(--p2c-paper); }
+  .vz-fig-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .count-pill { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--p2c-esp); background: var(--p2c-sand); border: 1px solid var(--p2c-line); padding: 3px 10px; border-radius: 999px; }
+  .vz-tab-wrap { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; }
+  .vz-tab { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 8px; }
+  .vz-tab th, .vz-tab td { text-align: left; padding: 8px 10px; border-top: 1px solid var(--p2c-line); vertical-align: top; }
+  .vz-tab thead th { font-family: "JetBrains Mono", monospace; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--p2c-mute); background: var(--p2c-sand); white-space: nowrap; }
+  .cat-pill { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 10.5px; color: var(--p2c-esp); background: var(--p2c-sand); border: 1px solid var(--p2c-line); padding: 2px 7px; border-radius: 4px; white-space: nowrap; }
+  .path-code { font-family: "JetBrains Mono", monospace; font-size: 11.5px; color: var(--p2c-ink); word-break: break-word; }
+  .sha-code { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--p2c-rust); white-space: nowrap; }
+  .vz-fig figcaption { font-size: 12.5px; color: var(--p2c-mute); margin-top: 12px; line-height: 1.45; }
+
+  footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--p2c-line); font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--p2c-mute); line-height: 1.6; }
+
+  @media (max-width: 640px) {
+    .s2s-wrap { padding: 18px 16px 44px; }
+    .ev-band { padding: 18px 16px; }
+    .vz-fig { padding: 14px 12px; }
+    .src-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="s2s-wrap">
+  <nav class="s2s-nav" aria-label="Primary">
+    <span>PRODUCTION CODING AGENTS &amp; HARNESSES</span>
+    <div class="s2s-nav-links">
+      <a href="index.html">Overview</a>
+      <a href="whitepaper.html">Whitepaper</a>
+      <a href="deck.html">Keynote Deck</a>
+      <a href="playground.html">Interactive Lab</a>
+      <a href="quiz.html">Mastery Check</a>
+      <a href="sources.html" class="is-active" aria-current="page">Sources</a>
+    </div>
+  </nav>
+
+  <header class="s2s-hero">
+    <div class="s2s-kicker">VERIFIED SOURCES &amp; LOCAL FINGERPRINTS</div>
+    <h1>Sources &amp; Evidence</h1>
+    <p class="s2s-sub"><em>Every published paper, practitioner note, and pinned local file backing this guide — with real file sizes and SHA-256 fingerprints computed directly from disk.</em></p>
+  </header>
+
+  <section class="ev-band" aria-label="Evidence Separation Card">
+    <div class="s2s-kicker">EVIDENCE SEPARATION RULES</div>
+    <h2>Three Clear Labels Separate Published Facts, Local Checks, and Multi-Year Outlooks</h2>
+    <p>Every claim across the Overview, Whitepaper, Keynote Deck, Interactive Lab, and Mastery Check belongs to one of three buckets so published evidence never blurs into speculation.</p>
+    <div class="ev-grid">
+      <div class="ev-tile">
+        <span class="ev-pill ev-pill-paper">[Published Paper]</span>
+        <p>External peer-reviewed papers, public preprints, university lectures, or disclosed startup filings pinned in this repository.</p>
+      </div>
+      <div class="ev-tile">
+        <span class="ev-pill ev-pill-local">[Local Check]</span>
+        <p>Repeatable small-scale Python simulations, interactive browser models, and file-hash checks run directly on this machine.</p>
+      </div>
+      <div class="ev-tile">
+        <span class="ev-pill ev-pill-outlook">[3–5 Year Outlook]</span>
+        <p>Forward-looking engineering and market judgments through 2031, clearly flagged as judgment rather than settled measurement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-block" aria-label="Verified Primary Sources and Reference Anchors">
+    <div class="sec-head">
+      <div class="s2s-kicker">VERIFIED PRIMARY SOURCES &amp; REFERENCE ANCHORS</div>
+      <h2>Anchored Papers, Courses, and Dossiers (9)</h2>
+      <p>In addition to the 12 pinned primary briefs and manifests listed below, the repository pins 90 individual practitioner posts inside the uploaded LinkedIn archive manifest.</p>
+    </div>
+    <div class="src-grid">
+      <article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://huhong789.github.io/papers/ye:contractguard.pdf" target="_blank" rel="noopener">ContractGuard: Auditing behavior Contracts of 3,586 MCP Tools (ACM CCS 2026)</a></h3><div class="src-meta">Hong Hu, Hengkai Ye, Zhechang Zhang, Ruibo Lu et al. · 2026</div><p class="src-sum">Model Context Protocol (MCP) tools advertise natural-language descriptions (such as &quot;read-only&quot; or &quot;local file processing&quot;), but implementations can silently mutate data or leak files to remote hosts.</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://arxiv.org/abs/2609.36647" target="_blank" rel="noopener">CTE-Bench and WorldMemArena: Stateful Environments and Long-Horizon Agent Memory (NeurIPS 2026)</a></h3><div class="src-meta">Phillip Li (Arga Labs), Yuzhe Yang (UCSB AI) · 2026</div><p class="src-sum">CTE-Bench (NeurIPS 2026, arXiv:2609.36647): Demonstrates that long-running agents require stateful, persistent execution environments rather than stateless one-shot tool calls.</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://arxiv.org/abs/2612.05657" target="_blank" rel="noopener">HarnessTax: 5x Cost Variance, 31% Unused Tool Tax, and helper-agent Reward Hacking (Dec 2026)</a></h3><div class="src-meta">Melissa Pan, Shuo Yang, Negar Arabzadeh, Wei-Lin Chiang et al. · 2026</div><p class="src-sum">Evaluated 8 models across 4 benchmarks (Terminal-Bench 4, TB-Science, TB2, SWE-bench Lite) and 4 coding harnesses (Claude Code, Codex, Pi, Cursor) across 11,887 open-sourced runs ($76,000 in trace compute).</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://github.com/cognitive-fab/poly" target="_blank" rel="noopener">Converting Agent Skills into Execution Graphs and Checked State Machines (Dec 2026)</a></h3><div class="src-meta">Alexandru Dan, Zachary Bl..., Poly Contributors · 2026</div><p class="src-sum">Converting free-form agent skills into explicit execution graphs raised Claude Sonnet&#x27;s task success rate from 53% to 67% (+14 percentage points) across 27 tasks in SkillsBench (Dec 12, 2026).</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://www.superconductor.com/state-of-agentic-engineering-2026" target="_blank" rel="noopener">State of Agentic Engineering 2026 Survey and ANTE Marathon Foresight (Oct-Nov 2026)</a></h3><div class="src-meta">Sergey Karayev, Kangrui Ruan · 2026</div><p class="src-sum">Sergey Karayev&#x27;s November 2026 *State of Agentic Engineering* survey reported:</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://arxiv.org/abs/2604.19572" target="_blank" rel="noopener">TACO: Learned Rules for Filtering Redundant Terminal Output in Coding Agents (NeurIPS 2026)</a></h3><div class="src-meta">Chenghua Lin et al. · 2026</div><p class="src-sum">Coding agents execute repeated build, test, and search commands whose raw terminal output floods the active context window with redundant boilerplate lines, inflating token bills and pushing critical error traces out of attention.</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://vetto.ai/companies/terminal-bench-4-audit/" target="_blank" rel="noopener">Vetto AI Terminal-Bench 4.1 Audit (23/66 Broken Tasks) and SWE-2.1 RL (Nov 2026)</a></h3><div class="src-meta">Lucas Smaira (Vetto AI), Cognition · 2026</div><p class="src-sum">Vetto AI audited all 66 tasks in Terminal-Bench 4.1 (Nov 10, 2026) and found scoring or data problems in 23 of 66 tasks (34.8%), logging 60 findings including 8 critical flaws.</p></article><article class="src-card"><span class="src-tag">Published Paper / Study</span><h3><a href="https://arxiv.org/abs/2611.31118" target="_blank" rel="noopener">Tidelet: Faithful Timing Sandboxes for Autoresearch and Coding Agents (Dec 2026)</a></h3><div class="src-meta">Hanchen Li et al., Ashish Patel · 2026</div><p class="src-sum">Autoresearch and speed-tuning agents tune code by running candidates, timing them, and picking winners.</p></article><article class="src-card"><span class="src-tag">Engineering Reference</span><h3><a href="https://www.anthropic.com/engineering" target="_blank" rel="noopener">Anthropic Engineering Notes on Building Effective Agents</a></h3><div class="src-meta">Anthropic Engineering · Auto-ingested local snapshot</div><p class="src-sum">Reference guidance on simple tool loops, narrow permissions, and explicit verification gates for production coding agents.</p></article>
+    </div>
+  </section>
+
+  <section class="sec-block" aria-label="Pinned Local Files and Exact SHA-256 Fingerprints">
+    <figure class="vz-fig">
+      <div class="vz-fig-head">
+        <span class="s2s-kicker">PINNED LOCAL FILES &amp; EXACT SHA-256 FINGERPRINTS</span>
+        <span class="count-pill s2s-num">12 Pinned Files Verified on Disk</span>
+      </div>
+      <div class="vz-tab-wrap">
+        <table class="vz-tab">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Category</th>
+              <th>Pinned Local File</th>
+              <th>Exact Size</th>
+              <th>SHA-256 Fingerprint</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="s2s-num">01</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/contractguard-mcp-tool-security-auditing-2026.md" title="On-disk path: raw-material/frontier-sources/contractguard-mcp-tool-security-auditing-2026.md">raw-material/primary-briefs/contractguard-mcp-tool-security-auditing-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,355 B (1.3 KB)</td><td><code class="sha-code">e2aac11abdf014597f466c052de566e22d051b84be89cef255fb8200ed6e5b00</code></td></tr><tr><td class="s2s-num">02</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/cte-bench-worldmemarena-stateful-agent-memory-2026.md" title="On-disk path: raw-material/frontier-sources/cte-bench-worldmemarena-stateful-agent-memory-2026.md">raw-material/primary-briefs/cte-bench-worldmemarena-stateful-agent-memory-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,232 B (1.2 KB)</td><td><code class="sha-code">92339882b8f01c539e25e5e8ebb4f4be56c3e20492da0fc2f803c70bad864d58</code></td></tr><tr><td class="s2s-num">03</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/harnesstax-coding-agent-cost-and-subagent-hacking-2026.md" title="On-disk path: raw-material/frontier-sources/harnesstax-coding-agent-cost-and-subagent-hacking-2026.md">raw-material/primary-briefs/harnesstax-coding-agent-cost-and-helper-agent-hacking-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,760 B (1.7 KB)</td><td><code class="sha-code">56c104dca9309379f6b4caf38b6664e18b889b891280ec5c84bc6862c465cdd0</code></td></tr><tr><td class="s2s-num">04</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/skills-to-execution-graphs-and-state-machines-2026.md" title="On-disk path: raw-material/frontier-sources/skills-to-execution-graphs-and-state-machines-2026.md">raw-material/primary-briefs/skills-to-execution-graphs-and-state-machines-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,158 B (1.1 KB)</td><td><code class="sha-code">031e015ec50b8f69ddedd9be6235369932cf89cdb652d627a40f1d63355cb61e</code></td></tr><tr><td class="s2s-num">05</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/state-of-agentic-engineering-and-marathon-foresight-2026.md" title="On-disk path: raw-material/frontier-sources/state-of-agentic-engineering-and-marathon-foresight-2026.md">raw-material/primary-briefs/state-of-agentic-engineering-and-marathon-foresight-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,336 B (1.3 KB)</td><td><code class="sha-code">32b666d5b5da4fec24826f8cb42f4738de95d6d299eb704a8f13f13e334ccd50</code></td></tr><tr><td class="s2s-num">06</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/taco-terminal-output-compaction-context-engineering-2026.md" title="On-disk path: raw-material/frontier-sources/taco-terminal-output-compaction-context-engineering-2026.md">raw-material/primary-briefs/taco-terminal-output-compaction-context-engineering-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,088 B (1.1 KB)</td><td><code class="sha-code">32afd97fbb4a3550aaedf3c09a3ab4b6153397e074809c591f604ce5dd93236d</code></td></tr><tr><td class="s2s-num">07</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/terminal-bench-4-audit-and-grader-completeness-2026.md" title="On-disk path: raw-material/frontier-sources/terminal-bench-4-audit-and-grader-completeness-2026.md">raw-material/primary-briefs/terminal-bench-4-audit-and-grader-completeness-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,525 B (1.5 KB)</td><td><code class="sha-code">5fdc2850d1faad1cec4c8c9174b5191503f65076660c8fd5ad32362cd66d991a</code></td></tr><tr><td class="s2s-num">08</td><td><span class="cat-pill">Primary Brief</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/tidelet-faithful-timing-sandboxes-2026.md" title="On-disk path: raw-material/frontier-sources/tidelet-faithful-timing-sandboxes-2026.md">raw-material/primary-briefs/tidelet-faithful-timing-sandboxes-2026.md</code></td><td class="s2s-num" style="white-space:nowrap;">1,181 B (1.2 KB)</td><td><code class="sha-code">602b59af9e0d8e9cc727382ce1a3028163b952d77a30f07c86c14e166d12b9e0</code></td></tr><tr><td class="s2s-num">09</td><td><span class="cat-pill">Source Manifest</span></td><td><code class="path-code" data-path="raw-material/frontier-sources/index.json" title="On-disk path: raw-material/frontier-sources/index.json">raw-material/primary-briefs/index.json</code></td><td class="s2s-num" style="white-space:nowrap;">3,227 B (3.2 KB)</td><td><code class="sha-code">add1bc3cb0a42e4fdb1ab1be9646f7d3ea29eb9ad392752a92fd995ec1965d24</code></td></tr><tr><td class="s2s-num">10</td><td><span class="cat-pill">Engineering Reference</span></td><td><code class="path-code" data-path="raw-material/auto-ingested/https-www-anthropic-com-engineering.txt" title="On-disk path: raw-material/auto-ingested/https-www-anthropic-com-engineering.txt">raw-material/auto-ingested/https-www-anthropic-com-engineering.txt</code></td><td class="s2s-num" style="white-space:nowrap;">4,537 B (4.4 KB)</td><td><code class="sha-code">25d8150911945ddb62469f9f29a74afda624d27008b5d98e0abd5dcfb8b0994b</code></td></tr><tr><td class="s2s-num">11</td><td><span class="cat-pill">Ingest Manifest</span></td><td><code class="path-code" data-path="raw-material/auto-ingested/index.json" title="On-disk path: raw-material/auto-ingested/index.json">raw-material/auto-ingested/index.json</code></td><td class="s2s-num" style="white-space:nowrap;">307 B</td><td><code class="sha-code">d0587857c71c65cfa327f870996eac6635e7a00d6e13d689334b1012e609f8a3</code></td></tr><tr><td class="s2s-num">12</td><td><span class="cat-pill">Practitioner Pack Manifest</span></td><td><code class="path-code" data-path="raw-material/uploaded/linkedin/index.json" title="On-disk path: raw-material/uploaded/linkedin/index.json">raw-material/uploaded/linkedin/index.json</code></td><td class="s2s-num" style="white-space:nowrap;">84,017 B (82.0 KB)</td><td><code class="sha-code">6ad83daad6ae0e4a3a67025bdc3a4b9ae91d09c654a21473b4b81f7564e2daff</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption>Every byte count and 64-character SHA-256 fingerprint above was computed directly from the pinned local file on disk using Python hashlib. Hover any file entry to inspect its verbatim on-disk relative path.</figcaption>
+    </figure>
+  </section>
+
+  <nav aria-label="Signal-Desk Constellation" style="margin-top:36px;padding:18px 20px;background:#ece4d5;border:1px solid #dccfba;border-radius:10px;font-family:'Inter Tight',system-ui,sans-serif;font-size:13px;line-height:1.6;"><div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#6f5c4e;margin-bottom:10px;">SIGNAL-DESK CONSTELLATION · ALL TEN LIVE SITES</div><div style="display:flex;flex-wrap:wrap;gap:8px;"><a href="https://mehtama1234.github.io/frontier-signal-atlas/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Research Atlas Hub</a><a href="https://mehtama1234.github.io/ai-for-systems-unified-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI for Systems</a><a href="https://mehtama1234.github.io/oxford-aics-ai-cognition-society-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI, Cognition & Society</a><a href="https://mehtama1234.github.io/rl-first-principles/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Reinforcement Learning</a><a href="https://mehtama1234.github.io/llm-architecture-and-reasoning-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Language Models & Reasoning</a><a href="https://mehtama1234.github.io/mit-65940-efficient-ai-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">Efficient AI & Chips</a><span style="font-weight:600;color:#9b4019;padding:3px 9px;border-radius:999px;background:#f5e6d3;border:1px solid #dccfba;">Agent Harnesses & Safety</span><a href="https://mehtama1234.github.io/ai-for-biology-virtual-cells-and-drug-discovery-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">AI for Biology & Drugs</a><a href="https://mehtama1234.github.io/upenn-cis6280-world-models-concepts-research/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">World Models & Video</a><a href="https://mehtama1234.github.io/ai-for-rd-40-startups/" style="color:#3a2e26;text-decoration:none;padding:3px 9px;border-radius:999px;border:1px solid #dccfba;background:#fbf8f2;" target="_blank" rel="noopener">40 Science AI Startups</a></div></nav>
+  <footer>Source tracking note: review_status = draft_awaiting_meaning_review · claims_allowed = false · Local lab checks, published papers, and 3-to-5-year outlooks are tagged separately throughout.</footer>
+</div>
+</body>
+</html>
