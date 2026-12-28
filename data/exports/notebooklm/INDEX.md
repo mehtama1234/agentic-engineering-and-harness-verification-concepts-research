@@ -1,6 +1,6 @@
 # agentic-engineering-and-harness-verification-concepts-research — NotebookLM Source & First-Principles Companion Index
 
-Generated: `2026-12-24` | Drive subfolder: `Signal-Desk-NotebookLM/agentic-engineering-and-harness-verification-concepts-research/`
+Generated: `2026-12-28` | Drive subfolder: `Signal-Desk-NotebookLM/agentic-engineering-and-harness-verification-concepts-research/`
 
 | Slug | Fundamental Limit | NotebookLM Source | Custom Host Prompt | Clean 3-Min Writeup |
 | --- | --- | --- | --- | --- |
